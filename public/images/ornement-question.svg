@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#27805b" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#003a29" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#9f792d"/>
+      <stop offset=".5" stop-color="#f6db8c"/>
+      <stop offset="1" stop-color="#bd8936"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0H120C78 8 61 47 0 85Z" fill="url(#leaf)"/>
+  <path d="M0 0H78C44 11 38 39 0 68Z" fill="#27805b" opacity=".14"/>
+  <path d="M0 83C35 44 31 16 72 0M0 67C25 38 30 17 51 0" fill="none" stroke="#8ab795" stroke-opacity=".13" stroke-width="1"/>
+  <g fill="#29633d" fill-opacity=".4" stroke="#d3ad5c" stroke-opacity=".85" stroke-width=".8">
+    <path d="M0 225C13 215 26 208 47 207C36 220 19 225 0 225Z"/>
+    <path d="M0 218C5 197 19 183 35 180C27 195 16 209 0 218Z"/>
+    <path d="M0 232C20 226 38 231 55 241C33 242 16 239 0 232Z"/>
+    <path d="M0 239C19 240 34 251 44 269C26 263 10 253 0 239Z"/>
+    <path d="M0 245C9 254 18 270 21 291C9 281 3 265 0 245Z"/>
+    <path d="M0 209C8 198 13 187 15 177C8 178 4 182 0 188Z"/>
+  </g>
+  <g fill="none" stroke="#e1bd6e" stroke-opacity=".65" stroke-width=".65">
+    <path d="M0 229C18 223 32 215 46 208M0 221C12 210 24 193 35 180M0 231C19 232 38 236 54 241M0 237C18 246 32 256 44 269M0 243C11 258 17 273 21 290"/>
+    <path d="M12 224l-2-7m8 5-2-8m8 5-2-7m8 4-2-7M8 211l-1-8m7 1-1-8m7 1-1-7m7 0-1-6M13 232l5 5m2-4 5 5m3-4 5 5m3-4 6 4M10 242l2 7m5-4 3 7m4-3 3 7m4-4 3 7"/>
+  </g>
+  <path d="M176 300C245 296 281 275 300 231V300Z" fill="url(#gold)" opacity=".8"/>
+  <path d="M201 300C254 294 283 275 300 245V300Z" fill="#f3dc98" opacity=".8"/>
+  <path d="M228 300C265 292 289 278 300 261V300Z" fill="#00442f"/>
+  <path d="M187 299C250 294 283 274 300 235" fill="none" stroke="#f4d893" stroke-width="1.2"/>
+</svg>

@@ -21,7 +21,7 @@ export default async function CabinetPage({ params }: { params: Promise<{ locale
     <section className="section">
       <div className="container split-panel">
         <div className="split-image">
-          <Image src="/images/reception-logo-dans-mur.jpg" alt={fr ? "Espace d'accueil présenté dans les visuels du cabinet" : "صورة لمساحة الاستقبال ضمن صور العيادة"} fill sizes="(max-width: 760px) 100vw, 50vw" style={{ objectFit: "cover" }} />
+          <Image src="/images/cabinet-reception-photographique.webp" alt={fr ? "Visuel retravaillé de l'espace d'accueil" : "صورة معدلة لمنطقة الاستقبال"} fill sizes="(max-width: 760px) 100vw, 50vw" style={{ objectFit: "cover" }} />
         </div>
         <div className="split-copy">
           <span className="eyebrow">{fr ? "Bienvenue" : "مرحباً بكم"}</span>
@@ -37,17 +37,17 @@ export default async function CabinetPage({ params }: { params: Promise<{ locale
     </section>
     <section className="section" style={{ paddingTop: 0 }}>
       <div className="container">
-        <div className="section-heading"><span className="eyebrow">{fr ? "Galerie" : "معرض الصور"}</span><h2>{fr ? "Quelques visuels du cabinet" : "صور من العيادة"}</h2><p>{fr ? "Images transmises pour présenter les espaces ; leur correspondance avec l’état actuel des lieux reste à confirmer." : "صور مقدمة لعرض المساحات، ويجب تأكيد مطابقتها للحالة الحالية للعيادة."}</p></div>
+        <div className="section-heading"><span className="eyebrow">{fr ? "Galerie" : "معرض الصور"}</span><h2>{fr ? "Quelques visuels du cabinet" : "صور من العيادة"}</h2><p>{fr ? "Visuels retravaillés à partir des images transmises ; leur correspondance avec l’état actuel des lieux reste à confirmer." : "صور معدلة انطلاقاً من الصور المقدمة، ويجب تأكيد مطابقتها للحالة الحالية للعيادة."}</p></div>
         <div className="specialty-grid">
           {[
-            ["accueil-reception-final-hd.jpg", fr ? "Espace d'accueil" : "منطقة الاستقبال"],
-            ["vitre-accueil-face.jpeg", fr ? "Vitrage d'accueil" : "الواجهة الزجاجية"],
-            ["porte-vitree-salle-soin-simulation.png", fr ? "Porte intérieure — visuel de présentation" : "باب داخلي — صورة توضيحية"],
+            ["cabinet-accueil-photographique.webp", fr ? "Visuel retravaillé de l'espace d'accueil" : "صورة معدلة لمنطقة الاستقبال"],
+            ["cabinet-vitrage-photographique.webp", fr ? "Visuel retravaillé du vitrage d'accueil" : "صورة معدلة للواجهة الزجاجية"],
+            ["cabinet-porte-photographique.webp", fr ? "Porte intérieure — visuel de présentation retravaillé" : "باب داخلي — صورة توضيحية معدلة"],
           ].map(([src, alt]) => <figure key={src} style={{ margin: 0, position: "relative", height: 245, borderRadius: 18, overflow: "hidden", background: "#eee" }}>
             <Image src={`/images/${src}`} alt={alt} fill sizes="(max-width: 760px) 100vw, 33vw" style={{ objectFit: "cover" }} />
           </figure>)}
         </div>
-        <p style={{ color: "var(--muted)", fontSize: ".8rem", marginTop: 12 }}><BadgeCheck size={15} style={{ verticalAlign: "middle", marginRight: 5 }} />{fr ? "Images fournies par le cabinet. Les détails illustratifs sont à vérifier avant toute communication comme équipement ou service disponible." : "الصور مقدمة من العيادة. يجب التحقق من التفاصيل قبل تقديمها كخدمات أو تجهيزات متاحة."}</p>
+        <p style={{ color: "var(--muted)", fontSize: ".8rem", marginTop: 12 }}><BadgeCheck size={15} style={{ verticalAlign: "middle", marginRight: 5 }} />{fr ? "Images générées à partir des visuels fournis par le cabinet. Les détails illustratifs sont à vérifier avant toute communication comme équipement ou service disponible." : "صور مُنشأة انطلاقاً من الصور المقدمة من العيادة. يجب التحقق من التفاصيل قبل تقديمها كخدمات أو تجهيزات متاحة."}</p>
       </div>
     </section>
   </>;

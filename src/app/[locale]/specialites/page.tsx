@@ -1,9 +1,13 @@
-import { BadgeInfo, Scissors, ShieldCheck, Sparkles, Stethoscope } from "lucide-react";
+import { ArrowUpRight, BadgeInfo } from "lucide-react";
 import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/site-shell";
+import { SpecialtyContactBanner } from "@/components/specialty-contact-banner";
 import { isLocale, localizedPath, pageMetadata, type Locale } from "@/lib/site";
-import Link from "next/link";
+import { specialties } from "@/lib/specialites";
+import "./specialites.css";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -16,33 +20,64 @@ export default async function SpecialitesPage({ params }: { params: Promise<{ lo
   if (!isLocale(value)) notFound();
   const locale: Locale = value;
   const fr = locale === "fr";
-  const fields = fr ? [
-    { title: "Dermatologie médicale", icon: Stethoscope, text: "Informations autour des affections dermatologiques et de la santé de la peau, des cheveux et des ongles.", color: "blue" },
-    { title: "Dermatologie chirurgicale", icon: Scissors, text: "Informations générales sur le champ de la dermatologie chirurgicale. Les actes disponibles doivent être confirmés auprès du cabinet.", color: "green" },
-    { title: "Dermatologie esthétique & laser", icon: Sparkles, text: "Informations générales sur la dermatologie esthétique et le laser. Les traitements effectivement proposés sont à confirmer.", color: "purple" },
-  ] : [
-    { title: "الأمراض الجلدية", icon: Stethoscope, text: "معلومات حول صحة الجلد والشعر والأظافر.", color: "blue" },
-    { title: "جراحة الجلد", icon: Scissors, text: "معلومات عامة عن مجال جراحة الجلد. يرجى تأكيد الخدمات المتاحة مع العيادة.", color: "green" },
-    { title: "الجلدية التجميلية والليزر", icon: Sparkles, text: "معلومات عامة حول الجلدية التجميلية والليزر. يرجى تأكيد العلاجات المتوفرة.", color: "purple" },
-  ];
-  return <>
-    <PageHero locale={locale} eyebrow={fr ? "Nos spécialités" : "تخصصاتنا"} title={fr ? "Les domaines de la dermatologie" : "مجالات طب الجلد"} description={fr ? "Les domaines ci-dessous donnent un aperçu général. Contactez le cabinet pour vérifier la disponibilité d’un examen ou d’un traitement précis." : "تعرض المجالات التالية معلومات عامة. يرجى التواصل مع العيادة للتأكد من توفر فحص أو علاج محدد."} />
-    <section className="section">
-      <div className="container">
-        <div className="specialty-grid">
-          {fields.map(({ title, icon: Icon, text, color }) => <article className={`specialty-card ${color}`} key={title}>
-            <div className="specialty-icon"><Icon size={25} /></div><h3>{title}</h3><p>{text}</p>
-            <Link className="text-link" href={localizedPath(locale, "rendez-vous")}>{fr ? "Contacter le cabinet" : "تواصل مع العيادة"}</Link>
-          </article>)}
+
+  return (
+    <>
+      <PageHero
+        locale={locale}
+        eyebrow={fr ? "Nos spécialités" : "تخصصاتنا"}
+        title={fr ? "Les domaines de la dermatologie" : "مجالات طب الجلد"}
+        description={fr ? "Les domaines ci-dessous donnent un aperçu général. Contactez le cabinet pour vérifier la disponibilité d’un examen ou d’un traitement précis." : "تعرض المجالات التالية معلومات عامة. يرجى التواصل مع العيادة للتأكد من توفر فحص أو علاج محدد."}
+      />
+      <div className="specialites-page">
+      <section className="specialites-catalog">
+        <div className="specialites-shell">
+          <div className="specialites-catalog-heading">
+            <span className="specialites-section-label">{fr ? "Les domaines présentés" : "المجالات المعروضة"}</span>
+            <span className="specialites-section-rule" aria-hidden="true" />
+          </div>
+          <div className="specialites-grid">
+            {specialties.map(({ slug, title, description, image }, index) => (
+              <article className={`specialites-card specialites-card-${index + 1}`} key={slug}>
+                <div className="specialites-card-image">
+                  <Image src={image} alt="" fill sizes="(max-width: 760px) 100vw, (max-width: 980px) 50vw, 34vw" />
+                  <span className="specialites-card-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+                </div>
+                <div className="specialites-card-copy">
+                  <h2>{title[locale]}</h2>
+                  <p>{description[locale]}</p>
+                  <Link href={localizedPath(locale, `specialites/${slug}`)}>
+                    <span>{fr ? "Découvrir cette spécialité" : "اكتشفوا هذا التخصص"}</span>
+                    <ArrowUpRight size={18} aria-hidden="true" />
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
-        <div className="notice" style={{ marginTop: 24 }}><BadgeInfo size={18} style={{ verticalAlign: "middle", marginRight: 7 }} />{fr ? "Les pages de maladies et les prestations détaillées ne seront publiées qu’après validation de leur contenu et de leur disponibilité par le médecin." : "لن يتم نشر صفحات الأمراض والخدمات التفصيلية إلا بعد اعتماد محتواها وتأكيد توفرها من قبل الطبيب."}</div>
+      </section>
+
+      <section className="specialites-editorial">
+        <div className="specialites-shell specialites-editorial-grid">
+          <div className="specialites-editorial-copy">
+            <span className="specialites-section-label">{fr ? "Un accompagnement adapté" : "مواكبة ملائمة"}</span>
+            <h2>{fr ? "Chaque situation dermatologique est différente." : "تختلف كل حالة جلدية عن الأخرى."}</h2>
+            <p>{fr ? "Les informations disponibles sur ce site sont générales et ne remplacent pas un avis médical personnalisé." : "المعلومات الواردة في هذا الموقع عامة ولا تعوض الاستشارة الطبية الشخصية."}</p>
+          </div>
+          <aside className="specialites-validation-note">
+            <span className="specialites-validation-icon"><BadgeInfo size={22} aria-hidden="true" /></span>
+            <p>{fr ? "Les pages de maladies et les prestations détaillées ne seront publiées qu’après validation de leur contenu et de leur disponibilité par le médecin." : "لن يتم نشر صفحات الأمراض والخدمات التفصيلية إلا بعد اعتماد محتواها وتأكيد توفرها من قبل الطبيب."}</p>
+          </aside>
+        </div>
+      </section>
+
+      <SpecialtyContactBanner
+        locale={locale}
+        title={fr ? "Une question sur une spécialité ?" : "لديكم سؤال حول تخصص؟"}
+        description={fr ? "Contactez directement le cabinet pour une information fiable et à jour." : "تواصلوا مباشرة مع العيادة للحصول على معلومات دقيقة ومحدثة."}
+        buttonLabel={fr ? "Nous contacter" : "اتصل بنا"}
+      />
       </div>
-    </section>
-    <section className="section" style={{ paddingTop: 0 }}>
-      <div className="container green-banner">
-        <div><h2>{fr ? "Une question sur une spécialité ?" : "لديكم سؤال حول تخصص؟"}</h2><p>{fr ? "Contactez directement le cabinet pour une information fiable et à jour." : "تواصلوا مباشرة مع العيادة للحصول على معلومات دقيقة ومحدثة."}</p></div>
-        <Link className="button button-primary" href={localizedPath(locale, "contact")}><ShieldCheck size={17} />{fr ? "Nous contacter" : "اتصل بنا"}</Link>
-      </div>
-    </section>
-  </>;
+    </>
+  );
 }

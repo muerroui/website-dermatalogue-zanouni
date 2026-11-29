@@ -1,0 +1,65 @@
+.atlas-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.atlas-background-halo {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  width: min(65%, 900px);
+  height: min(100%, 950px);
+  background: radial-gradient(ellipse at 30% 30%, #5dd4a4, transparent 70%);
+  opacity: 0.08;
+}
+
+.atlas-background-grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.03;
+}
+
+.atlas-background-botanical {
+  position: absolute;
+  inset-inline-start: -5%;
+  inset-block-end: -4%;
+  width: min(38%, 460px);
+  height: auto;
+  color: #c5a869;
+  opacity: 0.07;
+}
+
+.atlas-background-topography {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 0;
+  width: min(58%, 760px);
+  height: min(100%, 940px);
+  color: #c5a869;
+  opacity: 0.07;
+}
+
+.atlas-background:dir(rtl) .atlas-background-botanical,
+.atlas-background:dir(rtl) .atlas-background-topography {
+  transform: scaleX(-1);
+}
+
+@media (max-width: 760px) {
+  .atlas-background-halo {
+    width: 100%;
+    height: min(65%, 700px);
+  }
+
+  .atlas-background-botanical {
+    display: none;
+  }
+
+  .atlas-background-topography {
+    width: 75%;
+    height: min(70%, 700px);
+  }
+}

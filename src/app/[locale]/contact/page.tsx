@@ -1,10 +1,11 @@
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ContactDetails, PageHero } from "@/components/site-shell";
 import { clinic } from "@/config/clinic";
 import { isLocale, localizedPath, pageMetadata, type Locale } from "@/lib/site";
+import "./contact.css";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -24,14 +25,20 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
         <div className="contact-card">
           <h2>{fr ? "Nos coordonnées" : "معلومات التواصل"}</h2>
           <ContactDetails locale={locale} />
-          <div className="notice" style={{ marginTop: 22 }}>{fr ? "Les horaires de consultation sont à confirmer auprès du cabinet. Les informations disponibles en ligne ne permettent pas de confirmer les horaires d’ouverture physique." : "يرجى تأكيد أوقات الاستشارة مباشرة مع العيادة. لا يمكن تأكيد أوقات العمل من المعلومات المتاحة عبر الإنترنت."}</div>
+          <div className="contact-hours">
+            <h3><Clock size={20} aria-hidden="true" />{fr ? "Horaires indicatifs" : "أوقات العمل التقريبية"}</h3>
+            <div className="contact-hours-row"><span>{fr ? "Lundi – vendredi" : "الإثنين – الجمعة"}</span><strong><bdi>09:00 – 17:00</bdi></strong></div>
+            <div className="contact-hours-row"><span>{fr ? "Samedi – dimanche" : "السبت – الأحد"}</span><strong>{fr ? "À confirmer" : "يرجى التأكيد"}</strong></div>
+            <p>{fr ? "Exemple d’horaires, à confirmer auprès du cabinet avant votre visite." : "أوقات للعرض فقط، يرجى تأكيدها مع العيادة قبل الزيارة."}</p>
+          </div>
         </div>
-        <div className="map-link" style={{ minHeight: 360 }}>
-          <div>
+        <div className="map-link contact-map">
+          <iframe src={clinic.mapsEmbedUrl} title={fr ? "Localisation du cabinet sur Google Maps" : "موقع العيادة على خرائط Google"} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+          <div className="contact-map-details">
             <MapPin size={42} />
             <strong>{fr ? "Centre de dermatologie Dr Zanouni" : "مركز الدكتور الزنوني للأمراض الجلدية"}</strong>
             <span>{clinic.address}</span>
-            <Link className="button button-green" href={clinic.mapsUrl} target="_blank" rel="noreferrer" style={{ marginTop: 22 }}>{fr ? "Ouvrir l’itinéraire" : "افتح الاتجاهات"}</Link>
+            <Link className="button button-green" href={clinic.mapsUrl} target="_blank" rel="noreferrer">{fr ? "Ouvrir l’itinéraire" : "افتح الاتجاهات"}</Link>
           </div>
         </div>
       </div>

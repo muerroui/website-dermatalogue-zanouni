@@ -1,32 +1,60 @@
-import { BookOpenCheck, CircleAlert, ShieldCheck } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Sparkles } from "lucide-react";
 import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PageHero } from "@/components/site-shell";
-import { isLocale, pageMetadata, type Locale } from "@/lib/site";
+import { AdviceCard } from "@/components/advice-card";
+import { adviceArticles } from "@/lib/advice";
+import { isLocale, localizedPath, pageMetadata } from "@/lib/site";
+import "./conseils.css";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
-  return pageMetadata(locale, locale === "fr" ? "Conseils dermatologiques" : "نصائح جلدية", locale === "fr" ? "Conseils et informations dermatologiques — contenus en cours de validation médicale." : "نصائح ومعلومات جلدية — المحتوى قيد المراجعة الطبية.", "conseils");
+  return pageMetadata(locale, locale === "fr" ? "Conseils dermatologiques" : "نصائح جلدية", locale === "fr" ? "Explorez nos articles sur la peau, les cheveux et la pigmentation." : "اكتشفوا مقالاتنا عن البشرة والشعر والتصبغات.", "conseils");
 }
 
 export default async function AdvicePage({ params }: { params: Promise<{ locale: string }> }) {
-  const { locale: value } = await params;
-  if (!isLocale(value)) notFound();
-  const locale: Locale = value;
+  const { locale } = await params;
+  if (!isLocale(locale)) notFound();
   const fr = locale === "fr";
-  return <>
-    <PageHero locale={locale} eyebrow={fr ? "Conseils & actualités" : "نصائح ومستجدات"} title={fr ? "Conseils dermatologiques" : "نصائح في طب الجلد"} description={fr ? "Des informations compréhensibles et utiles ont leur place ici — uniquement après relecture et validation médicale." : "مكان للمعلومات المفيدة والواضحة، بعد المراجعة والاعتماد الطبي فقط."} />
-    <section className="section">
-      <div className="container">
-        <div className="contact-card" style={{ maxWidth: 820, margin: "auto", textAlign: "center" }}>
-          <BookOpenCheck size={42} style={{ color: "#b68b2a" }} />
-          <h2 style={{ color: "var(--green-deep)" }}>{fr ? "Les articles arrivent après validation médicale" : "ستُنشر المقالات بعد المراجعة الطبية"}</h2>
-          <p style={{ color: "var(--muted)", lineHeight: 1.75 }}>{fr ? "Aucun article médical n’est publié automatiquement. Les contenus seront préparés, sourcés et validés par un professionnel de santé avant leur mise en ligne." : "لا تُنشر المقالات الطبية تلقائياً. ستتم كتابة المحتويات وإسنادها إلى مصادر ومراجعتها من قبل مختص صحي قبل النشر."}</p>
-          <div className="notice" style={{ textAlign: "left", marginTop: 22 }}><CircleAlert size={18} style={{ verticalAlign: "middle", marginRight: 7 }} />{fr ? "Ce site ne fournit pas de diagnostic. En cas de problème de santé, adressez-vous à un professionnel de santé." : "لا يقدم هذا الموقع تشخيصاً. عند وجود مشكلة صحية، يرجى استشارة مختص صحي."}</div>
-          <div style={{ marginTop: 22 }}><span className="text-link"><ShieldCheck size={16} />{fr ? "Sources et validation prévues pour chaque article" : "سيتم توثيق مصادر ومراجعة كل مقال"}</span></div>
+  const featured = adviceArticles[0];
+  return (
+    <div className="journal">
+      <section className="journal-cover">
+        <div className="journal-shell">
+          <nav className="journal-breadcrumb" aria-label={fr ? "Fil d’Ariane" : "مسار التنقل"}>
+            <Link href={localizedPath(locale)}>{fr ? "Accueil" : "الرئيسية"}</Link><span aria-hidden="true">/</span><span>{fr ? "Conseils" : "النصائح"}</span>
+          </nav>
+          <div className="journal-cover-grid">
+            <div className="journal-cover-copy">
+              <span className="journal-script">{fr ? "Le journal du cabinet" : "مجلة العيادة"}</span>
+              <h1>{fr ? <>Votre peau mérite <em>toute votre attention.</em></> : <>بشرتكم تستحق <em>كل الاهتمام.</em></>}</h1>
+              <p>{fr ? "Des repères pour mieux comprendre votre peau, vos cheveux et les gestes qui les accompagnent au quotidien." : "معلومات تساعدكم على فهم بشرتكم وشعركم والعناية بهما كل يوم."}</p>
+              <a className="journal-cover-link" href="#articles">{fr ? "Explorer les articles" : "اكتشفوا المقالات"} <ArrowDown size={18} aria-hidden="true" /></a>
+            </div>
+            <Link className="journal-cover-art" href={localizedPath(locale, `conseils/${featured.slug}`)} aria-label={fr ? `Lire : ${featured.title.fr}` : `قراءة: ${featured.title.ar}`}>
+              <Image src={featured.image} alt="" fill sizes="(max-width: 760px) 100vw, 55vw" preload />
+              <span className="journal-cover-art-label">{fr ? "À découvrir" : "اكتشفوا"} <ArrowUpRight size={18} aria-hidden="true" /></span>
+            </Link>
+          </div>
         </div>
-      </div>
-    </section>
-  </>;
+      </section>
+
+      <section className="journal-library journal-shell" id="articles">
+        <div className="journal-section-head">
+          <div><span className="journal-script">{fr ? "À votre rythme" : "على مهل"}</span><h2>{fr ? "Les derniers conseils" : "أحدث النصائح"}</h2></div>
+          <p>{fr ? "Trois sujets pour vous accompagner et préparer vos questions." : "ثلاثة مواضيع لمرافقتكم ومساعدتكم على تحضير أسئلتكم."}</p>
+        </div>
+        <p className="journal-review-note">{fr ? "Articles informatifs en attente de validation médicale. Ils ne remplacent pas une consultation." : "مقالات معلوماتية بانتظار المراجعة الطبية، ولا تغني عن الاستشارة."}</p>
+        <div className="journal-grid">{adviceArticles.map((article) => <AdviceCard key={article.slug} article={article} locale={locale} />)}</div>
+      </section>
+
+      <section className="journal-cta journal-shell">
+        <Sparkles size={25} aria-hidden="true" />
+        <div><h2>{fr ? "Une question sur votre peau ?" : "لديكم سؤال عن بشرتكم؟"}</h2><p>{fr ? "Chaque peau a son histoire. Échangeons sur la vôtre." : "لكل بشرة قصتها. لنتحدث عن قصتكم."}</p></div>
+        <Link className="button button-primary" href={localizedPath(locale, "rendez-vous")}>{fr ? "Demander un rendez-vous" : "طلب موعد"} <ArrowUpRight size={17} aria-hidden="true" /></Link>
+      </section>
+    </div>
+  );
 }

@@ -8,8 +8,13 @@ export const clinic = {
   telephoneInternational: "+212530596143",
   whatsapp: "+212663330653",
   whatsappUrl: "https://wa.me/212663330653",
+  email: "contact@dermazanouni.ma",
+  facebookUrl: "https://www.facebook.com/dermazanouni",
+  instagramUrl: "https://www.instagram.com/dermazanouni",
+  youtubeUrl: "https://www.youtube.com/@dermazanouni",
   website: "https://dermazanouni.ma",
   mapsUrl:
     "https://www.google.com/maps/place/Centre+de+dermatologie+Dr+Zanouni/data=!4m2!3m1!1s0x0:0x24f01ec242786950",
+  mapsEmbedUrl: "https://maps.google.com/maps?cid=2661661199463639376&output=embed",
   hours: null,
 } as const;
