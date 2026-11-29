@@ -9,6 +9,12 @@ import { isLocale, localizedPath, pageMetadata, type Locale } from "@/lib/site";
 import { specialties } from "@/lib/specialites";
 import "./specialites.css";
 
+const specialtyOrder: Record<string, number> = {
+  "dermatologie-esthetique-laser": 0,
+  "dermatologie-medicale": 1,
+  "dermatologie-chirurgicale": 2,
+};
+
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   if (!isLocale(locale)) return {};
@@ -20,6 +26,9 @@ export default async function SpecialitesPage({ params }: { params: Promise<{ lo
   if (!isLocale(value)) notFound();
   const locale: Locale = value;
   const fr = locale === "fr";
+  const orderedSpecialties = [...specialties].sort(
+    (a, b) => (specialtyOrder[a.slug] ?? Infinity) - (specialtyOrder[b.slug] ?? Infinity),
+  );
 
   return (
     <>
@@ -37,7 +46,7 @@ export default async function SpecialitesPage({ params }: { params: Promise<{ lo
             <span className="specialites-section-rule" aria-hidden="true" />
           </div>
           <div className="specialites-grid">
-            {specialties.map(({ slug, title, description, image }, index) => (
+            {orderedSpecialties.map(({ slug, title, description, image }, index) => (
               <article className={`specialites-card specialites-card-${index + 1}`} key={slug}>
                 <div className="specialites-card-image">
                   <Image src={image} alt="" fill sizes="(max-width: 760px) 100vw, (max-width: 980px) 50vw, 34vw" />
