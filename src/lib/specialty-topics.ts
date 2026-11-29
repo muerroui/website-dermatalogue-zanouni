@@ -201,7 +201,7 @@ export const specialtyTopics: SpecialtyTopic[] = [
     },
     whenToConsult: {
       eyebrow: t("Signes d’alerte", "دواعي الاستشارة"),
-      title: t("Quand consulter un dermatologue à Kénitra ?", "متى ينبغي استشارة طبيب الجلد في القنيطرة؟"),
+      title: t("Quand consulter pour de l’acné à Kénitra ?", "متى تستشير طبيب الجلد بشأن حب الشباب في القنيطرة؟"),
       intro: t(
         "Une prise en charge précoce limite l’inflammation et réduit le risque de marques durables. Il est recommandé de consulter dans les situations suivantes :",
         "يساعد التدخل الطبي المبكر على تهدئة الالتهاب وتقليل خطر الآثار الدائمة. يُنصح بالاستشارة في الحالات التالية:",
@@ -231,7 +231,7 @@ export const specialtyTopics: SpecialtyTopic[] = [
     },
     careAndTreatments: {
       eyebrow: t("Prise en charge & traitements", "الرعاية والخيارات العلاجية"),
-      title: t("Axes de traitement dermatologique au cabinet", "محاور العلاج الطبي والتجميلي في العيادة"),
+      title: t("Quels traitements contre l’acné et ses cicatrices ?", "ما هي علاجات حب الشباب وآثاره؟"),
       intro: t(
         "Chaque peau réagit différemment. Après examen clinique, le traitement associe selon les besoins des soins médicaux ciblés et, une fois l’inflammation apaisée, des actes complémentaires sur les marques.",
         "تختلف استجابة كل بشرة؛ لذلك يجمع العلاج بعد الفحص السريري بين الأدوية الموجهة، وعند استقرار الالتهاب يمكن اللجوء إلى جلسات تكميلية لتحسين الآثار.",
@@ -277,7 +277,7 @@ export const specialtyTopics: SpecialtyTopic[] = [
     },
     precautions: {
       eyebrow: t("Routine & prévention", "الروتين اليومي والوقاية"),
-      title: t("Les bons gestes au quotidien", "عادات يومية للعناية بالبشرة"),
+      title: t("Soins quotidiens et prévention des marques d’acné", "العناية اليومية والوقاية من آثار حب الشباب"),
       intro: t(
         "En complément du traitement prescrit, des habitudes douces protègent la barrière cutanée et évitent d’entretenir l’inflammation.",
         "بالتوازي مع العلاج الطبي، تساعد العادات اللطيفة على حماية حاجز البشرة وتفادي تفاقم الالتهاب.",

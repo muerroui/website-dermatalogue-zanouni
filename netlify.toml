@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/.well-known/acme-challenge/*"
+  to = "https://app.certkit.io/http-challenge/free/f7c11cdf4544480e9575e0329958de98/:splat"
+  status = 302
+  force = true
