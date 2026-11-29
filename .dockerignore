@@ -1,0 +1,15 @@
+.git
+.github
+.next
+node_modules
+out
+build
+coverage
+image
+maquette
+maquettes
+.env*
+*.pem
+*.tsbuildinfo
+npm-debug.log*
+mobile-hero-screenshot.png

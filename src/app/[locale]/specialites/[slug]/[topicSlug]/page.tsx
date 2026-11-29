@@ -11,6 +11,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { TopicToc } from "@/components/topic-toc";
 import { clinic } from "@/config/clinic";
 import { isLocale, localizedPath, pageMetadata, type Locale } from "@/lib/site";
 import { getSpecialtyBySlug } from "@/lib/specialites";
@@ -266,16 +267,17 @@ export default async function SpecialtyTopicPage({
         </div>
       </section>
 
-      {/* 2. Sommaire interne sticky */}
-      <nav className="topic-editorial-toc" aria-label={copy.anchorsLabel}>
-        <div className="topic-editorial-shell topic-editorial-toc-list">
-          <a href="#comprendre">{copy.anchors.understand}</a>
-          <a href="#quand-consulter">{copy.anchors.consult}</a>
-          <a href="#traitements">{copy.anchors.treatments}</a>
-          <a href="#conseils">{copy.anchors.precautions}</a>
-          <a href="#faq">{copy.anchors.faq}</a>
-        </div>
-      </nav>
+      {/* 2. Sommaire interne sticky avec scroll-spy */}
+      <TopicToc
+        label={copy.anchorsLabel}
+        items={[
+          { id: "comprendre", label: copy.anchors.understand },
+          { id: "quand-consulter", label: copy.anchors.consult },
+          { id: "traitements", label: copy.anchors.treatments },
+          { id: "conseils", label: copy.anchors.precautions },
+          { id: "faq", label: copy.anchors.faq },
+        ]}
+      />
 
       {/* 3. Section « Comprendre [la pathologie / l'acte] » */}
       <section className="topic-editorial-section" id="comprendre" aria-labelledby="topic-understand-title">

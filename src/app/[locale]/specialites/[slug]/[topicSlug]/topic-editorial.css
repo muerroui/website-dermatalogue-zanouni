@@ -223,18 +223,29 @@
   display: inline-flex;
   align-items: center;
   min-height: 38px;
-  padding-inline: 14px;
+  padding-inline: 16px;
   border-radius: 999px;
   color: var(--topic-ink);
   font-size: 0.84rem;
   font-weight: 600;
   white-space: nowrap;
-  transition: background-color 150ms ease, color 150ms ease;
+  transition: background-color 200ms ease, color 200ms ease, box-shadow 200ms ease;
 }
 
 .topic-editorial-toc-list a:hover {
   background: var(--topic-ivory);
   color: var(--topic-green);
+}
+
+.topic-editorial-toc-list a.is-active {
+  background: var(--topic-green);
+  color: #fff;
+  box-shadow: 0 4px 12px rgb(7 60 46 / 18%), inset 0 0 0 1px rgb(228 196 125 / 38%);
+}
+
+.topic-editorial-toc-list a.is-active:hover {
+  background: var(--topic-green);
+  color: #fff;
 }
 
 /* Sections communes */

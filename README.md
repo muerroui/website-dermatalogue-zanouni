@@ -33,6 +33,19 @@ Les horaires ne sont pas publiés car ils doivent être confirmés. Les traiteme
 
 Le site produit des métadonnées localisées, des URL canoniques et `hreflang`, un sitemap XML et un fichier robots. Le domaine de production est configuré sur `https://dermazanouni.ma`. Pour déployer sur Vercel, importer le projet et utiliser les commandes standard `npm run build` et `npm start`.
 
+### Déploiement Docker avec Coolify
+
+Dans Coolify, sélectionner la stratégie **Dockerfile**, conserver le chemin `/Dockerfile`, exposer le port interne `3000` et configurer le domaine `https://dermazanouni.ma`. Le conteneur lance le serveur Next.js de production ; il ne s'agit pas d'un export statique.
+
+Pour tester localement avec Docker :
+
+```bash
+docker build -t website-zanouni .
+docker run --rm -p 3000:3000 website-zanouni
+```
+
+Le domaine DNS, le routage du proxy Coolify et le certificat HTTPS doivent aussi être configurés ; le Dockerfile ne les configure pas.
+
 ## À confirmer avant mise en production
 
 - Exactitude de l'adresse complète et de l'URL Google Maps.

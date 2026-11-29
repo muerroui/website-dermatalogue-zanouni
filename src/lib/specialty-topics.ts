@@ -1,5 +1,9 @@
 import type { Locale } from "@/lib/site";
 import type { LocalizedText } from "@/lib/specialty-pillars";
+import { aestheticTopicsPart1 } from "@/lib/topics/aesthetic-topics-1";
+import { medicalTopicsPart1 } from "@/lib/topics/medical-topics-1";
+import { medicalTopicsPart2 } from "@/lib/topics/medical-topics-2";
+import { surgicalTopics } from "@/lib/topics/surgical-topics";
 
 export type SpecialtyTopicKind = "condition" | "procedure";
 
@@ -130,8 +134,7 @@ export const specialtyTopicCopy = {
   },
 } satisfies Record<Locale, unknown>;
 
-export const specialtyTopics: SpecialtyTopic[] = [
-  {
+const acneTopic: SpecialtyTopic = {
     slug: "acne",
     pillarSlug: "dermatologie-medicale",
     kind: "condition",
@@ -424,7 +427,14 @@ export const specialtyTopics: SpecialtyTopic[] = [
         "احصلوا على تقييم دقيق لنوع البثور وبروتوكول طبي مخصص لتهدئة النوبات والحد من خطر الندبات.",
       ),
     },
-  },
+};
+
+export const specialtyTopics: SpecialtyTopic[] = [
+  acneTopic,
+  ...medicalTopicsPart1,
+  ...medicalTopicsPart2,
+  ...surgicalTopics,
+  ...aestheticTopicsPart1,
 ];
 
 export function getSpecialtyTopicBySlugs(pillarSlug: string, topicSlug: string) {
