@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { CalendarDays, ChevronRight, Menu, X } from "lucide-react";
 import { localizedPath, navigation, type Locale } from "@/lib/site";
+import { LanguageSwitchLink } from "@/components/language-switch-link";
 
 export function MobileNavigation({ locale }: { locale: Locale }) {
   const [open, setOpen] = useState(false);
@@ -98,14 +99,7 @@ export function MobileNavigation({ locale }: { locale: Locale }) {
                 <span className="language-switch-current" aria-current="page" lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
                   {locale === "fr" ? "FR" : "العربية"}
                 </span>
-                <Link
-                  className="language-switch-link"
-                  href={localizedPath(locale === "fr" ? "ar" : "fr")}
-                  lang={locale === "fr" ? "ar" : "fr"}
-                  onClick={close}
-                >
-                  {locale === "fr" ? "العربية" : "Français"}
-                </Link>
+                <LanguageSwitchLink locale={locale} onClick={close} />
               </div>
             </div>
           </nav>

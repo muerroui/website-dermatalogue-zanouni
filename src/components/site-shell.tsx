@@ -4,6 +4,7 @@ import { CalendarDays, ChevronRight, MapPin, Phone, MessageCircle, ArrowUpRight,
 import { clinic } from "@/config/clinic";
 import { localizedPath, navigation, type Locale } from "@/lib/site";
 import { MobileNavigation } from "@/components/mobile-navigation";
+import { LanguageSwitchLink } from "@/components/language-switch-link";
 
 export function SiteHeader({ locale }: { locale: Locale }) {
   const labels = navigation[locale];
@@ -40,9 +41,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
               <span className="language-switch-current" aria-current="page" lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
                 {locale === "fr" ? "FR" : "العربية"}
               </span>
-              <Link className="language-switch-link" href={localizedPath(locale === "fr" ? "ar" : "fr")} lang={locale === "fr" ? "ar" : "fr"}>
-                {locale === "fr" ? "العربية" : "Français"}
-              </Link>
+              <LanguageSwitchLink locale={locale} />
             </div>
             <Link className="button button-primary button-small header-booking" href={booking} aria-label={locale === "fr" ? "Prendre rendez-vous" : "طلب موعد"}>
               <CalendarDays size={16} aria-hidden="true" />
