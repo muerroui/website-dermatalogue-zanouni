@@ -9,7 +9,9 @@ export function isLocale(value: string): value is Locale {
 }
 
 export function localizedPath(locale: Locale, path = "") {
-  return `/${locale}${path ? `/${path.replace(/^\/+|\/+$/g, "")}` : ""}`;
+  const normalizedPath = path.replace(/^\/+|\/+$/g, "");
+  const prefix = locale === "fr" ? "" : `/${locale}`;
+  return `${prefix}${normalizedPath ? `/${normalizedPath}` : ""}` || "/";
 }
 
 export function pageMetadata(locale: Locale, title: string, description: string, path = ""): Metadata {

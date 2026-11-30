@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Le site est disponible sur `http://localhost:3000` et redirige vers `/fr`. Les pages arabes sont sous `/ar`.
+Le site en français est disponible sur `http://localhost:3000` sans préfixe. Les pages arabes sont sous `/ar` ; les anciennes URL `/fr` redirigent vers les URL françaises correspondantes.
 
 ## Scripts
 
