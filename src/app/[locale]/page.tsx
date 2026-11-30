@@ -25,6 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 const specialties = [
   {
+    slug: "dermatologie-medicale",
     title: "Dermatologie médicale",
     arabic: "الأمراض الجلدية",
     description: "Acné, eczéma, taches pigmentaires et troubles des cheveux, du cuir chevelu ou des ongles.",
@@ -34,6 +35,7 @@ const specialties = [
     className: "medical",
   },
   {
+    slug: "dermatologie-chirurgicale",
     title: "Dermatologie chirurgicale",
     arabic: "جراحة الجلد",
     description: "Évaluation des lésions cutanées et des options chirurgicales adaptées après examen médical.",
@@ -43,6 +45,7 @@ const specialties = [
     className: "surgical",
   },
   {
+    slug: "dermatologie-esthetique-laser",
     title: "Dermatologie esthétique et laser",
     arabic: "الجلدية التجميلية والليزر",
     description: "Approches esthétiques et laser pour les préoccupations cutanées, selon l’évaluation médicale.",
@@ -130,14 +133,14 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </section>
 
       <section className="container home-specialties" aria-label={fr ? "Nos spécialités" : "تخصصاتنا"}>
-        {specialties.map(({ title, arabic, description, descriptionAr, image, icon: Icon, className }) => (
-          <article className={`home-specialty ${className}`} key={title}>
+        {specialties.map(({ slug, title, arabic, description, descriptionAr, image, icon: Icon, className }) => (
+          <article className={`home-specialty ${className}`} key={slug}>
             <Image className="home-specialty-art" src={image} alt="" fill sizes="(max-width: 700px) 100vw, 33vw" />
             <div className="home-specialty-content">
               <span className="home-specialty-icon"><Icon size={30} strokeWidth={1.7} aria-hidden="true" /></span>
               <h2>{fr ? title : arabic}</h2>
               <p>{fr ? description : descriptionAr}</p>
-              <Link className="text-link" href={localizedPath(locale, "specialites")}>{fr ? "En savoir plus" : "اكتشف المزيد"} <ArrowRight size={19} aria-hidden="true" /></Link>
+              <Link className="text-link" href={localizedPath(locale, `specialites/${slug}`)}>{fr ? "En savoir plus" : "اكتشف المزيد"} <ArrowRight size={19} aria-hidden="true" /></Link>
             </div>
           </article>
         ))}

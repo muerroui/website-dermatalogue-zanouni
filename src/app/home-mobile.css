@@ -381,7 +381,7 @@
     z-index: 0 !important;
     width: 100%;
     height: 100%;
-    filter: brightness(0.93);
+    filter: brightness(0.84);
   }
 
   .home-specialty-content {
@@ -390,7 +390,7 @@
     width: 100%;
     min-height: auto;
     padding: 16px;
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0.08) 0%, rgba(0, 0, 0, 0.3) 40%, rgba(0, 0, 0, 0.66) 100%);
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.16) 0%, rgba(0, 0, 0, 0.44) 40%, rgba(0, 0, 0, 0.78) 100%);
     color: white;
   }
 
@@ -594,6 +594,8 @@
     color: #d7b76f;
     opacity: 0.88;
     pointer-events: none;
+    margin-top: -5px;
+  margin-right: 5px;
     transform: translateY(-50%) rotate(24deg);
   }
 
@@ -646,7 +648,9 @@
     padding: 10px 11px 8px;
     background: linear-gradient(180deg, transparent 27%, rgba(255, 253, 248, 0.68) 44%, #fffdf8 68%);
     color: inherit;
+    border-radius: 0 50px 0 0;
   }
+
 
   .home-condition-icon {
     position: absolute;
