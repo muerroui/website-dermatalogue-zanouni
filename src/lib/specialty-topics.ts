@@ -1,5 +1,9 @@
 import type { Locale } from "@/lib/site";
 import type { LocalizedText } from "@/lib/specialty-pillars";
+import { aestheticInjectablesTopics } from "@/lib/topics/aesthetic-injectables";
+import { aestheticLasersPart1 } from "@/lib/topics/aesthetic-lasers-1";
+import { aestheticLasersPart2 } from "@/lib/topics/aesthetic-lasers-2";
+import { aestheticSkinHairTopics } from "@/lib/topics/aesthetic-skin-hair";
 import { aestheticTopicsPart1 } from "@/lib/topics/aesthetic-topics-1";
 import { medicalTopicsPart1 } from "@/lib/topics/medical-topics-1";
 import { medicalTopicsPart2 } from "@/lib/topics/medical-topics-2";
@@ -435,6 +439,10 @@ export const specialtyTopics: SpecialtyTopic[] = [
   ...medicalTopicsPart2,
   ...surgicalTopics,
   ...aestheticTopicsPart1,
+  ...aestheticInjectablesTopics,
+  ...aestheticLasersPart1,
+  ...aestheticLasersPart2,
+  ...aestheticSkinHairTopics,
 ];
 
 export function getSpecialtyTopicBySlugs(pillarSlug: string, topicSlug: string) {

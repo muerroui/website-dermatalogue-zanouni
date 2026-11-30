@@ -13,6 +13,7 @@ import {
   specialtyPillarPageCopy,
   specialtyPillars,
 } from "@/lib/specialty-pillars";
+import { getSpecialtyTopicBySlugs } from "@/lib/specialty-topics";
 import "./pillar-editorial.css";
 
 const journeyIcons = {
@@ -174,17 +175,31 @@ export default async function SpecialtyPillarPage({
                 <li className="pillar-editorial-atlas-branch" id={group.slug} key={group.slug}>
                   <h3 className="pillar-editorial-atlas-category">{group.title[locale]}</h3>
                   <ul className="pillar-editorial-atlas-topics">
-                    {group.items.map((entry) => (
-                      <li id={`${group.slug}--${entry.slug}`} key={entry.slug}>
-                        <details>
-                          <summary>
-                            {entry.title[locale]}
-                            <ChevronDown size={15} aria-hidden="true" />
-                          </summary>
-                          <p>{entry.description[locale]}</p>
-                        </details>
-                      </li>
-                    ))}
+                    {group.items.map((entry) => {
+                      const hasTopicPage = Boolean(getSpecialtyTopicBySlugs(pillar.slug, entry.slug));
+                      return (
+                        <li id={`${group.slug}--${entry.slug}`} key={entry.slug}>
+                          <details>
+                            <summary>
+                              {entry.title[locale]}
+                              <ChevronDown size={15} aria-hidden="true" />
+                            </summary>
+                            <div className="pillar-editorial-atlas-panel">
+                              <p>{entry.description[locale]}</p>
+                              {hasTopicPage ? (
+                                <Link
+                                  className="pillar-editorial-atlas-link"
+                                  href={localizedPath(locale, `specialites/${pillar.slug}/${entry.slug}`)}
+                                >
+                                  <span>{copy.atlasReadMore}</span>
+                                  <ArrowUpRight size={15} aria-hidden="true" />
+                                </Link>
+                              ) : null}
+                            </div>
+                          </details>
+                        </li>
+                      );
+                    })}
                   </ul>
                 </li>
               ))}

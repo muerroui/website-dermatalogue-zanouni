@@ -10,6 +10,7 @@ npm run dev
 ```
 
 Le site en français est disponible sur `http://localhost:3000` sans préfixe. Les pages arabes sont sous `/ar` ; les anciennes URL `/fr` redirigent vers les URL françaises correspondantes.
+Pour une nouvelle rubrique localisée, ajouter sa réécriture française dans `next.config.ts`. Les tests de routage s'exécutent avec `node --test tests/routing.test.mjs` lorsque le serveur est démarré.
 
 ## Scripts
 
