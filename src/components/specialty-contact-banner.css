@@ -10,7 +10,7 @@
   width: min(1240px, calc(100% - 56px));
   margin-inline: auto;
   gap: 32px;
-  padding: clamp(30px, 5vw, 58px);
+  padding: clamp(10px,5vw,28px);
   border: 1px solid rgba(220, 192, 129, 0.65);
   border-radius: 20px;
   background: #073c2e;

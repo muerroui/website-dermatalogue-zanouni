@@ -8,8 +8,8 @@ export const specialties = [
       ar: "الأمراض الجلدية",
     },
     description: {
-      fr: "Une question sur votre peau, vos cheveux ou vos ongles ? Le cabinet est à votre écoute pour vous orienter.",
-      ar: "هل لديكم سؤال حول البشرة أو الشعر أو الأظافر؟ العيادة في خدمتكم لتوجيهكم إلى الخطوة المناسبة.",
+      fr: "Diagnostic et prise en charge des maladies de la peau, des cheveux et des ongles : acné, eczéma, psoriasis, chute de cheveux et troubles de la pigmentation.",
+      ar: "تشخيص أمراض الجلد والشعر والأظافر ومتابعتها، بما فيها حب الشباب والأكزيما والصدفية وتساقط الشعر واضطرابات التصبغ.",
     },
     image: "/images/accueil-dermatologie-medicale-hd.webp",
   },
@@ -20,8 +20,8 @@ export const specialties = [
       ar: "جراحة الجلد",
     },
     description: {
-      fr: "Une lésion vous préoccupe ? Contactez le cabinet pour savoir comment elle peut être évaluée et quelles options envisager après examen.",
-      ar: "هل تثير إحدى العلامات الجلدية قلقكم؟ تواصلوا مع العيادة لمعرفة كيفية تقييمها والخيارات الممكنة بعد الفحص.",
+      fr: "Examen des lésions et des bosses cutanées, puis discussion des options de prise en charge chirurgicale selon le diagnostic et les besoins du patient.",
+      ar: "فحص الآفات والنتوءات الجلدية ومناقشة خيارات العلاج الجراحي وفق التشخيص واحتياجات المريض.",
     },
     image: "/images/accueil-dermatologie-chirurgicale-hd.webp",
   },
@@ -29,11 +29,11 @@ export const specialties = [
     slug: "dermatologie-esthetique-laser",
     title: {
       fr: "Dermatologie esthétique & laser",
-      ar: "الجلدية التجميلية والليزر",
+      ar: "طب الجلد والعلاجات بالليزر",
     },
     description: {
-      fr: "Envie d’en savoir plus sur l’esthétique ou le laser ? Contactez le cabinet pour découvrir les possibilités et les prestations proposées.",
-      ar: "ترغبون في معرفة المزيد عن الجلدية التجميلية أو الليزر؟ تواصلوا مع العيادة للتعرّف على الإمكانات المتاحة.",
+      fr: "Soins dermatologiques et traitements au laser pour les cicatrices, les rougeurs ou les troubles de la pigmentation, selon l’évaluation médicale.",
+      ar: "العناية بالجلد والعلاج بالليزر لبعض الندبات والاحمرار واضطرابات التصبغ، وفق التقييم الطبي.",
     },
     image: "/images/accueil-dermatologie-laser-hd.webp",
   },

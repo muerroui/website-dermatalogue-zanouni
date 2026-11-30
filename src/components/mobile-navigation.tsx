@@ -94,14 +94,19 @@ export function MobileNavigation({ locale }: { locale: Locale }) {
                 <span>{locale === "fr" ? "Prendre rendez-vous" : "طلب موعد"}</span>
                 <ChevronRight size={18} aria-hidden="true" />
               </Link>
-              <Link
-                className="mobile-menu-language"
-                href={localizedPath(locale === "fr" ? "ar" : "fr")}
-                lang={locale === "fr" ? "ar" : "fr"}
-                onClick={close}
-              >
-                {locale === "fr" ? "العربية" : "Français"}
-              </Link>
+              <div className="language-switch language-switch-full" role="group" aria-label={locale === "fr" ? "Langue du site" : "لغة الموقع"}>
+                <span className="language-switch-current" aria-current="page" lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
+                  {locale === "fr" ? "FR" : "العربية"}
+                </span>
+                <Link
+                  className="language-switch-link"
+                  href={localizedPath(locale === "fr" ? "ar" : "fr")}
+                  lang={locale === "fr" ? "ar" : "fr"}
+                  onClick={close}
+                >
+                  {locale === "fr" ? "العربية" : "Français"}
+                </Link>
+              </div>
             </div>
           </nav>
         </>

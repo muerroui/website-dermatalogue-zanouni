@@ -22,8 +22,8 @@ export default async function TreatmentsPage({ params }: { params: Promise<{ loc
       <div className="container">
         <div className="contact-card" style={{ maxWidth: 850, margin: "auto" }}>
           <div className="specialty-icon"><Search size={25} /></div>
-          <h2>{fr ? "Catalogue en cours de validation" : "قائمة الخدمات قيد المراجعة"}</h2>
-          <p style={{ color: "var(--muted)", lineHeight: 1.75 }}>{fr ? "Aucun traitement individuel n’est listé ici tant que son indication, ses modalités et sa disponibilité n’ont pas été confirmées par le médecin. Cette précaution évite de publier une information inexacte ou de laisser penser qu’un soin est systématiquement adapté." : "لا نعرض علاجات محددة إلى حين تأكيد دواعيها وطريقة إجرائها وتوفرها من قبل الطبيب، لتجنب نشر معلومات غير دقيقة."}</p>
+          <h2>{fr ? "Soins dermatologiques" : "العلاجات الجلدية"}</h2>
+          <p style={{ color: "var(--muted)", lineHeight: 1.75 }}>{fr ? "Les traitements sont proposés selon votre situation et après évaluation médicale. Contactez le cabinet pour connaître les soins disponibles." : "تُناقش العلاجات المناسبة بعد التقييم الطبي. تواصلوا مع العيادة لمعرفة الخدمات المتوفرة."}</p>
           <div className="notice" style={{ margin: "22px 0" }}><BadgeInfo size={18} style={{ verticalAlign: "middle", marginRight: 7 }} />{fr ? "Les informations du site sont générales et ne remplacent pas une consultation ni un avis médical personnalisé." : "معلومات الموقع عامة ولا تعوض الاستشارة الطبية."}</div>
           <Link className="button button-green" href={localizedPath(locale, "rendez-vous")}><CircleHelp size={17} />{fr ? "Demander une information" : "طلب معلومات"}</Link>
         </div>

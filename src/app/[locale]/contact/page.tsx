@@ -26,10 +26,8 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
           <h2>{fr ? "Nos coordonnées" : "معلومات التواصل"}</h2>
           <ContactDetails locale={locale} />
           <div className="contact-hours">
-            <h3><Clock size={20} aria-hidden="true" />{fr ? "Horaires indicatifs" : "أوقات العمل التقريبية"}</h3>
-            <div className="contact-hours-row"><span>{fr ? "Lundi – vendredi" : "الإثنين – الجمعة"}</span><strong><bdi>09:00 – 17:00</bdi></strong></div>
-            <div className="contact-hours-row"><span>{fr ? "Samedi – dimanche" : "السبت – الأحد"}</span><strong>{fr ? "À confirmer" : "يرجى التأكيد"}</strong></div>
-            <p>{fr ? "Exemple d’horaires, à confirmer auprès du cabinet avant votre visite." : "أوقات للعرض فقط، يرجى تأكيدها مع العيادة قبل الزيارة."}</p>
+            <h3><Clock size={20} aria-hidden="true" />{fr ? "Horaires et disponibilités" : "أوقات العمل والمواعيد المتاحة"}</h3>
+            <p>{fr ? "Horaires : contactez le cabinet pour connaître les disponibilités." : "أوقات العمل: يرجى التواصل مع العيادة لمعرفة المواعيد المتاحة."}</p>
           </div>
         </div>
         <div className="map-link contact-map">

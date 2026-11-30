@@ -10,6 +10,7 @@ import { clinic } from "@/config/clinic";
 import { adviceArticles } from "@/lib/advice";
 import { isLocale, localizedPath, pageMetadata } from "@/lib/site";
 import { HomeReviews } from "@/components/home-reviews";
+import { HomeDocumentLanguage } from "@/components/home-document-language";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -18,8 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     locale,
     locale === "fr" ? "Dermatologue à Kénitra" : "طبيب جلدية في القنيطرة",
     locale === "fr"
-      ? "Coordonnées, accès et informations du Centre de dermatologie Dr Zanouni à Kénitra. Contactez le cabinet pour toute demande de rendez-vous."
-      : "معلومات التواصل والعنوان لمركز الدكتور الزنوني للأمراض الجلدية في القنيطرة.",
+      ? "Dermatologie médicale, chirurgicale et esthétique à Kénitra. Découvrez le cabinet du Dr Zanouni et contactez-nous pour un rendez-vous."
+      : "طب الجلد الطبي والجراحي والتجميلي في القنيطرة. تعرّفوا على عيادة الدكتور الزنوني وتواصلوا معنا لطلب موعد.",
   );
 }
 
@@ -33,6 +34,8 @@ const specialties = [
     image: "/images/accueil-dermatologie-medicale-hd.webp",
     icon: Stethoscope,
     className: "medical",
+    linkFr: "Découvrir la dermatologie médicale",
+    linkAr: "اكتشفوا طب الجلد الطبي",
   },
   {
     slug: "dermatologie-chirurgicale",
@@ -43,24 +46,28 @@ const specialties = [
     image: "/images/accueil-dermatologie-chirurgicale-hd.webp",
     icon: Scissors,
     className: "surgical",
+    linkFr: "Découvrir la dermatologie chirurgicale",
+    linkAr: "اكتشفوا جراحة الجلد",
   },
   {
     slug: "dermatologie-esthetique-laser",
     title: "Dermatologie esthétique et laser",
-    arabic: "الجلدية التجميلية والليزر",
+    arabic: "طب الجلد والعلاجات بالليزر",
     description: "Approches esthétiques et laser pour les préoccupations cutanées, selon l’évaluation médicale.",
-    descriptionAr: "مقاربات تجميلية وتقنيات الليزر لتحسين مظهر البشرة وفق تقييم الطبيب.",
+    descriptionAr: "تقنيات علاجية، منها الليزر، للعناية بمشكلات البشرة وفق تقييم الطبيب.",
     image: "/images/accueil-dermatologie-laser-hd.webp",
     icon: Sparkles,
     className: "laser",
+    linkFr: "Découvrir la dermatologie esthétique et laser",
+    linkAr: "اكتشفوا علاجات الجلد والليزر",
   },
 ];
 
 const conditions = [
-  { fr: "Acné et cicatrices", ar: "حب الشباب والندبات", detail: "Acné, cicatrices et imperfections cutanées.", detailAr: "حب الشباب وآثار البشرة", image: "/images/affection-acne-macro.webp", icon: CircleDot },
-  { fr: "Eczéma et dermatites", ar: "الإكزيما والتهابات الجلد", detail: "Eczéma, dermatites et irritations cutanées.", detailAr: "الجفاف وتهيج البشرة", image: "/images/affection-eczema-macro.webp", icon: Layers },
-  { fr: "Taches et pigmentation", ar: "البقع والتصبغات", detail: "Taches brunes et pigmentation de la peau.", detailAr: "البقع وتغير لون البشرة", image: "/images/affection-pigmentation-macro.webp", icon: Sparkles },
-  { fr: "Cheveux et cuir chevelu", ar: "الشعر وفروة الرأس", detail: "Chute de cheveux et soins du cuir chevelu.", detailAr: "تساقط الشعر وصحته", image: "/images/affection-cheveux-macro.webp", icon: Waves },
+  { fr: "Acné et cicatrices", ar: "حب الشباب والندبات", detail: "Acné, cicatrices et imperfections cutanées.", detailAr: "حب الشباب وآثاره والندبات الجلدية", image: "/images/affection-acne-macro.webp", icon: CircleDot },
+  { fr: "Eczéma et autres dermatites", ar: "الإكزيما والتهابات الجلد الأخرى", detail: "Eczéma, dermatites et irritations cutanées.", detailAr: "الجفاف وتهيج البشرة", image: "/images/affection-eczema-macro.webp", icon: Layers },
+  { fr: "Taches et pigmentation", ar: "البقع والتصبغات", detail: "Taches brunes et troubles de la pigmentation.", detailAr: "البقع وتغير لون البشرة", image: "/images/affection-pigmentation-macro.webp", icon: Sparkles },
+  { fr: "Cheveux et cuir chevelu", ar: "الشعر وفروة الرأس", detail: "Chute de cheveux et soins du cuir chevelu.", detailAr: "تساقط الشعر والعناية بفروة الرأس", image: "/images/affection-cheveux-macro.webp", icon: Waves },
   { fr: "Lésions cutanées", ar: "الآفات الجلدية", detail: "Grains de beauté et lésions cutanées.", detailAr: "الشامات والآفات الجلدية", image: "/images/affection-lesions-macro.webp", icon: ShieldPlus },
   { fr: "Rosacée et maladies inflammatoires", ar: "الوردية والأمراض الجلدية الالتهابية", detail: "Rougeurs et inflammations de la peau.", detailAr: "الاحمرار والالتهابات", image: "/images/affection-inflammation-macro.webp", icon: Flower2 },
 ];
@@ -79,8 +86,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
     medicalSpecialty: "Dermatology",
     address: {
       "@type": "PostalAddress",
-      streetAddress: clinic.address,
+      streetAddress: "Bureau N° 4, Immeuble Al Masjid, Avenue Imam Ali",
       addressLocality: "Kénitra",
+      postalCode: "14012",
       addressCountry: "MA",
     },
   };
@@ -93,6 +101,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
   return (
     <div className="home-page">
+      <HomeDocumentLanguage locale={locale} />
+      <script dangerouslySetInnerHTML={{ __html: `document.documentElement.lang=${JSON.stringify(locale)};document.documentElement.dir=${JSON.stringify(fr ? "ltr" : "rtl")};` }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(clinicSchema).replace(/</g, "\\u003c") }} />
       {/* MOBILE-OPTIMIZED HERO SECTION */}
       <section className="home-hero">
@@ -109,7 +119,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           <div className="home-hero-copy">
             <span className="eyebrow">{fr ? "Votre peau, notre expertise" : "العناية ببشرتكم"}</span>
             <h1>
-              {fr ? <>Centre de <br />Dermatologie <em>Laser <span className="amp">&amp;</span> Esthétique</em></> : <>مركز الأمراض <br />الجلدية <em>الليزر والتجميل</em></>}
+              {fr ? <>Centre de <br />Dermatologie <em>Laser <span className="amp">&amp;</span> Esthétique</em></> : <>مركز طب الجلد <br />والليزر <em>والتجميل</em></>}
             </h1>
             <p className="home-location">{fr ? "Dr. Zanouni · Dermatologue à Kénitra" : "الدكتور الزنوني · طبيب جلدية بالقنيطرة"}</p>
             <p className="home-lead">{fr
@@ -133,14 +143,14 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       </section>
 
       <section className="container home-specialties" aria-label={fr ? "Nos spécialités" : "تخصصاتنا"}>
-        {specialties.map(({ slug, title, arabic, description, descriptionAr, image, icon: Icon, className }) => (
+        {specialties.map(({ slug, title, arabic, description, descriptionAr, image, icon: Icon, className, linkFr, linkAr }) => (
           <article className={`home-specialty ${className}`} key={slug}>
             <Image className="home-specialty-art" src={image} alt="" fill sizes="(max-width: 700px) 100vw, 33vw" />
             <div className="home-specialty-content">
               <span className="home-specialty-icon"><Icon size={30} strokeWidth={1.7} aria-hidden="true" /></span>
               <h2>{fr ? title : arabic}</h2>
               <p>{fr ? description : descriptionAr}</p>
-              <Link className="text-link" href={localizedPath(locale, `specialites/${slug}`)}>{fr ? "En savoir plus" : "اكتشف المزيد"} <ArrowRight size={19} aria-hidden="true" /></Link>
+              <Link className="text-link" href={localizedPath(locale, `specialites/${slug}`)}>{fr ? linkFr : linkAr} <ArrowRight size={19} aria-hidden="true" /></Link>
             </div>
           </article>
         ))}
@@ -161,7 +171,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               <span className="home-conditions-feature-icon"><ShieldCheck size={23} strokeWidth={1.6} aria-hidden="true" /></span>
               <Image src="/images/expertise-dermatologie-3d.webp" alt="" width={1024} height={1536} sizes="(max-width: 700px) 100vw, 30vw" />
               <div className="home-conditions-feature-content">
-                <h3>{fr ? "Une expertise dermatologique à votre écoute" : "الخبرة في طب الجلد في خدمتكم"}</h3>
+                <h3>{fr ? "Une équipe à l’écoute de votre peau" : "الخبرة في طب الجلد في خدمتكم"}</h3>
                 <p>{fr ? "Découvrez les domaines de la dermatologie et contactez le cabinet pour en savoir plus." : "اكتشفوا مجالات طب الجلد وتواصلوا مع العيادة لمعرفة المزيد."}</p>
                 <p className="home-conditions-feature-tagline">{fr ? "Soins de qualité, cadre moderne." : "رعاية جيدة في أجواء عصرية."}</p>
                 <span className="button">{fr ? "Découvrir notre approche" : "اكتشفوا العيادة"} <ArrowRight size={17} aria-hidden="true" /></span>
@@ -197,8 +207,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             <div className="home-trust-rating">
               <Image src="/images/google-g.png" width={256} height={256} alt="" />
               <span className="home-trust-stars" aria-hidden="true">★★★★★</span>
-              <strong dir="ltr">4.8<span>/5</span></strong>
-              <span>{fr ? "Note fictive — exemple" : "تقييم افتراضي للتوضيح"}</span>
+              <strong dir="ltr">5<span>/5</span></strong>
+              <span>{fr ? "Note moyenne Google" : "المعدل على Google"}</span>
             </div>
             <HomeReviews locale={locale} />
           </div>
@@ -210,7 +220,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           <div className="container">
             <div className="home-advice-heading">
               <h2 className="home-section-title">{fr ? "Nos conseils dermatologiques" : "نصائحنا في طب الجلد"}</h2>
-              <p className="home-section-intro">{fr ? "Des articles informatifs en attente de validation médicale." : "مقالات معلوماتية بانتظار المراجعة الطبية."}</p>
+              <p className="home-section-intro">{fr ? "Informations et conseils pour prendre soin de votre peau et de vos cheveux." : "معلومات ونصائح للعناية بالبشرة والشعر."}</p>
               <span className="home-advice-heading-ornament" aria-hidden="true" />
             </div>
             <div className="home-advice-grid">
@@ -218,7 +228,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                 <article className="home-advice-card" key={article.slug}>
                   <div className="home-advice-art">
                     <Image src={article.image} alt="" width={1536} height={1024} sizes="(max-width: 700px) 40vw, (max-width: 900px) 50vw, 25vw" />
-                    <span>{fr ? "À valider" : "بانتظار المراجعة"}</span>
                   </div>
                   <div className="home-advice-card-body">
                     <span className="home-advice-category">{article.category[locale]}</span>
@@ -238,6 +247,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   </Link>
                 </article>
               ))}
+              <div className="home-advice-more">
+                <Link href={localizedPath(locale, "conseils")}>{fr ? "Découvrir nos conseils" : "اكتشفوا نصائحنا"} <ArrowRight size={16} aria-hidden="true" /></Link>
+              </div>
               <div className="home-advice-question">
                 <MessageCircleMore size={46} strokeWidth={1.6} aria-hidden="true" />
                 <h3>{fr ? "Une question ?" : "لديكم سؤال؟"}</h3>
@@ -245,9 +257,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                 <p className="home-advice-question-description-mobile">{fr ? "Contactez directement notre cabinet." : "تواصلوا مباشرة مع عيادتنا."}</p>
                 <Link className="home-advice-contact-link" href={localizedPath(locale, "contact")}><Send size={14} aria-hidden="true" />{fr ? "Nous contacter" : "تواصلوا معنا"} <ArrowRight className="home-advice-arrow" size={14} aria-hidden="true" /></Link>
               </div>
-            </div>
-            <div className="home-advice-more">
-              <Link href={localizedPath(locale, "conseils")}>{fr ? "Découvrir nos conseils" : "اكتشفوا نصائحنا"} <ArrowRight size={16} aria-hidden="true" /></Link>
             </div>
           </div>
         </section>

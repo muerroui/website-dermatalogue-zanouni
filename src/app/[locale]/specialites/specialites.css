@@ -120,7 +120,7 @@
 .specialites-card h2 {
   margin: 0 0 12px;
   color: var(--specialites-forest);
-  font-size: clamp(1.22rem, 1.65vw, 1.5rem);
+  font-size: clamp(1.037rem, 1.4025vw, 1.275rem);
   font-weight: 650;
   line-height: 1.2;
   letter-spacing: -0.035em;
@@ -280,7 +280,7 @@
   }
 
   .specialites-card h2 {
-    font-size: 1.3rem;
+    font-size: 1.105rem;
   }
 
   .specialites-editorial {

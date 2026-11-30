@@ -120,7 +120,7 @@
     gap: 0;
   }
 
-  .site-wrap:has(.home-page) .header .language-link,
+  .site-wrap:has(.home-page) .header .language-switch,
   .site-wrap:has(.home-page) .header .header-booking {
     display: none;
   }
@@ -545,6 +545,7 @@
   .home-conditions-feature-content {
     flex: 1;
     min-width: 0;
+    padding-bottom: 1.5%;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -682,7 +683,7 @@
   }
 
   .home-condition p {
-    font-size: 0.64rem;
+    font-size: 0.74rem;
     margin: 0 0 12px;
     color: var(--muted);
     opacity: 1;
@@ -1269,6 +1270,7 @@
     border-radius: 24px;
     background: linear-gradient(110deg, #0b6949, #004a34);
     text-align: start;
+    margin-top:20px !important;
     box-shadow: 0 5px 15px #17362f2b;
   }
 
@@ -1376,7 +1378,7 @@
 /* CLOSING CTA SECTION - MOBILE */
 @media (max-width: 768px) {
   .home-closing {
-    padding: 20px 0;
+    padding: 10px 0;
   }
 
   .home-closing .container {
@@ -1384,13 +1386,7 @@
   }
 
   .home-cta {
-    display: grid;
-    gap: 16px;
-    align-items: start;
-    padding: 20px;
-    background: linear-gradient(135deg, var(--green-deep), #0a4a3a);
-    border-radius: 16px;
-    color: white;
+    display: none;
   }
 
   .home-cta-icon {
@@ -1636,7 +1632,7 @@
 .site-wrap .footer .footer-links,
 .site-wrap .footer-bottom,
 .site-wrap:has(.home-page) .nav-links,
-.site-wrap:has(.home-page) .language-link,
+.site-wrap:has(.home-page) .language-switch,
 .site-wrap:has(.home-page) .mobile-menu-links,
 .site-wrap:has(.home-page) .mobile-actions,
 .site-wrap:has(.home-page) .mobile-home-actions {

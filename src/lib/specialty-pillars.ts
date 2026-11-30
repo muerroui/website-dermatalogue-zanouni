@@ -120,7 +120,7 @@ export const specialtyPillars: SpecialtyPillar[] = [
         "قد تكون لهذه العلامات أسباب متعددة؛ ويساعد الفحص الطبي على تقييمها.",
         [
           item("acne", "Acné", "حب الشباب", "L’acné est une affection inflammatoire qui peut provoquer points noirs, boutons et parfois cicatrices sur le visage ou le corps.", "حب الشباب حالة التهابية قد تسبب الرؤوس السوداء والبثور وأحياناً الندبات على الوجه أو الجسم."),
-          item("eczema-dermatite-atopique", "Eczéma (dermatite atopique)", "الأكزيما (التهاب الجلد التأتبي)", "L’eczéma atopique se manifeste souvent par une peau sèche, des plaques et des démangeaisons, avec des poussées variables.", "تظهر الأكزيما التأتبية غالباً بجفاف الجلد وبقع مصحوبة بحكة، وقد تتكرر على شكل نوبات متفاوتة."),
+          item("eczema-dermatite-atopique", "Eczéma atopique (dermatite atopique)", "الأكزيما التأتبية (التهاب الجلد التأتبي)", "L’eczéma atopique se manifeste souvent par une peau sèche, des plaques et des démangeaisons, avec des poussées variables.", "تظهر الأكزيما التأتبية غالباً بجفاف الجلد وبقع مصحوبة بحكة، وقد تتكرر على شكل نوبات متفاوتة."),
           item("psoriasis", "Psoriasis", "الصدفية", "Le psoriasis est une maladie inflammatoire chronique pouvant entraîner des plaques épaisses et des squames sur différentes zones du corps.", "الصدفية مرض التهابي مزمن قد يسبب لويحات سميكة وقشوراً في مناطق مختلفة من الجسم."),
           item("rosacee", "Rosacée", "الوردية", "La rosacée touche surtout le visage et peut se traduire par des rougeurs persistantes, une sensibilité cutanée ou de petits boutons.", "تصيب الوردية الوجه بشكل أساسي وقد تظهر باحمرار مستمر أو حساسية في البشرة أو بثور صغيرة."),
         ],
@@ -158,7 +158,7 @@ export const specialtyPillars: SpecialtyPillar[] = [
         "Toute lésion ou évolution préoccupante doit être évaluée par un professionnel de santé.",
         "ينبغي تقييم أي آفة أو تغير مقلق من قبل مهني صحي.",
         [
-          item("lesions-bosses-cutanees", "Lésions et bosses cutanées (lumps & bumps)", "الآفات والنتوءات الجلدية", "Les lésions et bosses cutanées peuvent avoir des origines variées. Une lésion nouvelle ou qui change mérite un avis médical.", "قد تكون للآفات والنتوءات الجلدية أسباب متنوعة. وتستدعي الآفة الجديدة أو المتغيرة رأياً طبياً."),
+          item("lesions-bosses-cutanees", "Lésions et bosses cutanées", "الآفات والنتوءات الجلدية", "Les lésions et bosses cutanées peuvent avoir des origines variées. Une lésion nouvelle ou qui change mérite un avis médical.", "قد تكون للآفات والنتوءات الجلدية أسباب متنوعة. وتستدعي الآفة الجديدة أو المتغيرة رأياً طبياً."),
           item("carcinome-basocellulaire", "Carcinome basocellulaire", "سرطان الخلايا القاعدية", "Le carcinome basocellulaire est un cancer de la peau qui apparaît souvent sur les zones exposées au soleil. Une lésion suspecte doit être examinée.", "سرطان الخلايا القاعدية نوع من سرطان الجلد يظهر غالباً في المناطق المعرضة للشمس. وتحتاج الآفة المشتبه بها إلى فحص."),
           item("carcinome-epidermoide", "Carcinome épidermoïde (spinocellulaire)", "سرطان الخلايا الحرشفية", "Le carcinome épidermoïde est un cancer cutané pouvant se présenter sous différentes formes. Son diagnostic nécessite une évaluation médicale.", "سرطان الخلايا الحرشفية نوع من سرطان الجلد قد يظهر بأشكال مختلفة، ويتطلب تشخيصه تقييماً طبياً."),
           item("melanome", "Mélanome", "الميلانوما", "Le mélanome est un cancer de la peau pouvant apparaître sur une peau saine ou dans un grain de beauté. Une tache qui change doit être examinée.", "الميلانوما نوع من سرطان الجلد قد يظهر على جلد سليم أو ضمن شامة. ويجب فحص أي بقعة تتغير."),
@@ -254,7 +254,7 @@ export const specialtyPillars: SpecialtyPillar[] = [
         "Une évaluation préalable permet de discuter des options adaptées et de leur disponibilité.",
         "يساعد التقييم المسبق على مناقشة الخيارات المناسبة ومدى توفرها.",
         [
-          item("prise-en-charge-lesions-bosses", "Prise en charge des lésions et bosses cutanées (lumps & bumps)", "التعامل مع الآفات والنتوءات الجلدية", "Une bosse ou une lésion cutanée peut nécessiter un examen pour identifier sa nature et discuter d’une éventuelle intervention.", "قد يحتاج النتوء أو الآفة الجلدية إلى فحص لتحديد طبيعته ومناقشة إمكانية التدخل."),
+          item("prise-en-charge-lesions-bosses", "Prise en charge des lésions et bosses cutanées", "التعامل مع الآفات والنتوءات الجلدية", "Une bosse ou une lésion cutanée peut nécessiter un examen pour identifier sa nature et discuter d’une éventuelle intervention.", "قد يحتاج النتوء أو الآفة الجلدية إلى فحص لتحديد طبيعته ومناقشة إمكانية التدخل."),
         ],
       ),
       category(
@@ -302,25 +302,25 @@ export const specialtyPillars: SpecialtyPillar[] = [
     heroImage: "/images/accueil-dermatologie-laser-hd.webp",
     metaTitle: text(
       "Dermatologie esthétique et laser à Kénitra",
-      "الجلدية التجميلية والليزر في القنيطرة",
+      "طب الجلد والعلاجات بالليزر في القنيطرة",
     ),
     metaDescription: text(
       "Informations générales sur les soins esthétiques et le laser. Les indications, appareils et prestations disponibles sont à confirmer auprès du cabinet à Kénitra.",
-      "معلومات عامة حول العناية التجميلية والليزر. يرجى تأكيد الاستطبابات والأجهزة والخدمات المتاحة لدى العيادة بالقنيطرة.",
+      "معلومات حول العناية بالجلد والعلاجات بالليزر في القنيطرة. تواصلوا مع عيادة الدكتور الزنوني لمعرفة الخدمات المتوفرة.",
     ),
     introduction: text(
       "Vous souhaitez discuter d’une demande esthétique ou en savoir plus sur le laser ? Une consultation permet d’aborder vos attentes et les options adaptées à votre profil.",
-      "هل ترغبون في مناقشة طلب تجميلي أو معرفة المزيد عن الليزر؟ تتيح الاستشارة مناقشة توقعاتكم والخيارات المناسبة لحالتكم.",
+      "للاستفسار عن صحة البشرة أو العلاجات بالليزر، تتيح لكم الاستشارة مناقشة حالتكم والخيارات المناسبة مع الطبيب.",
     ),
     consultationReasons: [
       text("Une question sur l’aspect ou la texture de votre peau.", "سؤال حول مظهر بشرتكم أو ملمسها."),
-      text("Une demande concernant les rides, le volume ou une option esthétique.", "طلب يتعلق بالتجاعيد أو حجم الوجه أو أحد الخيارات التجميلية."),
-      text("Un souhait d’en savoir plus sur le laser ou les options pour les cheveux.", "رغبة في معرفة المزيد عن الليزر أو الخيارات المتعلقة بالشعر."),
+      text("Une question sur les changements cutanés ou sur les options de prise en charge adaptées à votre situation.", "سؤال حول التغيرات الجلدية أو خيارات الرعاية المناسبة لحالتكم."),
+      text("Un souhait d’en savoir plus sur le laser ou les options pour les cheveux.", "الاستفسار عن العلاج بالليزر أو عن خيارات التعامل مع تساقط الشعر."),
     ],
     journeySteps: [
       step("conversation", "Écoute & attentes", "الاستماع والتوقعات", "Vous échangez avec le médecin sur votre demande, vos attentes et vos antécédents.", "تتحدثون مع الطبيب عن طلبكم وتوقعاتكم وسوابقكم الطبية."),
       step("examination", "Évaluation de la peau", "تقييم البشرة", "Le médecin examine les caractéristiques de votre peau et tient compte de votre phototype.", "يفحص الطبيب خصائص بشرتكم ويراعي نمطها اللوني."),
-      step("plan", "Choix des options", "اختيار الخيارات المناسبة", "Selon l’évaluation, le médecin présente les options envisageables, leurs précautions et leurs limites.", "بحسب التقييم، يشرح الطبيب الخيارات الممكنة واحتياطاتها وحدودها."),
+      step("plan", "Choix des options", "مناقشة الخيارات المناسبة", "Selon l’évaluation, le médecin présente les options envisageables, leurs précautions et leurs limites.", "بحسب التقييم، يشرح الطبيب الخيارات الممكنة واحتياطاتها وحدودها."),
       step("followUp", "Suivi personnalisé", "متابعة مخصصة", "Si un traitement est envisagé, ses modalités et le suivi sont discutés selon votre situation.", "إذا نُظر في علاج، تُناقش تفاصيله ومتابعته بحسب حالتكم."),
     ],
     categories: [
@@ -362,14 +362,14 @@ export const specialtyPillars: SpecialtyPillar[] = [
       ),
       category(
         "rajeunissement-peau",
-        "Rajeunissement de la peau",
-        "تجديد البشرة",
+        "Soins et traitements de la peau",
+        "العناية بالبشرة وعلاجاتها",
         "Les méthodes éventuelles et leurs précautions sont à discuter selon le profil de chaque personne.",
         "تُناقش الطرق الممكنة واحتياطاتها بحسب حالة كل شخص.",
         "Toute option dépend d’une évaluation et de la confirmation de sa disponibilité au cabinet.",
         "يعتمد أي خيار على التقييم وتأكيد توفره في العيادة.",
         [
-          item("microneedling", "Microneedling (microponcture)", "الوخز بالإبر الدقيقة", "Le microneedling réalise de microponctures dans la peau ; il peut être envisagé pour certaines cicatrices ou irrégularités de texture.", "تُحدث تقنية الوخز بالإبر الدقيقة ثقوباً صغيرة في الجلد، ويمكن النظر فيها لبعض الندبات أو تفاوت الملمس."),
+          item("microneedling", "Microneedling (microponcture)", "الوخز بالإبر الدقيقة", "Le microneedling réalise de fines microponctures dans la peau. Il peut être envisagé pour certaines cicatrices ou irrégularités de texture.", "تُحدث تقنية الوخز بالإبر الدقيقة ثقوباً صغيرة في الجلد، ويمكن النظر فيها لبعض الندبات أو تفاوت الملمس."),
           item("microneedling-radiofrequence", "Microneedling par radiofréquence (RF)", "الوخز بالإبر الدقيقة بالترددات الراديوية", "Le microneedling par radiofréquence associe de fines aiguilles à une énergie thermique pour agir sur certaines irrégularités cutanées.", "يجمع الوخز بالإبر الدقيقة بالترددات الراديوية بين إبر رفيعة وطاقة حرارية للتعامل مع بعض مشكلات البشرة."),
           item("peelings-chimiques", "Peelings chimiques", "التقشير الكيميائي", "Un peeling chimique utilise une solution exfoliante dont la profondeur varie selon la peau et l’objectif recherché.", "يستخدم التقشير الكيميائي محلولاً مقشراً يختلف عمق تأثيره بحسب البشرة والهدف المطلوب."),
           item("dermaplaning", "Dermaplaning", "تقشير البشرة بالأداة", "Le dermaplaning est une exfoliation superficielle réalisée à l’aide d’une lame pour retirer des cellules mortes et le duvet du visage.", "تقشير البشرة بالأداة هو تقشير سطحي يستخدم شفرة لإزالة الخلايا الميتة وزغب الوجه."),
@@ -392,11 +392,11 @@ export const specialtyPillars: SpecialtyPillar[] = [
     ],
     faq: [
       {
-        question: text("Combien de séances de laser ou de soin esthétique faut-il prévoir ?", "كم جلسة ليزر أو عناية تجميلية ينبغي التخطيط لها؟"),
+        question: text("Combien de séances de laser ou de soin esthétique faut-il prévoir ?", "كم جلسة علاج قد أحتاج إليها؟"),
         answer: text("Le nombre éventuel dépend de la demande, de la technique envisagée et de l’évaluation médicale. Il ne peut être déterminé sans consultation.", "يعتمد العدد المحتمل على الطلب والتقنية المقترحة والتقييم الطبي. ولا يمكن تحديده دون استشارة."),
       },
       {
-        question: text("Existe-t-il des contre-indications aux soins esthétiques ou au laser ?", "هل توجد موانع للعناية التجميلية أو الليزر؟"),
+        question: text("Existe-t-il des contre-indications aux soins esthétiques ou au laser ?", "هل توجد موانع لبعض علاجات الجلد أو الليزر؟"),
         answer: text("Les précautions dépendent de la personne et de l’option envisagée. Signalez vos antécédents et traitements au médecin afin qu’il puisse vous renseigner.", "تعتمد الاحتياطات على الشخص والخيار المقترح. أخبروا الطبيب بسوابقكم وعلاجاتكم ليتمكن من إرشادكم."),
       },
       {
@@ -412,7 +412,7 @@ export const specialtyPillars: SpecialtyPillar[] = [
         answer: text("L’exposition au soleil peut nécessiter des précautions avant et après le soin. Demandez au médecin des consignes adaptées à votre peau et à la technique envisagée.", "قد يتطلب التعرض للشمس احتياطات قبل العناية وبعدها. اطلبوا من الطبيب إرشادات تناسب بشرتكم والتقنية المقترحة."),
       },
       {
-        question: text("Quelles suites prévoir après un soin esthétique ou laser ?", "ما الذي يمكن توقعه بعد العناية التجميلية أو جلسة الليزر؟"),
+        question: text("Quelles suites prévoir après un soin esthétique ou laser ?", "ما الذي يمكن توقعه بعد علاج الجلد أو جلسة الليزر؟"),
         answer: text("Les suites et les précautions varient selon la technique et votre peau. Le médecin pourra vous expliquer ce qu’il faut prévoir avant tout soin.", "تختلف الآثار اللاحقة والاحتياطات بحسب التقنية وطبيعة البشرة. يستطيع الطبيب شرح ما ينبغي توقعه قبل أي إجراء."),
       },
     ],

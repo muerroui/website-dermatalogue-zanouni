@@ -36,7 +36,7 @@ export default async function SpecialitesPage({ params }: { params: Promise<{ lo
         locale={locale}
         eyebrow={fr ? "Nos spécialités" : "تخصصاتنا"}
         title={fr ? "Les domaines de la dermatologie" : "مجالات طب الجلد"}
-        description={fr ? "Les domaines ci-dessous donnent un aperçu général. Contactez le cabinet pour vérifier la disponibilité d’un examen ou d’un traitement précis." : "تعرض المجالات التالية معلومات عامة. يرجى التواصل مع العيادة للتأكد من توفر فحص أو علاج محدد."}
+        description={fr ? "Découvrez les domaines de la dermatologie médicale, chirurgicale et esthétique, ainsi que les traitements au laser." : "اكتشفوا مجالات طب الجلد الطبي والجراحي والتجميلي، والعلاجات بالليزر."}
       />
       <div className="specialites-page">
       <section className="specialites-catalog">
@@ -71,11 +71,11 @@ export default async function SpecialitesPage({ params }: { params: Promise<{ lo
           <div className="specialites-editorial-copy">
             <span className="specialites-section-label">{fr ? "Un accompagnement adapté" : "مواكبة ملائمة"}</span>
             <h2>{fr ? "Chaque situation dermatologique est différente." : "تختلف كل حالة جلدية عن الأخرى."}</h2>
-            <p>{fr ? "Les informations disponibles sur ce site sont générales et ne remplacent pas un avis médical personnalisé." : "المعلومات الواردة في هذا الموقع عامة ولا تعوض الاستشارة الطبية الشخصية."}</p>
+            <p>{fr ? "La consultation permet au dermatologue d’examiner votre peau, d’évaluer vos besoins et de discuter avec vous des options adaptées." : "تتيح الاستشارة لطبيب الجلد فحص بشرتكم وتقييم احتياجاتكم ومناقشة الخيارات المناسبة معكم."}</p>
           </div>
           <aside className="specialites-validation-note">
             <span className="specialites-validation-icon"><BadgeInfo size={22} aria-hidden="true" /></span>
-            <p>{fr ? "Les pages de maladies et les prestations détaillées ne seront publiées qu’après validation de leur contenu et de leur disponibilité par le médecin." : "لن يتم نشر صفحات الأمراض والخدمات التفصيلية إلا بعد اعتماد محتواها وتأكيد توفرها من قبل الطبيب."}</p>
+            <p>{fr ? "Pour connaître les soins disponibles au cabinet, contactez notre équipe avant votre visite." : "لمعرفة الخدمات المتوفرة في العيادة، تواصلوا مع فريقنا قبل زيارتكم."}</p>
           </aside>
         </div>
       </section>

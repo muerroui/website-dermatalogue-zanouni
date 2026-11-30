@@ -392,7 +392,7 @@ const acneTopic: SpecialtyTopic = {
       title: t("Pathologies et soins associés", "حالات جلدية وعلاجات مرتبطة"),
       items: [
         {
-          title: t("Eczéma (dermatite atopique)", "الأكزيما (التهاب الجلد التأتبي)"),
+          title: t("Eczéma atopique (dermatite atopique)", "الأكزيما التأتبية (التهاب الجلد التأتبي)"),
           pillarTitle: t("Dermatologie médicale", "الأمراض الجلدية الطبية"),
           description: t(
             "Diagnostic et prise en charge des peaux sèches, plaques et démangeaisons.",

@@ -30,7 +30,7 @@ export default async function CabinetPage({ params }: { params: Promise<{ locale
           <ul className="feature-list">
             <li><MapPin size={19} />{fr ? "Adresse et accès indiqués sur la page Contact" : "العنوان وطرق الوصول في صفحة التواصل"}</li>
             <li><Heart size={19} />{fr ? "Informations pratiques avant votre déplacement" : "معلومات عملية قبل الزيارة"}</li>
-            <li><ShieldCheck size={19} />{fr ? "Aucune qualification ou équipement non vérifié n’est annoncé" : "لا يتم الإعلان عن مؤهلات أو تجهيزات غير مؤكدة"}</li>
+            <li><ShieldCheck size={19} />{fr ? "Pour toute question sur les consultations ou les équipements, contactez le cabinet." : "للاستفسار عن الاستشارات أو التجهيزات، يرجى التواصل مع العيادة."}</li>
           </ul>
         </div>
       </div>

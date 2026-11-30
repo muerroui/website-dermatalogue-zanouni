@@ -3,7 +3,7 @@ export const clinic = {
   shortName: "Centre de Dermatologie",
   city: "Kénitra",
   country: "Maroc",
-  address: "Bureau N° 4, Immeuble Al Masjid, Avenue Al, Avenue Imam Ali, Kenitra 14012",
+  address: "Bureau N° 4, Immeuble Al Masjid, Avenue Imam Ali, Kénitra 14012",
   telephone: "05 30 59 61 43",
   telephoneInternational: "+212530596143",
   whatsapp: "+212663330653",

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { BookOpen, CalendarDays, ChevronRight, Home, LayoutGrid, MapPin, Phone, MessageCircle, ArrowUpRight, Mail, Heart } from "lucide-react";
+import { CalendarDays, ChevronRight, MapPin, Phone, MessageCircle, ArrowUpRight, Mail, Heart } from "lucide-react";
 import { clinic } from "@/config/clinic";
 import { localizedPath, navigation, type Locale } from "@/lib/site";
 import { MobileNavigation } from "@/components/mobile-navigation";
@@ -12,7 +12,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
     <>
       <div className="topline">
         <div className="topline-inner">
-          <a className="topline-location" href={clinic.mapsUrl} target="_blank" rel="noreferrer"><MapPin size={16} aria-hidden="true" />{locale === "fr" ? `${clinic.city}, ${clinic.country}` : "القنيطرة، المغرب"}</a>
+          <a className="topline-location" href={clinic.mapsUrl} target="_blank" rel="noreferrer"><MapPin size={16} aria-hidden="true" />{locale === "fr" ? "Bureau N° 4, Immeuble Al Masjid, Avenue Imam Ali, Kénitra 14012" : "مكتب رقم 4، عمارة المسجد، شارع الإمام علي، القنيطرة 14012"}</a>
           <div className="topline-contact">
             <a href={`tel:${clinic.telephoneInternational}`}><Phone size={15} aria-hidden="true" /><span dir="ltr">{clinic.telephone}</span></a>
             <span className="topline-divider" aria-hidden="true" />
@@ -36,9 +36,14 @@ export function SiteHeader({ locale }: { locale: Locale }) {
             ))}
           </nav>
           <div className="nav-actions">
-            <Link className="language-link" href={localizedPath(locale === "fr" ? "ar" : "fr")} lang={locale === "fr" ? "ar" : "fr"}>
-              {locale === "fr" ? "العربية" : "Français"}
-            </Link>
+            <div className="language-switch" role="group" aria-label={locale === "fr" ? "Langue du site" : "لغة الموقع"}>
+              <span className="language-switch-current" aria-current="page" lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
+                {locale === "fr" ? "FR" : "العربية"}
+              </span>
+              <Link className="language-switch-link" href={localizedPath(locale === "fr" ? "ar" : "fr")} lang={locale === "fr" ? "ar" : "fr"}>
+                {locale === "fr" ? "العربية" : "Français"}
+              </Link>
+            </div>
             <Link className="button button-primary button-small header-booking" href={booking} aria-label={locale === "fr" ? "Prendre rendez-vous" : "طلب موعد"}>
               <CalendarDays size={16} aria-hidden="true" />
               <span className="header-booking-full">{locale === "fr" ? "Prendre rendez-vous" : "طلب موعد"}</span>
@@ -103,7 +108,8 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           </div>
           <div className="footer-address">
             <h3>{french ? "Adresse" : "العنوان"}</h3>
-            <p>{clinic.address}</p>
+            <p className="footer-address-homepage">Bureau N° 4, Immeuble Al Masjid, Avenue Imam Ali, Kénitra 14012</p>
+            <p className="footer-address-default">{clinic.address}</p>
             <p>{french ? "Les horaires de consultation sont à confirmer auprès du cabinet." : "يرجى التواصل مع العيادة لتأكيد أوقات العمل."}</p>
           </div>
           <div className="footer-social">
@@ -145,13 +151,6 @@ export function SiteFrame({ locale, children }: { locale: Locale; children: Reac
         <a href={clinic.whatsappUrl} target="_blank" rel="noreferrer"><MessageCircle size={19} aria-hidden="true" /><span>WhatsApp</span></a>
         <a href={clinic.mapsUrl} target="_blank" rel="noreferrer"><MapPin size={19} aria-hidden="true" /><span>{french ? "Itinéraire" : "الاتجاهات"}</span></a>
         <a href={localizedPath(locale, "rendez-vous")}><CalendarDays size={19} aria-hidden="true" /><span>{french ? "Rendez-vous" : "موعد"}</span></a>
-      </nav>
-      <nav className="mobile-home-actions" aria-label={french ? "Navigation mobile" : "التنقل عبر الهاتف"}>
-        <Link className="mobile-action-home" href={localizedPath(locale)}><Home size={28} aria-hidden="true" /><span>{french ? "Accueil" : "الرئيسية"}</span></Link>
-        <Link href={localizedPath(locale, "specialites")}><LayoutGrid size={28} aria-hidden="true" /><span>{french ? "Services" : "التخصصات"}</span></Link>
-        <Link href={localizedPath(locale, "conseils")}><BookOpen size={28} aria-hidden="true" /><span>{french ? "Conseils" : "نصائح"}</span></Link>
-        <Link href={localizedPath(locale, "contact")}><Phone size={28} aria-hidden="true" /><span>{french ? "Contact" : "اتصل بنا"}</span></Link>
-        <Link href={localizedPath(locale, "rendez-vous")}><CalendarDays size={28} aria-hidden="true" /><span>{french ? "RDV" : "موعد"}</span></Link>
       </nav>
     </div>
   );
