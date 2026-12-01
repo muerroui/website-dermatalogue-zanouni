@@ -8,6 +8,7 @@ import { aestheticTopicsPart1 } from "@/lib/topics/aesthetic-topics-1";
 import { medicalTopicsPart1 } from "@/lib/topics/medical-topics-1";
 import { medicalTopicsPart2 } from "@/lib/topics/medical-topics-2";
 import { surgicalTopics } from "@/lib/topics/surgical-topics";
+import { supplementaryTopics } from "@/lib/topics/supplementary-topics";
 
 export type SpecialtyTopicKind = "condition" | "procedure";
 
@@ -54,7 +55,7 @@ export interface SpecialtyTopic {
     eyebrow: LocalizedText;
     title: LocalizedText;
     definition: LocalizedText;
-    keyPoints: [TopicKeyPoint, TopicKeyPoint, TopicKeyPoint];
+    keyPoints: [TopicKeyPoint, TopicKeyPoint, ...TopicKeyPoint[]];
   };
   whenToConsult: {
     eyebrow: LocalizedText;
@@ -81,6 +82,7 @@ export interface SpecialtyTopic {
     items: TopicFaqItem[];
   };
   eeat: {
+    reviewed?: boolean;
     authorName: string;
     roleLabel: LocalizedText;
     validatedPrefix: LocalizedText;
@@ -92,7 +94,7 @@ export interface SpecialtyTopic {
   related: {
     eyebrow: LocalizedText;
     title: LocalizedText;
-    items: [TopicRelatedLink, TopicRelatedLink, TopicRelatedLink];
+    items: [TopicRelatedLink, TopicRelatedLink, ...TopicRelatedLink[]];
   };
   finalCta: {
     eyebrow: LocalizedText;
@@ -434,6 +436,7 @@ const acneTopic: SpecialtyTopic = {
 };
 
 export const specialtyTopics: SpecialtyTopic[] = [
+  ...supplementaryTopics,
   acneTopic,
   ...medicalTopicsPart1,
   ...medicalTopicsPart2,

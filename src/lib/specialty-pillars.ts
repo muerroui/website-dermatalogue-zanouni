@@ -110,6 +110,9 @@ export const specialtyPillars: SpecialtyPillar[] = [
       step("followUp", "Suivi médical", "المتابعة الطبية", "Évaluation de la réponse au traitement, ajustements si nécessaire et conseils de prévention dans la durée.", "تقييم الاستجابة للعلاج وتعديله عند الحاجة، مع تقديم نصائح للوقاية على المدى الطويل."),
     ],
     categories: [
+      category("examens-imagerie", "Examens et suivi", "الفحوصات والمتابعة", "L’examen clinique peut être complété par des outils de suivi selon la situation.", "يمكن استكمال الفحص السريري بأدوات للمتابعة بحسب الحالة.", "La disponibilité est à confirmer auprès du cabinet.", "يرجى تأكيد التوفر لدى العيادة.", [
+        item("analyse-suivi-peau-imagerie", "Analyse et suivi de la peau par imagerie", "تحليل البشرة ومتابعتها بالتصوير", "Des images cliniques peuvent aider à documenter l’évolution de la peau, avec votre consentement.", "قد تساعد الصور السريرية على توثيق تطور حالة الجلد، بعد موافقتكم."),
+      ]),
       category(
         "affections-inflammatoires",
         "Affections cutanées inflammatoires",
@@ -333,7 +336,6 @@ export const specialtyPillars: SpecialtyPillar[] = [
         "L’indication, les précautions et la disponibilité sont à confirmer avec le médecin.",
         "يرجى تأكيد الاستطباب والاحتياطات ومدى التوفر مع الطبيب.",
         [
-          item("botox-rides", "BOTOX® et relaxants des rides", "البوتوكس® ومرخيات التجاعيد", "Les injections de toxine botulique agissent sur certains muscles responsables des rides d’expression, notamment au front et autour des yeux.", "تؤثر حقن توكسين البوتولينوم في بعض العضلات المسؤولة عن خطوط التعبير، خاصة في الجبهة وحول العينين."),
           item("botox-muscle-masseter", "BOTOX® pour le muscle masséter", "البوتوكس® لعضلة المضغ", "Les injections dans le muscle masséter peuvent être envisagées dans certaines situations liées à la mâchoire, après évaluation médicale.", "يمكن النظر في حقن عضلة المضغ في بعض الحالات المتعلقة بالفك بعد التقييم الطبي."),
           item("agents-comblement-fillers", "Agents de comblement (fillers)", "مواد التعبئة (الفيلر)", "Les agents de comblement sont des produits injectables utilisés pour restaurer des volumes ou atténuer certains plis du visage.", "مواد التعبئة منتجات قابلة للحقن تُستخدم لاستعادة حجم بعض مناطق الوجه أو تخفيف بعض الثنيات."),
           item("radiesse", "Radiesse®", "راديس®", "Radiesse® est un produit injectable à base d’hydroxyapatite de calcium, utilisé dans certaines indications de comblement.", "راديس® منتج قابل للحقن يحتوي على هيدروكسي أباتيت الكالسيوم، ويُستخدم في بعض استطبابات التعبئة."),
@@ -349,7 +351,9 @@ export const specialtyPillars: SpecialtyPillar[] = [
         "Le nom figure dans l’arborescence fournie ; l’équipement, l’indication et la disponibilité sont à confirmer.",
         "يرد الاسم في التصنيف المقدم؛ ويجب تأكيد الجهاز والاستطباب ومدى التوفر.",
         [
-          item("resurfacage-laser-co2", "Resurfaçage au laser CO₂", "تقشير البشرة بليزر CO₂", "Le resurfaçage au laser CO₂ agit sur la surface de la peau et peut être proposé pour certaines cicatrices, rides ou irrégularités de texture.", "يعمل تجديد البشرة بليزر CO₂ على سطح الجلد، وقد يُقترح لبعض الندبات أو التجاعيد أو تفاوت الملمس."),
+          item("resurfacage-laser-co2", "Resurfaçage au laser CO₂", "تقشير البشرة بليزر CO₂", "Le laser CO₂ agit sur la peau et peut être envisagé pour certaines cicatrices après évaluation médicale.", "يعمل ليزر CO₂ على الجلد، وقد يُناقش استخدامه لبعض الندبات بعد التقييم الطبي."),
+          item("detatouage-laser", "Détatouage au laser", "إزالة الوشم بالليزر", "Le retrait de certains tatouages peut être discuté après évaluation ; disponibilité à confirmer.", "يمكن مناقشة إزالة بعض أنواع الوشم بعد التقييم الطبي؛ يرجى تأكيد التوفر."),
+          item("phototherapie-led", "Photothérapie LED dermatologique", "العلاج الضوئي بتقنية LED للأمراض الجلدية", "La lumière LED peut être envisagée en complément pour certaines indications ; disponibilité à confirmer.", "يمكن النظر في ضوء LED علاجاً مكملاً لبعض الحالات؛ يرجى تأكيد التوفر."),
           item("coolpeel", "CoolPeel®", "كول بيل®", "CoolPeel® est une technique de resurfaçage utilisant un laser CO₂ pour agir sur la texture et l’aspect de la peau.", "كول بيل® تقنية لتجديد سطح البشرة تستخدم ليزر CO₂ للتعامل مع ملمس الجلد ومظهره."),
           item("cutera-excel-v", "Cutera Excel V®", "كوتيرا إكسل في®", "Le laser Cutera Excel V® est utilisé dans certaines indications vasculaires et pigmentaires, comme des rougeurs ou des taches cutanées.", "يُستخدم ليزر كوتيرا إكسل في® لبعض الحالات الوعائية والتصبغية، مثل الاحمرار أو البقع الجلدية."),
           item("edge-one-polish", "Edge ONE® Polish", "إيدج وان® بوليش", "Edge ONE® Polish désigne une approche de resurfaçage au laser CO₂ visant l’aspect et la texture de la peau.", "يشير إيدج وان® بوليش إلى أسلوب لتجديد سطح البشرة بليزر CO₂ يستهدف مظهر الجلد وملمسه."),

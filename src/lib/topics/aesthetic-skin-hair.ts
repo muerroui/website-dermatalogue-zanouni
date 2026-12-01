@@ -126,8 +126,8 @@ export const aestheticSkinHairTopics: SpecialtyTopic[] = [
         {
           title: t("4. Comparaison avec le microneedling classique", "4. المقارنة مع الوخز الكلاسيكي"),
           description: t(
-            "Pour des ridules très superficielles ou un entretien plus doux, le microneedling mécanique sans radiofréquence reste indiqué.",
-            "للعناية السطحية الأخف، يظل الوخز الميكانيكي الكلاسيكي خياراً مطروحاً.",
+            "Le médecin peut comparer les deux techniques selon la nature des cicatrices et l’évaluation de la peau.",
+            "يمكن للطبيب مقارنة التقنيتين بحسب طبيعة الندبات وتقييم البشرة.",
           ),
           relatedPath: "specialites/dermatologie-esthetique-laser/microneedling",
           relatedLabel: t("Comparer avec le microneedling classique", "مقارنة مع الوخز الكلاسيكي"),

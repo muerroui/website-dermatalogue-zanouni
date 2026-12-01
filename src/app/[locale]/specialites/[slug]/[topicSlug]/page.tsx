@@ -4,7 +4,6 @@ import {
   CalendarDays,
   CheckCircle2,
   ChevronDown,
-  ShieldCheck,
   Stethoscope,
 } from "lucide-react";
 import type { Metadata } from "next";
@@ -167,13 +166,15 @@ export default async function SpecialtyTopicPage({
     description: topic.metaDescription[locale],
     url: pageUrl,
     dateModified: topic.eeat.updatedAtIso,
-    lastReviewed: topic.eeat.updatedAtIso,
-    reviewedBy: {
-      "@type": "Physician",
-      name: topic.eeat.authorName,
-      medicalSpecialty: "Dermatology",
-      url: `${clinic.website}${localizedPath(locale, "cabinet")}`,
-    },
+    ...(topic.eeat.reviewed === false ? {} : {
+      lastReviewed: topic.eeat.updatedAtIso,
+      reviewedBy: {
+        "@type": "Physician",
+        name: topic.eeat.authorName,
+        medicalSpecialty: "Dermatology",
+        url: `${clinic.website}${localizedPath(locale, "cabinet")}`,
+      },
+    }),
     citation: topic.eeat.sources.map((source) => source[locale]),
     mainEntity: medicalEntitySchema,
   };
@@ -198,7 +199,7 @@ export default async function SpecialtyTopicPage({
       />
 
       {/* 1. Fil d'Ariane + Hero optimisé conversion */}
-      <section className="topic-editorial-hero">
+      <section className={`topic-editorial-hero${topic.kind === "condition" ? " topic-editorial-hero-condition" : ""}`}>
         <div className="topic-editorial-shell">
           <nav
             className="topic-editorial-breadcrumb"
@@ -243,15 +244,6 @@ export default async function SpecialtyTopicPage({
                 ))}
               </ul>
 
-              <p className="topic-editorial-hero-byline">
-                <ShieldCheck size={15} aria-hidden="true" />
-                <span>
-                  {topic.eeat.validatedPrefix[locale]}{" "}
-                  <Link href={localizedPath(locale, "cabinet")}>{topic.eeat.authorName}</Link>
-                  {" · "}
-                  <time dateTime={topic.eeat.updatedAtIso}>{topic.eeat.updatedLabel[locale]}</time>
-                </span>
-              </p>
             </div>
 
             <div className="topic-editorial-hero-media">
@@ -411,28 +403,6 @@ export default async function SpecialtyTopicPage({
               ))}
             </div>
 
-            <aside className="topic-editorial-eeat" aria-label={locale === "fr" ? "Validation médicale" : "الاعتماد الطبي"}>
-              <div className="topic-editorial-eeat-header">
-                <div className="topic-editorial-eeat-author">
-                  <ShieldCheck size={18} aria-hidden="true" />
-                  <span>
-                    {topic.eeat.validatedPrefix[locale]}{" "}
-                    <Link href={localizedPath(locale, "cabinet")}>{topic.eeat.authorName}</Link>
-                    {" — "}
-                    {topic.eeat.roleLabel[locale]}
-                  </span>
-                </div>
-                <time dateTime={topic.eeat.updatedAtIso}>{topic.eeat.updatedLabel[locale]}</time>
-              </div>
-              <div className="topic-editorial-eeat-sources">
-                <span>{topic.eeat.sourcesLabel[locale]}</span>
-                <ul>
-                  {topic.eeat.sources.map((source) => (
-                    <li key={source.fr}>{source[locale]}</li>
-                  ))}
-                </ul>
-              </div>
-            </aside>
           </div>
         </div>
       </section>

@@ -26,10 +26,10 @@ export const medicalTopicsPart2: SpecialtyTopic[] = [
       "Apparition d’une grosseur sous la peau, d’un kyste, d’une excroissance ou d’une lésion qui évolue : faites-la examiner avec précision au cabinet à Kénitra.",
       "ظهور كتلة تحت الجلد أو كيس دهني أو زائدة جلدية متغيرة: اخضعوا لفحص جلدي دقيق لتحديد طبيعتها والخطوة المناسبة في القنيطرة.",
     ),
-    heroImage: "/images/affection-lesions-3d.webp",
+    heroImage: "/images/illustration-lesions-medicale.webp",
     heroImageAlt: t(
-      "Illustration médicale d’une lésion cutanée nodulaire examinée en dermatologie",
-      "رسم طبي توضيحي لآفة أو عقدة جلدية تخضع للتقييم السريري",
+      "Illustration stylisée de différentes bosses à la surface et sous la peau",
+      "رسم توضيحي لنتوءات مختلفة على سطح الجلد وتحته",
     ),
     secondaryImage: "/images/illustration-dermatologie.webp",
     secondaryImageAlt: t(
@@ -314,10 +314,10 @@ export const medicalTopicsPart2: SpecialtyTopic[] = [
       "Petite perle translucide ou plaie qui ne cicatrise pas sur le visage ou le cou : un dépistage précoce au cabinet à Kénitra permet un diagnostic précis et une prise en charge adaptée.",
       "نتوء صغير شفاف أو جرح لا يلتئم على الوجه أو الرقبة: يتيح الفحص المبكر في عيادتنا بالقنيطرة تشخيصاً دقيقاً وتوجيهاً علاجياً سريعاً.",
     ),
-    heroImage: "/images/affection-lesions-3d.webp",
+    heroImage: "/images/illustration-carcinome-basocellulaire-medicale.webp",
     heroImageAlt: t(
-      "Illustration médicale d’une lésion cutanée analysée pour dépister un carcinome basocellulaire",
-      "رسم طبي يوضح فحص آفة جلدية للكشف عن سرطان الخلايا القاعدية",
+      "Illustration stylisée d’une lésion évoquant une forme de carcinome basocellulaire",
+      "رسم توضيحي لآفة قد تشبه أحد أشكال سرطان الخلايا القاعدية",
     ),
     secondaryImage: "/images/conseil-soleil.webp",
     secondaryImageAlt: t(
@@ -602,10 +602,10 @@ export const medicalTopicsPart2: SpecialtyTopic[] = [
       "Croûte rugueuse persistante, lésion bourgeonnante ou ulcération sur une zone exposée au soleil : un examen dermatologique rapide à Kénitra permet d’agir sans délai.",
       "قشرة خشنة مستمرة أو تقرح ينمو على منطقة معرضة للشمس: يمكّنكم الفحص الطبي السريع في القنيطرة من التشخيص الدقيق والتعامل المناسب.",
     ),
-    heroImage: "/images/affection-lesions-3d.webp",
+    heroImage: "/images/illustration-carcinome-epidermoide-medicale.webp",
     heroImageAlt: t(
-      "Illustration médicale d’une lésion kératosique ou ulcérée évaluée pour carcinome épidermoïde",
-      "رسم طبي توضيحي لآفة متقرنة أو متقرحة قيد الفحص للكشف عن سرطان الخلايا الحرشفية",
+      "Illustration stylisée d’une lésion évoquant une forme de carcinome épidermoïde",
+      "رسم توضيحي لآفة قد تشبه أحد أشكال سرطان الخلايا الحرشفية",
     ),
     secondaryImage: "/images/conseil-soleil.webp",
     secondaryImageAlt: t(
@@ -890,10 +890,10 @@ export const medicalTopicsPart2: SpecialtyTopic[] = [
       "Un grain de beauté qui change d’aspect ou une tache pigmentée nouvelle et atypique : l’examen au dermatoscope à Kénitra permet un repérage précoce déterminant.",
       "شامة يتغير شكلها أو بقعة داكنة جديدة غير مألوفة: يتيح الفحص بمنظار الجلد في القنيطرة الكشف المبكر الحاسم.",
     ),
-    heroImage: "/images/affection-pigmentation-3d.webp",
+    heroImage: "/images/illustration-melanome-medicale.webp",
     heroImageAlt: t(
-      "Illustration médicale d’une lésion pigmentée analysée pour le dépistage du mélanome",
-      "رسم طبي توضيحي لبقعة صبغية تخضع للفحص للكشف عن الميلانوما",
+      "Illustration stylisée d’une lésion pigmentée évoquant une forme de mélanome",
+      "رسم توضيحي لآفة صبغية قد تشبه أحد أشكال الميلانوما",
     ),
     secondaryImage: "/images/conseil-pigmentation.webp",
     secondaryImageAlt: t(

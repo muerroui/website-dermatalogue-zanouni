@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Geist, Geist_Mono, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import "./home-mobile.css";
@@ -32,7 +33,17 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="fr" className={`${geistSans.variable} ${geistMono.variable} ${playfairDisplay.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Script id="google-tag-data-layer" strategy="beforeInteractive">
+          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`}
+        </Script>
+        <Script
+          id="google-tag-manager"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-TNXQT249"
+          strategy="afterInteractive"
+        />
+      </body>
     </html>
   );
 }

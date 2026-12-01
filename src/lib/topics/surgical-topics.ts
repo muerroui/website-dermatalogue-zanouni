@@ -681,6 +681,10 @@ export const surgicalTopics: SpecialtyTopic[] = [
       ),
       axes: [
         {
+          title: t("Laser CO₂ pour certaines lésions bénignes", "ليزر ثاني أكسيد الكربون لبعض الآفات الحميدة"),
+          description: t("Après examen et confirmation du caractère bénin, le laser CO₂ peut être discuté pour certaines lésions sélectionnées, notamment certaines verrues. Une lésion suspecte nécessite une évaluation et, si indiqué, une biopsie plutôt qu’une destruction au laser. Disponibilité à confirmer auprès du cabinet.", "بعد الفحص والتأكد من أن الآفة حميدة، يمكن مناقشة ليزر ثاني أكسيد الكربون لبعض الآفات المختارة، ومنها بعض الثآليل. أما الآفة المشتبه بها فتحتاج إلى تقييم وخزعة عند الحاجة بدلاً من إتلافها بالليزر. يرجى تأكيد توفر الإجراء لدى العيادة."),
+        },
+        {
           title: t("1. Cas d’un kyste chaud (abcédé)", "1. التعامل مع الكيس الملتهب حاداً"),
           description: t(
             "Si le kyste est très rouge et douloureux le jour de la visite, un drainage ou un traitement médical est d’abord privilégié ; l’exérèse de la coque est programmée quelques semaines plus tard.",
@@ -804,9 +808,10 @@ export const surgicalTopics: SpecialtyTopic[] = [
       ],
     },
     eeat: {
+      reviewed: false,
       authorName: "Dr. Zanouni",
       roleLabel: t("Dermatologue à Kénitra", "أخصائي الأمراض الجلدية بالقنيطرة"),
-      validatedPrefix: t("Contenu médical rédigé et validé par", "محتوى طبي محرر ومعتمد من طرف"),
+      validatedPrefix: t("Mise à jour à faire valider par", "تحتاج التحديثات إلى مراجعة طبية من"),
       updatedAtIso: "2026-11-29",
       updatedLabel: t("Mise à jour : novembre 2026", "آخر تحديث: نوفمبر 2026"),
       sourcesLabel: t("Références cliniques :", "المراجع السريرية:"),

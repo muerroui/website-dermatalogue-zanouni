@@ -299,8 +299,8 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
       "تقشير البشرة بليزر CO₂ في القنيطرة | د. الزنوني",
     ),
     metaDescription: t(
-      "Resurfaçage cutané au laser CO₂ fractionné (cicatrices d’acné, rides, texture). Indications, éviction sociale et sécurité au Centre Dr. Zanouni à Kénitra.",
-      "تجديد البشرة بليزر CO₂ الجزئي لعلاج ندبات حب الشباب والتجاعيد العميقة. الموانع وفترة النقاهة في مركز الدكتور الزنوني بالقنيطرة.",
+      "Informations sur le laser CO₂ fractionné pour certaines cicatrices, ses précautions et sa disponibilité au cabinet à Kénitra.",
+      "معلومات عن ليزر CO₂ الجزئي لبعض الندبات واحتياطاته ومدى توفره في العيادة بالقنيطرة.",
     ),
     title: t(
       "Resurfaçage au laser CO₂",
@@ -309,8 +309,8 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
     breadcrumbLabel: t("Laser CO₂", "ليزر CO₂"),
     eyebrow: t("Dermatologie esthétique & laser", "الجلدية التجميلية والليزر"),
     heroIntro: t(
-      "Laser ablatif fractionné de référence pour remodeler en profondeur certaines cicatrices d’acné, rides installées et irrégularités de texture. Indication et disponibilité confirmées au cabinet à Kénitra.",
-      "تقنية ليزر استئصالي جزئي تُستخدم لتجديد البشرة بعمق وتحسين ندبات حب الشباب والتجاعيد المترسخة؛ يتم تقييم ملاءمتها وتوفرها في عيادتنا بالقنيطرة.",
+      "Le laser CO₂ fractionné peut être envisagé pour certaines cicatrices. Son indication et sa disponibilité sont à confirmer au cabinet à Kénitra.",
+      "قد يُناقش استخدام ليزر CO₂ الجزئي لبعض الندبات بعد التقييم الطبي وتأكيد توفره في العيادة بالقنيطرة.",
     ),
     heroImage: "/images/illustration-laser.webp",
     heroImageAlt: t(
@@ -343,13 +343,6 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
           ),
         },
         {
-          title: t("Photovieillissement et rides marquées", "التجاعيد المترسخة وأضرار الشمس"),
-          description: t(
-            "Indiqué pour certaines ridules péribuccales, périorbitaires ou aspect froissé lié au soleil chronique.",
-            "يُستخدم لبعض التجاعيد المحيطة بالفم والعينين وتأثيرات الشمس التراكمية.",
-          ),
-        },
-        {
           title: t("Prudence sur phototypes III à V", "حذر خاص في المغرب للبشرة III-V"),
           description: t(
             "Sur les peaux mates fréquentes au Maroc, le laser CO₂ classique comporte un risque plus élevé d’hyperpigmentation post-inflammatoire : la saison hivernale et la préparation sont cruciales.",
@@ -369,10 +362,6 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
         t(
           "Cicatrices d’acné en creux résistantes à des approches plus douces.",
           "ندبات حب الشباب العميقة التي لم تستجب بشكل كافٍ للوسائل الأخف.",
-        ),
-        t(
-          "Rides marquées du contour de la bouche, des joues ou paupières sur peau adaptée.",
-          "تجاعيد واضحة حول الفم أو الخدين لدى البشرة الملائمة طبياً.",
         ),
         t(
           "Cicatrices post-traumatiques ou chirurgicales stabilisées en relief ou déprimées.",
@@ -587,7 +576,7 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
       "تقنية CoolPeel® بالليزر في القنيطرة | د. الزنوني",
     ),
     metaDescription: t(
-      "Informations sur CoolPeel® : resurfaçage CO₂ très superficiel à suites légères (texture, pores, éclat). Disponibilité à confirmer au Centre Dr. Zanouni à Kénitra.",
+      "Informations sur la technique laser CO₂ CoolPeel®, son évaluation médicale et sa disponibilité au cabinet à Kénitra.",
       "معلومات حول تقنية CoolPeel® لتجديد سطح البشرة بليزر CO₂ الخفيف وبفترة تعافٍ قصيرة. تأكيد التوفر في مركز الدكتور الزنوني بالقنيطرة.",
     ),
     title: t(
@@ -597,7 +586,7 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
     breadcrumbLabel: t("CoolPeel®", "كول بيل CoolPeel®"),
     eyebrow: t("Dermatologie esthétique & laser", "الجلدية التجميلية والليزر"),
     heroIntro: t(
-      "Un resurfaçage superficiel par impulsions CO₂ ultra-courtes visant à lisser le grain de peau avec moins d’échauffement profond. Disponibilité et indication à confirmer à Kénitra.",
+      "CoolPeel® utilise des impulsions de laser CO₂ sur la peau. Son indication et sa disponibilité sont à confirmer après évaluation médicale.",
       "تقنية لتجديد الطبقة السطحية للبشرة بنبضات CO₂ فائقة القصر لتقليل الحرارة الزائدة وتقصير فترة التعافي؛ ويُؤكد توفرها وملاءمتها في القنيطرة.",
     ),
     heroImage: "/images/illustration-laser.webp",
@@ -624,13 +613,6 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
       ),
       keyPoints: [
         {
-          title: t("Grain de peau et pores", "ملمس البشرة والمسام"),
-          description: t(
-            "Vise l’amélioration de la texture cutanée, de l’éclat du teint, des pores dilatés et des ridules très superficielles.",
-            "يستهدف تنعيم الملمس، تضييق المسام الظاهرة، وتقليل الخطوط الدقيقة السطحية.",
-          ),
-        },
-        {
           title: t("Suites plus légères", "تعافٍ أسرع وأخف"),
           description: t(
             "Pas de suintement lourd : rougeur modérée et sensation de peau sèche ou légèrement rugueuse (« papier de verre fin ») pendant 2 à 3 jours.",
@@ -654,14 +636,6 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
         "يحدد الفحص السريري ما إذا كان هذا النمط الخفيف كافياً أم يلزم إجراء أعمق:",
       ),
       signs: [
-        t(
-          "Teint terne, irrégularités superficielles de texture et pores dilatés.",
-          "بهتان البشرة، خشونة الملمس السطحي واتساع المسام.",
-        ),
-        t(
-          "Ridules débutantes du visage sur patient souhaitant une éviction sociale très courte.",
-          "خطوط دقيقة مبكرة مع الرغبة في العودة السريعة للعمل والأنشطة.",
-        ),
         t(
           "Entretien léger post-acné lorsque les marques sont principalement superficielles.",
           "عناية تكميلية بعد حب الشباب إذا كانت الآثار سطحية بالأساس.",
@@ -700,8 +674,8 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
         {
           title: t("4. Choix entre CoolPeel® et CO₂ classique", "4. المقارنة مع ليزر CO₂ العميق"),
           description: t(
-            "Pour un relissage profond des rides ou cicatrices marquées, un resurfaçage CO₂ standard ou un laser non ablatif Frax® est comparé en consultation.",
-            "للندبات العميقة أو التجاعيد الواضحة، يُقارن مع ليزر CO₂ الكلاسيكي أو ليزر Frax® في الاستشارة.",
+            "Pour certaines cicatrices marquées, les options et leurs précautions sont discutées en consultation.",
+            "تُناقش خيارات التعامل مع بعض الندبات الواضحة واحتياطاتها خلال الاستشارة.",
           ),
           relatedPath: "specialites/dermatologie-esthetique-laser/resurfacage-laser-co2",
           relatedLabel: t("Comparer avec le laser CO₂ classique", "مقارنة مع ليزر CO₂ الكلاسيكي"),
@@ -825,8 +799,8 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
           title: t("Resurfaçage au laser CO₂", "تجديد البشرة بليزر CO₂"),
           pillarTitle: t("Dermatologie esthétique & laser", "الجلدية التجميلية والليزر"),
           description: t(
-            "Approche ablative plus profonde pour cicatrices et rides marquées.",
-            "تقنية أعمق للندبات الواضحة والتجاعيد المترسخة.",
+            "Technique pouvant être envisagée pour certaines cicatrices après évaluation.",
+            "تقنية قد تُناقش لبعض الندبات بعد التقييم الطبي.",
           ),
           path: "specialites/dermatologie-esthetique-laser/resurfacage-laser-co2",
         },
@@ -881,8 +855,8 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
     breadcrumbLabel: t("Edge ONE® Polish", "Edge ONE® Polish"),
     eyebrow: t("Dermatologie esthétique & laser", "الجلدية التجميلية والليزر"),
     heroIntro: t(
-      "Approche de resurfaçage fractionné superficiel visant à affiner le grain de peau et l’éclat avec une récupération maîtrisée. Disponibilité à confirmer auprès du cabinet à Kénitra.",
-      "إجراء سطحي لطيف بليزر CO₂ الجزئي لتحسين نعومة البشرة وإشراقتها مع فترة تعافٍ محدودة؛ يُرجى تأكيد توفره وملاءمته في القنيطرة.",
+      "Edge ONE® Polish est une technique de laser CO₂ fractionné. Son indication et sa disponibilité sont à confirmer après évaluation médicale.",
+      "إيدج وان بوليش تقنية تستخدم ليزر CO₂ الجزئي. تُناقش ملاءمتها بعد التقييم الطبي وتأكيد توفرها في العيادة.",
     ),
     heroImage: "/images/illustration-laser.webp",
     heroImageAlt: t(
@@ -896,7 +870,7 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
     ),
     reassurancePoints: [
       t("Ciblage épidermique superficiel", "تركيز على الطبقة السطحية للبشرة"),
-      t("Texture, pores & ridules fines", "تحسين الملمس والمسام والخطوط الدقيقة"),
+      t("Évaluation médicale préalable", "تقييم طبي مسبق"),
       t("Disponibilité à confirmer au cabinet", "تأكيد التوفر والملاءمة مع الطبيب"),
     ],
     understand: {
@@ -941,10 +915,6 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
         t(
           "Peau présentant de fines irrégularités de surface ou un manque d’éclat.",
           "بشرة تعاني من تفاوت سطحي خفيف في الملمس أو بهتان.",
-        ),
-        t(
-          "Ridules débutantes et signes modérés d’exposition solaire.",
-          "خطوط دقيقة مبكرة وتأثيرات شمسية سطحية.",
         ),
         t(
           "Besoin de comparer les options disponibles au cabinet (laser fractionné, peelings ou microneedling).",
@@ -1037,8 +1007,8 @@ export const aestheticLasersPart1: SpecialtyTopic[] = [
             "ما الفرق بينه وبين تقشير CO₂ العميق؟",
           ),
           answer: t(
-            "Le mode « Polish » reste volontairement très superficiel pour raccourcir les suites, alors que le resurfaçage CO₂ classique agit plus en profondeur sur des cicatrices ou rides marquées avec une éviction de 5 à 10 jours.",
-            "يقتصر هذا النمط على السطح لتقصير فترة النقاهة، بينما يتعمق ليزر CO₂ التقليدي أكثر لعلاج الندبات والتجاعيد الواضحة مع فترة تعافٍ أطول.",
+            "Le mode « Polish » est superficiel. Le médecin explique les différences entre les techniques, leurs indications et leurs suites.",
+            "يعمل نمط «Polish» بشكل سطحي. يشرح الطبيب الفروق بين التقنيات واستطباباتها وفترة التعافي.",
           ),
         },
         {

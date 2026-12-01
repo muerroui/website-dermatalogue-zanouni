@@ -581,8 +581,8 @@ export const aestheticLasersPart2: SpecialtyTopic[] = [
       "ليزر LaserMD Ultra® في القنيطرة | د. الزنوني",
     ),
     metaDescription: t(
-      "Informations médicales sur le laser thulium 1927 nm LaserMD Ultra® (éclat, pores, taches superficielles). Disponibilité à confirmer au Centre Dr. Zanouni à Kénitra.",
-      "معلومات طبية حول ليزر الثوليوم LaserMD Ultra® لتوحيد اللون وتنقية المسام وعلاج التصبغات السطحية. تأكيد التوفر في مركز الدكتور الزنوني بالقنيطرة.",
+      "Informations sur le laser thulium 1927 nm LaserMD Ultra® et certaines taches superficielles. Disponibilité à confirmer au cabinet à Kénitra.",
+      "معلومات عن ليزر الثوليوم LaserMD Ultra® لبعض التصبغات السطحية. يرجى تأكيد توفره في العيادة بالقنيطرة.",
     ),
     title: t(
       "LaserMD Ultra® (laser thulium 1927 nm)",
@@ -591,8 +591,8 @@ export const aestheticLasersPart2: SpecialtyTopic[] = [
     breadcrumbLabel: t("LaserMD Ultra®", "LaserMD Ultra®"),
     eyebrow: t("Dermatologie esthétique & laser", "الجلدية التجميلية والليزر"),
     heroIntro: t(
-      "Laser fractionné non ablatif au thulium (1927 nm) ciblant la jonction dermo-épidermique pour l’éclat, les pores et certaines taches superficielles. Disponibilité à confirmer au cabinet à Kénitra.",
-      "ليزر ثوليوم جزئي غير استئصالي (1927 نانومتر) يعمل في الطبقات السطحية لتعزيز النضارة وتنعيم المسام وتخفيف التصبغات السطحية؛ ويُؤكد توفره في القنيطرة.",
+      "Le laser fractionné au thulium (1927 nm) peut être discuté pour certaines taches superficielles après évaluation médicale. Disponibilité à confirmer au cabinet à Kénitra.",
+      "قد يُناقش استخدام ليزر الثوليوم الجزئي (1927 نانومتر) لبعض التصبغات السطحية بعد التقييم الطبي وتأكيد توفره في العيادة بالقنيطرة.",
     ),
     heroImage: "/images/illustration-laser.webp",
     heroImageAlt: t(
@@ -618,13 +618,6 @@ export const aestheticLasersPart2: SpecialtyTopic[] = [
       ),
       keyPoints: [
         {
-          title: t("Éclat et teint irrégulier", "النضارة وتجانس اللون"),
-          description: t(
-            "Utilisé pour raviver un teint terne, lisser la texture fine et réduire l’apparence des pores.",
-            "يُستخدم لإعادة الإشراقة للبشرة الباهتة وتنعيم الملمس وتخفيف مظهر المسام.",
-          ),
-        },
-        {
           title: t("Taches superficielles et phototypes mats", "التصبغات السطحية والبشرة السمراء"),
           description: t(
             "À faible énergie et avec protection solaire stricte, il peut être paramétré sur différents phototypes ; une prudence particulière reste de mise dans le mélasma.",
@@ -649,16 +642,8 @@ export const aestheticLasersPart2: SpecialtyTopic[] = [
       ),
       signs: [
         t(
-          "Teint terne, grain de peau irrégulier ou pores dilatés.",
-          "بهتان اللون أو عدم تجانس الملمس أو اتساع المسام.",
-        ),
-        t(
           "Taches pigmentaires superficielles vérifiées bénignes au dermatoscope.",
           "تصبغات شمسية سطحية تم التأكد من سلامتها بالمنظار الجلدي.",
-        ),
-        t(
-          "Souhait d’un soin rajeunissant progressif avec suites discrètes.",
-          "الرغبة في تجديد لطيف للبشرة مع فترة تعافٍ قصيرة.",
         ),
       ],
     },
@@ -906,13 +891,6 @@ export const aestheticLasersPart2: SpecialtyTopic[] = [
           description: t(
             "Aide à atténuer le fond érythémateux diffus des joues lorsque la peau est stabilisée, en complément des soins médicaux.",
             "يساعد على تخفيف الاحمرار العام في الخدين كعناية مكملة بعد استقرار البشرة طبياً.",
-          ),
-        },
-        {
-          title: t("Pores dilatés et grain de peau", "المسام الواسعة وملمس البشرة"),
-          description: t(
-            "Amélioration progressive de l’homogénéité du teint, des ridules très fines et de l’éclat global.",
-            "تحسن تدريجي في نعومة البشرة ومظهر المسام وإشراقة الوجه.",
           ),
         },
         {

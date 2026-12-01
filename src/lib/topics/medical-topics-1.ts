@@ -316,7 +316,7 @@ export const medicalTopicsPart1: SpecialtyTopic[] = [
       "Bouffées de chaleur, rougeurs persistantes des joues ou petits vaisseaux visibles : identifiez la forme de votre rosacée et apaisez votre peau au cabinet à Kénitra.",
       "هبات ساخنة أو احمرار مستمر في الخدين أو شعيرات دموية ظاهرة: حدّدوا نوع الوردية واحصلوا على رعاية طبية مخصصة لبشرتكم في القنيطرة.",
     ),
-    heroImage: "/images/affection-inflammation-3d.webp",
+    heroImage: "/images/illustration-rosacee-medicale.webp",
     heroImageAlt: t(
       "Illustration médicale de la réactivité vasculaire et inflammatoire cutanée dans la rosacée",
       "رسم طبي توضيحي لتمدد الأوعية الدقيقة والالتهاب السطحي في مرض الوردية",
@@ -608,10 +608,10 @@ export const medicalTopicsPart1: SpecialtyTopic[] = [
       "Plaques rouges couvertes de squames blanches sur les coudes, genoux ou le cuir chevelu : bénéficiez d’un suivi dermatologique structuré à Kénitra pour contrôler durablement les poussées.",
       "لويحات حمراء مغطاة بقشور فضية في المرفقين أو الركبتين أو فروة الرأس: استفيدوا من متابعة طبية منتظمة للسيطرة على الصدفية في القنيطرة.",
     ),
-    heroImage: "/images/affection-inflammation-3d.webp",
+    heroImage: "/images/illustration-psoriasis-medicale.webp",
     heroImageAlt: t(
-      "Illustration médicale du renouvellement épidermique accéléré dans le psoriasis en plaques",
-      "رسم طبي يوضح تسارع تجدد خلايا البشرة وتكون القشور في مرض الصدفية",
+      "Illustration stylisée d’une plaque cutanée squameuse évoquant le psoriasis",
+      "رسم توضيحي للويحة جلدية متقشرة توحي بالصدفية",
     ),
     secondaryImage: "/images/journal-cheveux-nature-morte.webp",
     secondaryImageAlt: t(
@@ -896,10 +896,10 @@ export const medicalTopicsPart1: SpecialtyTopic[] = [
       "Apparition de taches dépigmentées blanches sur la peau : obtenez un diagnostic dermatologique rigoureux et un accompagnement médical adapté à votre phototype à Kénitra.",
       "ظهور بقع بيضاء خالية من الصبغة على الجلد: احصلوا على تشخيص طبي دقيق وخطة رعاية ملائمة للون بشرتكم في القنيطرة.",
     ),
-    heroImage: "/images/affection-pigmentation-3d.webp",
+    heroImage: "/images/illustration-vitiligo-medicale.webp",
     heroImageAlt: t(
-      "Illustration médicale des mélanocytes et de la dépigmentation cutanée dans le vitiligo",
-      "رسم طبي توضيحي لخلايا الميلانين وفقدان الصبغة في حالات البهاق",
+      "Illustration stylisée d’une zone de peau dépigmentée évoquant le vitiligo",
+      "رسم توضيحي لمنطقة جلدية فاقدة للصبغة توحي بالبهاق",
     ),
     secondaryImage: "/images/journal-pigmentation-nature-morte.webp",
     secondaryImageAlt: t(
@@ -1184,10 +1184,10 @@ export const medicalTopicsPart1: SpecialtyTopic[] = [
       "Perte de densité diffuse, dégarnissement progressif ou plaques localisées : identifiez la cause exacte de votre chute de cheveux grâce à un bilan dermatologique à Kénitra.",
       "تساقط كثيف، تراجع خط الشعر أو فراغات موضعية: حدّدوا السبب الحقيقي لتساقط الشعر عبر فحص طبي متخصص لفروة الرأس في القنيطرة.",
     ),
-    heroImage: "/images/affection-cheveux-3d.webp",
+    heroImage: "/images/illustration-chute-cheveux-medicale.webp",
     heroImageAlt: t(
-      "Illustration médicale du follicule pileux et du cycle de croissance du cheveu",
-      "رسم طبي توضيحي لبصيلة الشعر ودورة نموها في فروة الرأس",
+      "Illustration stylisée des follicules pileux et d’une diminution de la densité des cheveux",
+      "رسم توضيحي لبصيلات الشعر وانخفاض كثافة الشعر",
     ),
     secondaryImage: "/images/journal-cheveux-nature-morte.webp",
     secondaryImageAlt: t(

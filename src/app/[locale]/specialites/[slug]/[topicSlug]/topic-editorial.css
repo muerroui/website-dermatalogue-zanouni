@@ -195,6 +195,38 @@
   object-fit: cover;
 }
 
+/* Les fiches maladie privilégient un format de consultation plus compact. */
+.topic-editorial-hero-condition {
+  padding-block-end: 36px;
+  background: #eef2ec;
+}
+
+.topic-editorial-hero-condition .topic-editorial-hero-layout {
+  grid-template-columns: minmax(0, 1.5fr) minmax(260px, 0.7fr);
+  gap: clamp(32px, 6vw, 88px);
+  margin-block-start: 28px;
+}
+
+.topic-editorial-hero-condition .topic-editorial-hero-copy h1 {
+  margin-block: 12px 14px;
+  font-size: clamp(2.25rem, 3.5vw, 3.3rem);
+}
+
+.topic-editorial-hero-condition .topic-editorial-hero-media {
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+.topic-editorial-hero-condition .topic-editorial-actions {
+  margin-block-start: 20px;
+}
+
+.topic-editorial-hero-condition .topic-editorial-reassurance {
+  margin-block-start: 20px;
+  padding-block-start: 14px;
+}
+
 /* 2. Sommaire interne sticky */
 .topic-editorial-toc {
   position: sticky;
@@ -735,6 +767,11 @@
 
 /* Responsive tablette (650px - 960px) : éviter les grilles 2 ou 3 colonnes serrées */
 @media (max-width: 960px) {
+  .topic-editorial-hero-condition .topic-editorial-hero-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
   .topic-editorial-hero-layout,
   .topic-editorial-split,
   .topic-editorial-key-points,
@@ -755,6 +792,10 @@
 }
 
 @media (max-width: 760px) {
+  .topic-editorial-hero-condition .topic-editorial-hero-copy h1 {
+    font-size: clamp(2rem, 8vw, 2.8rem);
+  }
+
   .topic-editorial-shell {
     width: calc(100% - 36px);
   }

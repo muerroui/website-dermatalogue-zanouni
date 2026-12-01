@@ -345,13 +345,6 @@ export const aestheticTopicsPart1: SpecialtyTopic[] = [
           ),
         },
         {
-          title: t("Qualité de peau et pores", "جودة البشرة والمسام"),
-          description: t(
-            "Contribue à lisser le grain de peau, atténuer certaines ridules superficielles et raffermir modérément le derme.",
-            "يساهم في تنعيم ملمس البشرة وتخفيف الخطوط الدقيقة السطحية وتحسين نضارتها.",
-          ),
-        },
-        {
           title: t("Distinction avec le Microneedling RF", "التمييز عن الوخز بالترددات الراديوية"),
           description: t(
             "Le microneedling classique reste purement mécanique, alors que le microneedling RF associe des micro-aiguilles isolées à une chaleur dermique profonde.",
