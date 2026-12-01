@@ -123,6 +123,10 @@ export const specialtyPillars: SpecialtyPillar[] = [
         "قد تكون لهذه العلامات أسباب متعددة؛ ويساعد الفحص الطبي على تقييمها.",
         [
           item("acne", "Acné", "حب الشباب", "L’acné est une affection inflammatoire qui peut provoquer points noirs, boutons et parfois cicatrices sur le visage ou le corps.", "حب الشباب حالة التهابية قد تسبب الرؤوس السوداء والبثور وأحياناً الندبات على الوجه أو الجسم."),
+          item("urticaire", "Urticaire", "الشرى", "Des plaques qui démangent peuvent apparaître puis disparaître ; leur cause et leur évolution varient.", "قد تظهر انتبارات مصحوبة بحكة ثم تختفي، وتختلف أسبابها وتطورها."),
+          item("dermatite-seborrheique", "Dermatite séborrhéique", "التهاب الجلد الدهني", "Des plaques et des squames peuvent toucher le cuir chevelu et certaines zones du visage.", "قد تظهر بقع وقشور في فروة الرأس وبعض مناطق الوجه."),
+          item("maladie-verneuil", "Maladie de Verneuil", "التهاب الغدد العرقية القيحي", "Des nodules douloureux et récidivants peuvent apparaître dans les plis cutanés.", "قد تظهر عقيدات مؤلمة ومتكررة في ثنيات الجلد."),
+          item("lichen-plan", "Lichen plan", "الحزاز المسطح", "Une affection inflammatoire pouvant toucher la peau, les muqueuses ou les ongles.", "حالة التهابية قد تصيب الجلد أو الأغشية المخاطية أو الأظافر."),
           item("eczema-dermatite-atopique", "Eczéma atopique (dermatite atopique)", "الأكزيما التأتبية (التهاب الجلد التأتبي)", "L’eczéma atopique se manifeste souvent par une peau sèche, des plaques et des démangeaisons, avec des poussées variables.", "تظهر الأكزيما التأتبية غالباً بجفاف الجلد وبقع مصحوبة بحكة، وقد تتكرر على شكل نوبات متفاوتة."),
           item("psoriasis", "Psoriasis", "الصدفية", "Le psoriasis est une maladie inflammatoire chronique pouvant entraîner des plaques épaisses et des squames sur différentes zones du corps.", "الصدفية مرض التهابي مزمن قد يسبب لويحات سميكة وقشوراً في مناطق مختلفة من الجسم."),
           item("rosacee", "Rosacée", "الوردية", "La rosacée touche surtout le visage et peut se traduire par des rougeurs persistantes, une sensibilité cutanée ou de petits boutons.", "تصيب الوردية الوجه بشكل أساسي وقد تظهر باحمرار مستمر أو حساسية في البشرة أو بثور صغيرة."),
@@ -138,6 +142,7 @@ export const specialtyPillars: SpecialtyPillar[] = [
         "يستحق تغير التصبغ تقييماً يراعي تطوره.",
         [
           item("vitiligo", "Vitiligo", "البهاق", "Le vitiligo entraîne une perte de pigmentation par zones, visible sous forme de taches plus claires sur la peau.", "يسبب البهاق فقدان التصبغ في مناطق محددة، فتظهر بقع أفتح من لون الجلد المحيط."),
+          item("melasma", "Mélasma", "الكلف", "Des taches pigmentées peuvent apparaître notamment sur le visage.", "قد تظهر بقع صبغية، خاصة على الوجه."),
         ],
       ),
       category(
@@ -150,6 +155,8 @@ export const specialtyPillars: SpecialtyPillar[] = [
         "يمكن مناقشة تطور تساقط الشعر وسياقه مع طبيب الجلد.",
         [
           item("chute-cheveux-alopecie", "Chute de cheveux (alopécie)", "تساقط الشعر (الثعلبة)", "La chute de cheveux peut être diffuse ou localisée et avoir plusieurs causes. L’examen du cuir chevelu aide à orienter le diagnostic.", "قد يكون تساقط الشعر منتشراً أو موضعياً وله أسباب متعددة. ويساعد فحص فروة الرأس على توجيه التشخيص."),
+          item("pelade", "Pelade", "الثعلبة البقعية", "Une chute localisée des cheveux nécessite un examen pour en déterminer la cause.", "يحتاج تساقط الشعر الموضعي إلى فحص لتحديد سببه."),
+          item("teigne", "Teigne du cuir chevelu", "سعفة فروة الرأس", "Une infection fongique du cuir chevelu peut provoquer des plaques squameuses et une chute de cheveux.", "قد تسبب عدوى فطرية في فروة الرأس بقعاً متقشرة وتساقط الشعر."),
         ],
       ),
       category(
@@ -162,12 +169,23 @@ export const specialtyPillars: SpecialtyPillar[] = [
         "ينبغي تقييم أي آفة أو تغير مقلق من قبل مهني صحي.",
         [
           item("lesions-bosses-cutanees", "Lésions et bosses cutanées", "الآفات والنتوءات الجلدية", "Les lésions et bosses cutanées peuvent avoir des origines variées. Une lésion nouvelle ou qui change mérite un avis médical.", "قد تكون للآفات والنتوءات الجلدية أسباب متنوعة. وتستدعي الآفة الجديدة أو المتغيرة رأياً طبياً."),
+          item("verrues", "Verrues", "الثآليل", "Les verrues sont des lésions virales dont la prise en charge dépend de leur localisation et de leur évolution.", "الثآليل آفات فيروسية تعتمد رعايتها على موقعها وتطورها."),
+          item("cicatrices-cheloides", "Cicatrices chéloïdes", "الندبات الجدريّة", "Certaines cicatrices épaisses dépassent les limites de la blessure initiale et nécessitent une évaluation.", "قد تتجاوز بعض الندبات السميكة حدود الجرح الأصلي وتحتاج إلى تقييم."),
           item("carcinome-basocellulaire", "Carcinome basocellulaire", "سرطان الخلايا القاعدية", "Le carcinome basocellulaire est un cancer de la peau qui apparaît souvent sur les zones exposées au soleil. Une lésion suspecte doit être examinée.", "سرطان الخلايا القاعدية نوع من سرطان الجلد يظهر غالباً في المناطق المعرضة للشمس. وتحتاج الآفة المشتبه بها إلى فحص."),
           item("carcinome-epidermoide", "Carcinome épidermoïde (spinocellulaire)", "سرطان الخلايا الحرشفية", "Le carcinome épidermoïde est un cancer cutané pouvant se présenter sous différentes formes. Son diagnostic nécessite une évaluation médicale.", "سرطان الخلايا الحرشفية نوع من سرطان الجلد قد يظهر بأشكال مختلفة، ويتطلب تشخيصه تقييماً طبياً."),
           item("melanome", "Mélanome", "الميلانوما", "Le mélanome est un cancer de la peau pouvant apparaître sur une peau saine ou dans un grain de beauté. Une tache qui change doit être examinée.", "الميلانوما نوع من سرطان الجلد قد يظهر على جلد سليم أو ضمن شامة. ويجب فحص أي بقعة تتغير."),
           item("depistage-cancer-peau", "Dépistage du cancer de la peau", "الكشف عن سرطان الجلد", "L’examen de la peau permet de rechercher des lésions suspectes et de discuter du suivi adapté à vos antécédents et à votre situation.", "يساعد فحص الجلد على البحث عن الآفات المشتبه بها ومناقشة المتابعة المناسبة بحسب السوابق والحالة."),
         ],
       ),
+      category("infections-cutanees", "Infections et infestations cutanées", "الالتهابات والعدوى الجلدية", "Les lésions infectieuses ont des causes variées et nécessitent une prise en charge adaptée.", "تختلف أسباب العدوى الجلدية وتتطلب رعاية مناسبة.", "L’examen permet de discuter du diagnostic et des soins adaptés.", "يساعد الفحص على مناقشة التشخيص والرعاية المناسبة.", [
+        item("mycoses-cutanees", "Mycoses cutanées", "الفطريات الجلدية", "Les infections fongiques de la peau peuvent prendre différents aspects.", "قد تظهر الالتهابات الفطرية للجلد بأشكال مختلفة."),
+        item("mycose-ongles", "Mycose des ongles", "فطريات الأظافر", "Une modification de l’ongle peut nécessiter un examen et parfois un prélèvement.", "قد يتطلب تغير الظفر فحصاً وأحياناً أخذ عينة."),
+        item("pityriasis-versicolor", "Pityriasis versicolor", "النخالية المبرقشة", "Cette affection superficielle peut entraîner des taches plus claires ou plus foncées.", "قد تسبب هذه الحالة السطحية بقعاً أفتح أو أغمق من لون الجلد."),
+        item("gale", "Gale", "الجرب", "La gale est une infestation cutanée qui provoque souvent des démangeaisons.", "الجرب إصابة جلدية طفيلية تسبب الحكة غالباً."),
+        item("zona", "Zona", "الحزام الناري", "Une éruption douloureuse localisée peut nécessiter une consultation rapide.", "قد يتطلب طفح موضعي مؤلم استشارة طبية سريعة."),
+        item("herpes", "Herpès cutané", "الهربس الجلدي", "Des lésions vésiculeuses peuvent être évaluées et prises en charge selon leur localisation.", "يمكن تقييم الآفات الحويصلية وعلاجها بحسب موقعها."),
+        item("impetigo", "Impétigo", "القوباء", "Cette infection bactérienne de la peau nécessite une évaluation et des soins adaptés.", "تحتاج هذه العدوى البكتيرية الجلدية إلى تقييم ورعاية مناسبة."),
+      ]),
       category(
         "traitements-specialises",
         "Traitement spécialisé",

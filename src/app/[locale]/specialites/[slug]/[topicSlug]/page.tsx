@@ -2,9 +2,15 @@ import {
   ArrowDown,
   ArrowUpRight,
   CalendarDays,
-  CheckCircle2,
   ChevronDown,
   Stethoscope,
+  ShieldCheck,
+  Layers,
+  Search,
+  Star,
+  Activity,
+  Microscope,
+  SlidersHorizontal,
 } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
@@ -180,7 +186,7 @@ export default async function SpecialtyTopicPage({
   };
 
   return (
-    <div className="topic-editorial">
+    <div className="topic-editorial topic-condition">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c") }}
@@ -199,7 +205,7 @@ export default async function SpecialtyTopicPage({
       />
 
       {/* 1. Fil d'Ariane + Hero optimisé conversion */}
-      <section className={`topic-editorial-hero${topic.kind === "condition" ? " topic-editorial-hero-condition" : ""}`}>
+      <section className="topic-editorial-hero topic-editorial-hero-condition">
         <div className="topic-editorial-shell">
           <nav
             className="topic-editorial-breadcrumb"
@@ -235,15 +241,6 @@ export default async function SpecialtyTopicPage({
                 </a>
               </div>
 
-              <ul className="topic-editorial-reassurance">
-                {topic.reassurancePoints.map((point) => (
-                  <li key={point.fr}>
-                    <CheckCircle2 size={16} aria-hidden="true" />
-                    <span>{point[locale]}</span>
-                  </li>
-                ))}
-              </ul>
-
             </div>
 
             <div className="topic-editorial-hero-media">
@@ -256,6 +253,12 @@ export default async function SpecialtyTopicPage({
               />
             </div>
           </div>
+          <ul className="topic-editorial-reassurance condition-reassurance">
+            {topic.reassurancePoints.map((point, index) => {
+              const Icon = [ShieldCheck, Layers, Star][index] ?? ShieldCheck;
+              return <li key={point.fr}><span className="condition-icon"><Icon size={22} aria-hidden="true" /></span><span>{point[locale]}</span></li>;
+            })}
+          </ul>
         </div>
       </section>
 
@@ -268,6 +271,7 @@ export default async function SpecialtyTopicPage({
           { id: "traitements", label: copy.anchors.treatments },
           { id: "conseils", label: copy.anchors.precautions },
           { id: "faq", label: copy.anchors.faq },
+          { id: "associes", label: locale === "fr" ? "À découvrir" : "مواضيع ذات صلة" },
         ]}
       />
 
@@ -281,12 +285,15 @@ export default async function SpecialtyTopicPage({
           <div className="topic-editorial-understand-body">
             <p>{topic.understand.definition[locale]}</p>
             <ul className="topic-editorial-key-points">
-              {topic.understand.keyPoints.map((point) => (
+              {topic.understand.keyPoints.map((point, index) => {
+                const Icon = [Activity, Layers, Search][index % 3];
+                return (
                 <li key={point.title.fr}>
+                  <span className="condition-icon"><Icon size={22} aria-hidden="true" /></span>
                   <h3>{point.title[locale]}</h3>
                   <p>{point.description[locale]}</p>
                 </li>
-              ))}
+              )})}
             </ul>
           </div>
         </div>
@@ -325,10 +332,14 @@ export default async function SpecialtyTopicPage({
             <p>{topic.careAndTreatments.intro[locale]}</p>
           </div>
 
-          <div className="topic-editorial-axes">
-            {topic.careAndTreatments.axes.map((axis) => (
+          <div className={`topic-editorial-axes${topic.careAndTreatments.layout === "steps" ? " condition-steps" : ""}`}>
+            {topic.careAndTreatments.axes.map((axis, index) => {
+              const Icon = [Stethoscope, Microscope, SlidersHorizontal, ShieldCheck][index % 4];
+              return (
               <article className="topic-editorial-axis-card" key={axis.title.fr}>
                 <div>
+                  <span className="condition-icon"><Icon size={24} aria-hidden="true" /></span>
+                  {topic.careAndTreatments.layout === "steps" && <span className="condition-step-number">{index + 1}</span>}
                   <h3>{axis.title[locale]}</h3>
                   <p>{axis.description[locale]}</p>
                 </div>
@@ -342,7 +353,7 @@ export default async function SpecialtyTopicPage({
                   </Link>
                 ) : null}
               </article>
-            ))}
+            )})}
           </div>
 
           <p className="topic-editorial-medical-note">
@@ -368,14 +379,16 @@ export default async function SpecialtyTopicPage({
               />
             </div>
           </div>
-          <ul className="topic-editorial-precautions-list">
-            {topic.precautions.items.map((item) => (
-              <li key={item.title.fr}>
-                <h3>{item.title[locale]}</h3>
-                <p>{item.description[locale]}</p>
-              </li>
-            ))}
-          </ul>
+          <div className="topic-editorial-precautions-list condition-advice-panel">
+            {(["avoid", "recommend", "neutral"] as const).map((type) => {
+              const items = topic.precautions.items.filter((item) => (item.type ?? "neutral") === type);
+              if (!items.length) return null;
+              return <div className={`condition-advice-group condition-advice-${type}`} key={type}>
+                {type !== "neutral" && <h3>{type === "avoid" ? (locale === "fr" ? "À éviter" : "ما ينبغي تجنبه") : (locale === "fr" ? "À privilégier" : "ما يُنصح به")}</h3>}
+                <ul>{items.map((item) => <li key={item.title.fr}><span className="condition-advice-mark" aria-hidden="true">{type === "avoid" ? "×" : type === "recommend" ? "✓" : "•"}</span><div><h4>{item.title[locale]}</h4><p>{item.description[locale]}</p></div></li>)}</ul>
+              </div>;
+            })}
+          </div>
         </div>
       </section>
 
@@ -410,31 +423,35 @@ export default async function SpecialtyTopicPage({
       {/* 8. Section « Maillage interne — Pathologies & soins associés » */}
       <section
         className="topic-editorial-section topic-editorial-related"
+        id="associes"
         aria-labelledby="topic-related-title"
       >
         <div className="topic-editorial-shell">
           <span className="topic-editorial-eyebrow">{topic.related.eyebrow[locale]}</span>
           <h2 id="topic-related-title">{topic.related.title[locale]}</h2>
           <div className="topic-editorial-related-grid">
-            {topic.related.items.map((related) => (
+            {topic.related.items.map((related) => {
+              const parts = related.path.replace(/^\/+|\/+$/g, "").split("/");
+              const relatedTopic = parts[0] === "specialites" && parts.length === 3 ? getSpecialtyTopicBySlugs(parts[1], parts[2]) : undefined;
+              const relatedPillar = parts[0] === "specialites" && parts.length === 2 ? getSpecialtyBySlug(parts[1]) : undefined;
+              const relatedImage = relatedTopic?.heroImage ?? relatedPillar?.image;
+              return (
               <Link
                 className="topic-editorial-related-card"
                 key={related.path}
                 href={localizedPath(locale, related.path)}
               >
+                {relatedImage ? <Image className="condition-related-image" src={relatedImage} alt="" width={120} height={120} /> : <span className="condition-related-fallback"><Search size={25} aria-hidden="true" /></span>}
                 <div>
                   <span className="topic-editorial-related-pillar">
                     {related.pillarTitle[locale]}
                   </span>
                   <h3>{related.title[locale]}</h3>
                   <p>{related.description[locale]}</p>
+                  <span className="topic-editorial-related-cta"><span>{copy.exploreLink}</span><ArrowUpRight size={16} aria-hidden="true" /></span>
                 </div>
-                <span className="topic-editorial-related-cta">
-                  <span>{copy.exploreLink}</span>
-                  <ArrowUpRight size={16} aria-hidden="true" />
-                </span>
               </Link>
-            ))}
+            )})}
           </div>
         </div>
       </section>

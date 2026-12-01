@@ -9,12 +9,14 @@ import { medicalTopicsPart1 } from "@/lib/topics/medical-topics-1";
 import { medicalTopicsPart2 } from "@/lib/topics/medical-topics-2";
 import { surgicalTopics } from "@/lib/topics/surgical-topics";
 import { supplementaryTopics } from "@/lib/topics/supplementary-topics";
+import { additionalMedicalTopics } from "@/lib/topics/additional-medical-topics";
 
 export type SpecialtyTopicKind = "condition" | "procedure";
 
 export interface TopicKeyPoint {
   title: LocalizedText;
   description: LocalizedText;
+  type?: "avoid" | "recommend" | "neutral";
 }
 
 export interface TopicTreatmentAxis {
@@ -64,6 +66,7 @@ export interface SpecialtyTopic {
     signs: LocalizedText[];
   };
   careAndTreatments: {
+    layout?: "steps" | "cards";
     eyebrow: LocalizedText;
     title: LocalizedText;
     intro: LocalizedText;
@@ -293,6 +296,7 @@ const acneTopic: SpecialtyTopic = {
       ),
       items: [
         {
+          type: "recommend",
           title: t("Nettoyer sans décaper", "تنظيف لطيف دون إفراط"),
           description: t(
             "Utilisez un nettoyant doux matin et soir, sans gommages abrasifs ni lotions alcoolisées qui stimulent la production réactionnelle de sébum.",
@@ -300,6 +304,7 @@ const acneTopic: SpecialtyTopic = {
           ),
         },
         {
+          type: "avoid",
           title: t("Ne pas manipuler les boutons", "تجنب عصر البثور"),
           description: t(
             "Percer les points noirs ou les lésions inflammatoires pousse l’infection plus profondément et favorise les taches brunes et cicatrices durables.",
@@ -307,6 +312,7 @@ const acneTopic: SpecialtyTopic = {
           ),
         },
         {
+          type: "recommend",
           title: t("Protéger du soleil & choisir du non-comédogène", "الحماية من الشمس واختيار منتجات غير سادة للمسام"),
           description: t(
             "Appliquez une protection solaire fluide non comédogène : les UV accentuent les marques pigmentaires et certains traitements sensibilisent la peau.",
@@ -436,6 +442,7 @@ const acneTopic: SpecialtyTopic = {
 };
 
 export const specialtyTopics: SpecialtyTopic[] = [
+  ...additionalMedicalTopics,
   ...supplementaryTopics,
   acneTopic,
   ...medicalTopicsPart1,

@@ -67,9 +67,9 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               <Image className="footer-logo-gold" src="/images/embleme-footer-dore.webp" alt="" width={523} height={565} sizes="76px" />
               <span className="brand-name">Centre de Dermatologie<small>Laser &amp; Esthétique</small><span className="footer-doctor"><span className="footer-doctor-dash">— </span>Dr. Zanouni</span></span>
             </Link>
-            <Link className="footer-mobile-booking" href={localizedPath(locale, "rendez-vous")} aria-label={french ? "Prendre rendez-vous" : "طلب موعد"}>
+            <Link className="footer-mobile-booking" href={localizedPath(locale, "rendez-vous")} aria-label={french ? "Demander un rendez-vous via WhatsApp" : "طلب موعد عبر واتساب"}>
               <CalendarDays size={18} aria-hidden="true" />
-              <span>{french ? "Prendre RDV" : "طلب موعد"}</span>
+              <span>{french ? "RDV WhatsApp" : "موعد واتساب"}</span>
               <ChevronRight size={17} aria-hidden="true" />
             </Link>
             <p className="footer-description">{french ? "Un espace d'information et de contact pour le Centre de dermatologie Dr Zanouni à Kénitra." : "مساحة للمعلومات والتواصل مع مركز الدكتور الزنوني للأمراض الجلدية بالقنيطرة."}</p>
@@ -149,7 +149,7 @@ export function SiteFrame({ locale, children }: { locale: Locale; children: Reac
         <a href={`tel:${clinic.telephoneInternational}`}><Phone size={19} aria-hidden="true" /><span>{french ? "Appeler" : "اتصال"}</span></a>
         <a href={clinic.whatsappUrl} target="_blank" rel="noreferrer"><MessageCircle size={19} aria-hidden="true" /><span>WhatsApp</span></a>
         <a href={clinic.mapsUrl} target="_blank" rel="noreferrer"><MapPin size={19} aria-hidden="true" /><span>{french ? "Itinéraire" : "الاتجاهات"}</span></a>
-        <a href={localizedPath(locale, "rendez-vous")}><CalendarDays size={19} aria-hidden="true" /><span>{french ? "Rendez-vous" : "موعد"}</span></a>
+        <a href={localizedPath(locale, "rendez-vous")}><CalendarDays size={19} aria-hidden="true" /><span>{french ? "RDV WhatsApp" : "موعد واتساب"}</span></a>
       </nav>
     </div>
   );
@@ -172,7 +172,7 @@ export function ContactDetails({ locale }: { locale: Locale }) {
   const french = locale === "fr";
   return (
     <div className="contact-lines">
-      <div className="contact-line"><Phone size={20} /><div><strong>{french ? "Téléphone" : "الهاتف"}</strong><small><a href={`tel:${clinic.telephoneInternational}`}>{clinic.telephone}</a></small></div></div>
+      <div className="contact-line"><Phone size={20} /><div><strong>{french ? "Téléphone" : "الهاتف"}</strong><small><a href={`tel:${clinic.telephoneInternational}`} dir="ltr">{clinic.telephone}</a></small></div></div>
       <div className="contact-line"><MessageCircle size={20} /><div><strong>WhatsApp</strong><small><a href={clinic.whatsappUrl} target="_blank" rel="noreferrer">{french ? "Écrire au cabinet" : "راسل العيادة"}</a></small></div></div>
       <div className="contact-line"><MapPin size={20} /><div><strong>{french ? "Adresse" : "العنوان"}</strong><small>{clinic.address}</small></div></div>
       <a className="text-link" href={clinic.mapsUrl} target="_blank" rel="noreferrer">{french ? "Voir l'itinéraire" : "عرض الاتجاهات"} <ArrowUpRight size={16} /></a>

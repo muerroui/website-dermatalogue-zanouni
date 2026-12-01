@@ -126,7 +126,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               ? "Bienvenue au Centre de dermatologie Dr Zanouni. Découvrez les domaines de la dermatologie et contactez le cabinet pour préparer votre visite."
               : "مرحباً بكم في مركز الدكتور الزنوني للأمراض الجلدية. اكتشفوا مجالات طب الجلد وتواصلوا مع العيادة للتحضير لزيارتكم."}</p>
             <div className="home-hero-actions">
-              <Link className="button button-green" href={localizedPath(locale, "rendez-vous")}><CalendarDays size={18} aria-hidden="true" />{fr ? "Prendre un rendez-vous" : "طلب موعد"}</Link>
+              <Link className="button button-green" href={localizedPath(locale, "rendez-vous")}><CalendarDays size={18} aria-hidden="true" /><span className="booking-label-desktop">{fr ? "Prendre un rendez-vous" : "طلب موعد"}</span><span className="booking-label-mobile">{fr ? "Rendez-vous via WhatsApp" : "طلب موعد عبر واتساب"}</span></Link>
               <Link className="button button-outline" href={localizedPath(locale, "cabinet")}>{fr ? "Découvrir le Centre" : "اكتشف العيادة"}<ArrowRight size={18} aria-hidden="true" /></Link>
             </div>
           </div>

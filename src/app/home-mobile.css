@@ -1658,6 +1658,136 @@
   letter-spacing: 0;
 }
 
+.booking-label-mobile { display: none; }
+
+/* Mobile navigation and touch targets shared by the site's existing pages. */
+@media (max-width: 768px) {
+  .booking-label-desktop { display: none; }
+  .booking-label-mobile { display: inline; }
+  .site-wrap:not(:has(.home-page)) .header .brand {
+    min-width: 0;
+    flex: 1 1 auto;
+  }
+
+  .site-wrap:not(:has(.home-page)) .header .brand img {
+    width: 40px;
+    height: 44px;
+  }
+
+  .site-wrap:not(:has(.home-page)) .header .brand-name {
+    font-size: .68rem;
+  }
+
+  .site-wrap:not(:has(.home-page)) .header .brand-name small {
+    font-size: .61rem;
+  }
+
+  .site-wrap:not(:has(.home-page)) .header .nav-actions {
+    gap: 6px;
+  }
+
+  .site-wrap:not(:has(.home-page)) .header .nav-actions > .language-switch > .language-switch-current {
+    display: none;
+  }
+
+  .site-wrap:not(:has(.home-page)) .header .nav-actions > .language-switch .language-switch-link {
+    min-width: 44px;
+    min-height: 44px;
+    padding-inline: 8px;
+  }
+
+  /* The home header hides its compact switch, not the one inside the menu. */
+  .site-wrap:has(.home-page) .header .mobile-menu-panel .language-switch {
+    display: flex;
+  }
+
+  .site-wrap .mobile-menu-panel .language-switch-link,
+  .site-wrap .mobile-menu-panel .language-switch-current {
+    min-height: 44px;
+  }
+
+  .rtl .mobile-menu-links a::after {
+    display: inline-block;
+    direction: ltr;
+    unicode-bidi: isolate;
+    content: "‹";
+    transform: none;
+  }
+
+  .site-wrap .footer-navigation .footer-links a,
+  .site-wrap .footer-contact .footer-links > a,
+  .site-wrap .footer-mobile-booking,
+  .site-wrap .mobile-actions a {
+    min-height: 44px;
+  }
+
+  .site-wrap .footer-social-links a {
+    width: 44px;
+    height: 44px;
+  }
+
+  .site-wrap .mobile-actions a {
+    align-content: center;
+  }
+
+  .contact-lines .contact-line a,
+  .contact-lines > .text-link,
+  .info-card p a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+
+  .home-condition {
+    height: auto;
+    min-height: 180px;
+  }
+
+  .home-condition a {
+    min-height: 44px;
+  }
+
+  .home-reviews-arrow,
+  .home-reviews-dots button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .home-advice-card {
+    grid-template-columns: 30% minmax(0, 1fr);
+  }
+
+  .home-advice-art {
+    height: 100%;
+  }
+
+  .home-advice-card-body {
+    padding: 12px 12px;
+    padding-inline-end: 46px;
+  }
+
+  .home-advice-card p {
+    font-size: .875rem;
+    line-height: 1.4;
+  }
+
+  .home-advice-card-link {
+    min-height: 44px;
+    font-size: .8rem;
+    white-space: normal;
+  }
+
+  .home-advice-card-open {
+    width: 44px;
+    height: 44px;
+  }
+
+  .home-advice-question a {
+    min-height: 44px;
+    font-size: .75rem;
+  }
+}
+
 .site-wrap .footer-tagline {
   font-family: Allura, cursive;
   font-style: italic;

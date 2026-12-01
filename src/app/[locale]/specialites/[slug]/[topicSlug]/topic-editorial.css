@@ -846,3 +846,125 @@
     transform: none;
   }
 }
+
+/* Présentation éditoriale des fiches maladie uniquement. */
+.topic-condition { background: #fbfaf7; }
+.topic-condition .topic-editorial-hero { background: #f6f5ef; }
+.topic-condition .topic-editorial-hero-layout { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); }
+.topic-condition .topic-editorial-hero-media { aspect-ratio: 1.5; border-radius: 18px; box-shadow: none; }
+.topic-condition .topic-editorial-hero-copy h1 { font-size: clamp(2.4rem, 3.6vw, 4rem); }
+.topic-condition .topic-editorial-text-link { border: 1px solid #88a99b; border-radius: 999px; padding: 0 18px; text-decoration: none; }
+.topic-condition .topic-editorial-reassurance { gap: 18px 28px; }
+.topic-condition .topic-editorial-section { padding-block: 70px; scroll-margin-top: 165px; }
+.topic-condition .topic-editorial-section h2 { font-size: clamp(2rem, 3vw, 3.05rem); line-height: 1.12; }
+.topic-condition .topic-editorial-key-points { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; }
+.topic-condition .topic-editorial-key-points li, .topic-condition .topic-editorial-axis-card { background: #fff; border: 1px solid #e9e7dc; border-radius: 12px; padding: 22px; box-shadow: 0 8px 20px #193d2c0a; }
+.topic-condition .topic-editorial-key-points h3, .topic-condition .topic-editorial-axis-card h3, .topic-condition .topic-editorial-related-card h3 { font-family: var(--font-playfair), Georgia, serif; color: #073c2e; }
+.condition-icon, .condition-related-fallback { display: inline-grid; place-items: center; width: 46px; height: 46px; margin-bottom: 14px; border-radius: 50%; background: #eef2e9; color: #07513e; }
+.topic-condition .topic-editorial-consult { background: transparent; padding-block: 0 25px; }
+.topic-condition .topic-editorial-consult > .topic-editorial-shell { background: #e7eee5; padding: clamp(26px, 4vw, 52px); border-radius: 16px; }
+.topic-condition .topic-editorial-signs li { border-bottom: 1px solid #cdd9cc; }
+.topic-condition .topic-editorial-care { background: #f8f7f2; }
+.topic-condition .topic-editorial-axis-card { min-height: 190px; }
+.topic-condition .topic-editorial-precautions-list { border: 1px solid #e9e7dc; padding: 25px; border-radius: 14px; background: white; box-shadow: 0 8px 22px #193d2c0a; }
+.topic-condition .topic-editorial-faq { background: #f6f5ef; }
+.topic-condition .topic-editorial-faq details { background: white; border: 1px solid #e4e5df; border-radius: 10px; margin-bottom: 8px; padding-inline: 18px; }
+.condition-validation { margin-block: 26px; padding: 20px 24px; border: 1px solid #e5e7dc; border-radius: 12px; background: #f9faf6; color: #52645a; font-size: .82rem; line-height: 1.6; }
+.condition-validation > div:first-child { display: flex; gap: 10px; align-items: center; color: #164d39; }
+.condition-validation ul { margin-block: 4px 0; padding-inline-start: 20px; }
+.topic-condition .topic-editorial-related-card { display: flex; flex-direction: row; align-items: flex-start; gap: 16px; }
+.topic-condition .topic-editorial-related-card > div { flex: 1; min-width: 0; }
+.topic-condition .topic-editorial-related-cta { align-self: end; }
+.condition-related-image, .condition-related-fallback { flex: 0 0 95px; width: 95px; height: 105px; object-fit: cover; border-radius: 9px; margin: 0; }
+.topic-condition .topic-editorial-final-panel { border-radius: 14px; }
+@media (max-width: 768px) {
+ .topic-condition .topic-editorial-hero-layout { grid-template-columns: minmax(0,1fr); }
+ .topic-condition .topic-editorial-shell { width: calc(100% - 36px); }
+ .topic-condition .topic-editorial-section { padding-block: 48px; scroll-margin-top: 140px; }
+ .topic-condition .topic-editorial-consult { padding-block: 0; }
+ .topic-condition .topic-editorial-key-points { grid-template-columns: 1fr; }
+ .topic-condition .topic-editorial-related-card { flex-wrap: wrap; }
+ .condition-validation { margin-block: 20px; }
+}
+.condition-step-number { display: block; width: 24px; height: 24px; margin-block: 0 10px; border-radius: 50%; background: #aa893f; color: white; text-align: center; font-size: .8rem; line-height: 24px; }
+.topic-condition .condition-advice-avoid { border-inline-start: 3px solid #d4a09a; padding-inline-start: 16px; }
+.topic-condition .condition-advice-recommend { border-inline-start: 3px solid #86ad8d; padding-inline-start: 16px; }
+
+/* Composition des fiches dermatologiques. */
+.topic-condition .topic-editorial-shell { width: min(1340px, calc(100% - 96px)); }
+.topic-condition .topic-editorial-hero { padding: 24px 0 32px; }
+.topic-condition .topic-editorial-hero-layout { grid-template-columns: minmax(0, 1.25fr) minmax(0, .85fr); gap: 64px; margin-top: 28px; }
+.topic-condition .topic-editorial-hero-media { aspect-ratio: 1.45; width: 100%; }
+.topic-condition .topic-editorial-hero-copy h1 { font-size: clamp(2.7rem, 3.7vw, 4.1rem); line-height: 1.07; overflow-wrap: normal; }
+.topic-condition .topic-editorial-hero-copy > p { max-width: 610px; line-height: 1.6; }
+.topic-condition .condition-reassurance { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0; margin: 38px 0 0; padding: 0; border: 0; }
+.topic-condition .condition-reassurance li { display: flex; gap: 16px; padding-inline: 24px; border-inline-end: 1px solid #dfd8c8; }
+.topic-condition .condition-reassurance li:last-child { border: 0; }
+.topic-condition .condition-reassurance .condition-icon { flex: 0 0 52px; width: 52px; height: 52px; margin: 0; }
+.topic-condition .topic-editorial-toc { top: 88px; z-index: 10; }
+.topic-condition .topic-editorial-toc-list { justify-content: space-between; padding-block: 0; }
+.topic-condition .topic-editorial-toc-list a { min-height: 58px; padding-inline: 15px; border-radius: 0; border-bottom: 3px solid transparent; box-shadow: none; }
+.topic-condition .topic-editorial-toc-list a.is-active { background: transparent; color: #07513e; border-bottom-color: #07513e; box-shadow: none; }
+.topic-condition .topic-editorial-section { padding-block: 64px; }
+.topic-condition .topic-editorial-split { grid-template-columns: minmax(0,.7fr) minmax(0,1.3fr); gap: 55px; }
+.topic-condition .topic-editorial-key-points { gap: 16px; margin-top: 25px; }
+.topic-condition .topic-editorial-key-points li { padding: 22px; border: 1px solid #e8e5db; border-radius: 14px; background: #fff; box-shadow: 0 8px 18px #2c3d2910; }
+.topic-condition .topic-editorial-key-points h3, .topic-condition .topic-editorial-axis-card h3 { font-size: 1.14rem; line-height: 1.25; }
+.topic-condition .topic-editorial-key-points p, .topic-condition .topic-editorial-axis-card p { font-size: .91rem; line-height: 1.55; }
+.topic-condition .topic-editorial-consult { padding: 0 0 20px; }
+.topic-condition .topic-editorial-consult .topic-editorial-shell { padding: 42px 48px; background: #e5ece3; border-radius: 18px; }
+.topic-condition .topic-editorial-signs { border-inline-start: 1px solid #d3bf87; padding-inline-start: 42px; }
+.topic-condition .topic-editorial-signs li { grid-template-columns: 24px 1fr; gap: 14px; padding: 12px 0; border-block-start: 0; border-block-end: 1px solid #cddacf; font-size: .94rem; line-height: 1.45; }
+.topic-condition .topic-editorial-signs li::before { content: "✓"; display: grid; place-items: center; width: 24px; height: 24px; margin: 0; border-radius: 50%; background: #b9dbc1; color: #07513e; font-weight: 700; }
+.topic-condition .topic-editorial-axes { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 16px; margin-top: 30px; }
+.topic-condition .topic-editorial-axis-card { position: relative; min-height: 250px; padding: 24px; border: 1px solid #ece8df; border-radius: 14px; box-shadow: 0 8px 18px #2c3d2910; }
+.topic-condition .condition-icon { width: 52px; height: 52px; }
+.topic-condition .condition-steps .topic-editorial-axis-card:not(:last-child)::after { content: "→"; position: absolute; z-index: 1; inset-inline-end: -18px; top: 48%; display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid #d6c696; border-radius: 50%; background: #fffdf7; color: #987328; }
+[dir="rtl"] .topic-condition .condition-steps .topic-editorial-axis-card:not(:last-child)::after { content: "←"; }
+.topic-condition .condition-step-number { display: block; width: 25px; height: 25px; margin-bottom: 10px; border-radius: 50%; background: #b9923f; color: white; text-align: center; line-height: 25px; }
+.topic-condition .topic-editorial-secondary-media { aspect-ratio: 1.75; border-radius: 14px; }
+.topic-condition .condition-advice-panel { padding: 24px; }
+.condition-advice-group + .condition-advice-group { margin-top: 20px; }
+.condition-advice-group > h3 { padding: 9px 14px; border-radius: 9px; font-size: 1.05rem; }
+.condition-advice-avoid > h3 { background: #f9eae7; color: #843326; }
+.condition-advice-recommend > h3 { background: #e7efe4; color: #194d37; }
+.condition-advice-group ul { padding: 0; margin: 8px 0 0; list-style: none; }
+.topic-condition .condition-advice-group li { display: flex; gap: 12px; padding: 12px 4px; border: 0; }
+.condition-advice-group h4 { margin: 0; color: #173f30; font-size: .94rem; }
+.condition-advice-group li p { margin: 5px 0 0; }
+.condition-advice-mark { display: grid; flex: 0 0 23px; width: 23px; height: 23px; place-items: center; border-radius: 50%; background: #e5efe3; color: #07513e; }
+.condition-advice-avoid .condition-advice-mark { background: #f9eae7; color: #9d3a30; }
+.topic-condition .topic-editorial-faq-list { border: 0; }
+.topic-condition .topic-editorial-faq-list summary { min-height: 56px; font-size: .95rem; }
+.topic-condition .condition-validation { width: min(1340px,calc(100% - 96px)); font-size: .92rem; padding: 24px 28px; }
+.topic-condition .topic-editorial-related { background: #fbfaf7; }
+.topic-condition .topic-editorial-related-grid { gap: 18px; margin-top: 24px; }
+.topic-condition .topic-editorial-related-card { display: grid; grid-template-columns: 115px minmax(0,1fr); gap: 16px; padding: 12px; border: 1px solid #e9e7de; border-radius: 13px; }
+.topic-condition .topic-editorial-related-card > div { display: flex; flex-direction: column; min-width: 0; }
+.topic-condition .condition-related-image, .topic-condition .condition-related-fallback { width: 115px; height: 100%; min-height: 160px; border-radius: 9px; }
+.topic-condition .topic-editorial-related-card h3 { font-size: 1.12rem; overflow-wrap: normal; }
+.topic-condition .topic-editorial-related-card p { line-height: 1.45; }
+.topic-condition .topic-editorial-related-cta { align-self: flex-start; margin-top: auto; padding-top: 12px; }
+.topic-condition .topic-editorial-final-panel { position: relative; overflow: hidden; background: #034635; }
+.topic-condition .topic-editorial-final-panel::after { content: ""; position: absolute; inset: 0 0 0 auto; width: 26%; background: url('/images/ornement-question.svg') right bottom / contain no-repeat; opacity: .25; pointer-events: none; }
+.topic-condition .topic-editorial-final-actions { position: relative; z-index: 1; }
+@media(max-width:1100px) { .topic-condition .topic-editorial-axes { grid-template-columns: repeat(2,minmax(0,1fr)); } .topic-condition .topic-editorial-related-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width:768px) {
+ .topic-condition .topic-editorial-shell,.topic-condition .condition-validation { width: calc(100% - 36px); }
+ .topic-condition .topic-editorial-hero-layout,.topic-condition .topic-editorial-split { grid-template-columns: minmax(0,1fr); gap: 25px; }
+ .topic-condition .topic-editorial-hero-copy h1 { font-size: clamp(2.2rem,9vw,3rem); }
+ .topic-condition .condition-reassurance { grid-template-columns: 1fr; gap: 12px; margin-top: 24px; }
+ .topic-condition .condition-reassurance li { border: 0; padding: 0; }
+ .topic-condition .condition-reassurance .condition-icon { flex-basis: 40px; width: 40px; height: 40px; }
+ .topic-condition .topic-editorial-toc { top: 70px; }
+ .topic-condition .topic-editorial-toc-list { justify-content: flex-start; }
+ .topic-condition .topic-editorial-section { padding-block: 42px; }
+ .topic-condition .topic-editorial-consult { padding-block: 0; }
+ .topic-condition .topic-editorial-consult .topic-editorial-shell { padding: 28px 24px; }
+ .topic-condition .topic-editorial-signs { border: 0; padding: 0; }
+ .topic-condition .topic-editorial-axes,.topic-condition .topic-editorial-related-grid { grid-template-columns: 1fr; }
+ .topic-condition .topic-editorial-axis-card { min-height: 0; }
+ .topic-condition .condition-steps .topic-editorial-axis-card:not(:last-child)::after { top: auto; inset-inline-end: auto; inset-inline-start: 50%; bottom: -25px; transform: rotate(90deg); }
+ .topic-condition .topic-editorial-related-card { grid-template-columns: 100px minmax(0,1fr); }
+ .topic-condition .condition-related-image,.topic-condition .condition-related-fallback { width: 100px; min-height: 130px; }
+}

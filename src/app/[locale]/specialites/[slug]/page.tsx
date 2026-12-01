@@ -123,7 +123,7 @@ export default async function SpecialtyPillarPage({
               <div className="pillar-editorial-actions">
                 <Link className="button button-green" href={localizedPath(locale, "rendez-vous")}>
                   <CalendarDays size={18} aria-hidden="true" />
-                  {copy.booking}
+                  {locale === "fr" ? "Rendez-vous via WhatsApp" : "طلب موعد عبر واتساب"}
                 </Link>
                 <a className="pillar-editorial-text-link" href="#specialty-atlas">
                   {copy.discover}

@@ -151,6 +151,7 @@ export const medicalTopicsPart2: SpecialtyTopic[] = [
       ),
       items: [
         {
+          type: "avoid",
           title: t("Ne jamais presser ni percer un kyste", "عدم عصر الكيس أو ثقبه"),
           description: t(
             "Presser un kyste rompt sa paroi sous la peau et provoque une inflammation douloureuse intense ainsi que des adhérences cicatricielles.",
@@ -158,6 +159,7 @@ export const medicalTopicsPart2: SpecialtyTopic[] = [
           ),
         },
         {
+          type: "avoid",
           title: t("Éviter les produits caustiques ou brûlures maison", "تجنب المواد الكاوية والوصفات المنزلية"),
           description: t(
             "N’appliquez ni acides vendus sans contrôle ni remèdes caustiques sur un grain de beauté ou une lésion indéterminée.",
@@ -165,6 +167,7 @@ export const medicalTopicsPart2: SpecialtyTopic[] = [
           ),
         },
         {
+          type: "recommend",
           title: t("Documenter l’évolution par photos datées", "توثيق التغيرات بصور واضحة"),
           description: t(
             "Si la lésion change d’aspect ou de volume, prenez une photo nette avec un repère de taille avant la consultation.",

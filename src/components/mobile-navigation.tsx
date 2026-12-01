@@ -92,7 +92,7 @@ export function MobileNavigation({ locale }: { locale: Locale }) {
                 onClick={close}
               >
                 <CalendarDays size={18} aria-hidden="true" />
-                <span>{locale === "fr" ? "Prendre rendez-vous" : "طلب موعد"}</span>
+                <span>{locale === "fr" ? "Rendez-vous via WhatsApp" : "طلب موعد عبر واتساب"}</span>
                 <ChevronRight size={18} aria-hidden="true" />
               </Link>
               <div className="language-switch language-switch-full" role="group" aria-label={locale === "fr" ? "Langue du site" : "لغة الموقع"}>

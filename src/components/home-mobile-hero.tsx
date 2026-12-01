@@ -53,7 +53,7 @@ export function HomeMobileHero({ locale, localizedPath }: HomeMobileHeroProps) {
           <div className="home-hero-actions">
             <Link className="button button-green" href={localizedPath(locale, 'rendez-vous')}>
               <CalendarDays size={18} aria-hidden="true" />
-              {fr ? 'Prendre un rendez-vous' : 'طلب موعد'}
+              {fr ? 'Rendez-vous via WhatsApp' : 'طلب موعد عبر واتساب'}
             </Link>
             <Link className="button button-outline" href={localizedPath(locale, 'cabinet')}>
               {fr ? 'Découvrir le Centre' : 'اكتشف العيادة'}

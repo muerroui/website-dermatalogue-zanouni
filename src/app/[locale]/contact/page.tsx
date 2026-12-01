@@ -42,9 +42,9 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
       </div>
       <div className="container" style={{ marginTop: 20 }}>
         <div className="info-grid">
-          <article className="info-card"><Phone size={23} /><h3>{fr ? "Appeler" : "اتصال"}</h3><p><a href={`tel:${clinic.telephoneInternational}`}>{clinic.telephone}</a></p></article>
+          <article className="info-card"><Phone size={23} /><h3>{fr ? "Appeler" : "اتصال"}</h3><p><a href={`tel:${clinic.telephoneInternational}`} dir="ltr">{clinic.telephone}</a></p></article>
           <article className="info-card"><Mail size={23} /><h3>WhatsApp</h3><p><a href={clinic.whatsappUrl} target="_blank" rel="noreferrer">{fr ? "Envoyer un message" : "إرسال رسالة"}</a></p></article>
-          <article className="info-card"><MapPin size={23} /><h3>{fr ? "Demander un rendez-vous" : "طلب موعد"}</h3><p><Link href={localizedPath(locale, "rendez-vous")}>{fr ? "Les demandes sont confirmées par le cabinet." : "تؤكد العيادة طلبات المواعيد."}</Link></p></article>
+          <article className="info-card"><MapPin size={23} /><h3>{fr ? "Demander un rendez-vous" : "طلب موعد"}</h3><p><Link href={localizedPath(locale, "rendez-vous")}>{fr ? "Demander via WhatsApp" : "طلب موعد عبر واتساب"}</Link></p></article>
         </div>
       </div>
     </section>
