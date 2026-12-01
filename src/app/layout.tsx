@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="fr" className={`${geistSans.variable} ${geistMono.variable} ${playfairDisplay.variable}`}>
+    <html lang="fr" dir="ltr" suppressHydrationWarning className={`${geistSans.variable} ${geistMono.variable} ${playfairDisplay.variable}`}>
       <body>
         {children}
         <Script id="google-tag-data-layer" strategy="beforeInteractive">

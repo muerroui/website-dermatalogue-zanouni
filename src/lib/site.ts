@@ -44,7 +44,6 @@ export const navigation = {
   fr: [
     { href: "", label: "Accueil" },
     { href: "specialites", label: "Spécialités" },
-    { href: "traitements", label: "Traitements" },
     { href: "cabinet", label: "Le Cabinet" },
     { href: "conseils", label: "Conseils & Actualités" },
     { href: "contact", label: "Contact" },
@@ -52,7 +51,6 @@ export const navigation = {
   ar: [
     { href: "", label: "الرئيسية" },
     { href: "specialites", label: "التخصصات" },
-    { href: "traitements", label: "العلاجات" },
     { href: "cabinet", label: "العيادة" },
     { href: "conseils", label: "نصائح" },
     { href: "contact", label: "اتصل بنا" },

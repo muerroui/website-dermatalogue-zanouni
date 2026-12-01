@@ -55,7 +55,7 @@ const specialties = [
     arabic: "طب الجلد والعلاجات بالليزر",
     description: "Approches esthétiques et laser pour les préoccupations cutanées, selon l’évaluation médicale.",
     descriptionAr: "تقنيات علاجية، منها الليزر، للعناية بمشكلات البشرة وفق تقييم الطبيب.",
-    image: "/images/accueil-dermatologie-laser-hd.webp",
+    image: "/images/accueil-dermatologie-laser-net.webp",
     icon: Sparkles,
     className: "laser",
     linkFr: "Découvrir la dermatologie esthétique et laser",

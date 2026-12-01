@@ -26,7 +26,7 @@ function makeTopic(c: Content): SpecialtyTopic {
     metaTitle: t(`${c.title.fr} à Kénitra | Dr. Zanouni`, `${c.title.ar} في القنيطرة | د. الزنوني`),
     metaDescription: c.intro, title: c.title, breadcrumbLabel: c.title, eyebrow: pillar, heroIntro: c.intro,
     heroImage: "/images/accueil-dermatologie-medicale-hd.webp", heroImageAlt: t("Illustration d’une consultation dermatologique", "صورة توضيحية لاستشارة في الأمراض الجلدية"),
-    secondaryImage: "/images/accueil-dermatologie-laser-hd.webp", secondaryImageAlt: t("Illustration de soins dermatologiques", "صورة توضيحية للعناية بالأمراض الجلدية"),
+    secondaryImage: "/images/accueil-dermatologie-laser-net.webp", secondaryImageAlt: t("Illustration de soins dermatologiques", "صورة توضيحية للعناية بالأمراض الجلدية"),
     reassurancePoints: [t("Évaluation médicale", "تقييم طبي"), t("Information personnalisée", "معلومات ملائمة لحالتكم"), t("Disponibilité à confirmer", "التوفر رهن التأكيد")],
     understand: { eyebrow: t("En savoir plus", "معلومات عن الإجراء"), title: c.title, definition: c.definition, keyPoints: c.points },
     whenToConsult: { eyebrow: t("Indications", "دواعي الاستشارة"), title: t("Quand en discuter ?", "متى يمكن مناقشة هذا الخيار؟"), intro: t("La consultation permet de faire le point sur votre situation :", "تتيح الاستشارة تقييم حالتكم، ومنها:"), signs: c.signs },

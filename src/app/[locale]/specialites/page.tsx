@@ -35,14 +35,14 @@ export default async function SpecialitesPage({ params }: { params: Promise<{ lo
       <PageHero
         locale={locale}
         eyebrow={fr ? "Nos spécialités" : "تخصصاتنا"}
-        title={fr ? "Les domaines de la dermatologie" : "مجالات طب الجلد"}
-        description={fr ? "Découvrez les domaines de la dermatologie médicale, chirurgicale et esthétique, ainsi que les traitements au laser." : "اكتشفوا مجالات طب الجلد الطبي والجراحي والتجميلي، والعلاجات بالليزر."}
+        title={fr ? "Nos spécialités dermatologiques" : "تخصصاتنا في طب الجلد"}
+        description={fr ? "Découvrez les spécialités du cabinet : dermatologie médicale, chirurgicale et esthétique, ainsi que les traitements au laser." : "اكتشفوا تخصصات العيادة: طب الجلد الطبي والجراحي والتجميلي، والعلاجات بالليزر."}
       />
       <div className="specialites-page">
       <section className="specialites-catalog">
         <div className="specialites-shell">
           <div className="specialites-catalog-heading">
-            <span className="specialites-section-label">{fr ? "Les domaines présentés" : "المجالات المعروضة"}</span>
+            <span className="specialites-section-label">{fr ? "Les spécialités du cabinet" : "تخصصات العيادة"}</span>
             <span className="specialites-section-rule" aria-hidden="true" />
           </div>
           <div className="specialites-grid">
@@ -75,7 +75,7 @@ export default async function SpecialitesPage({ params }: { params: Promise<{ lo
           </div>
           <aside className="specialites-validation-note">
             <span className="specialites-validation-icon"><BadgeInfo size={22} aria-hidden="true" /></span>
-            <p>{fr ? "Pour connaître les soins disponibles au cabinet, contactez notre équipe avant votre visite." : "لمعرفة الخدمات المتوفرة في العيادة، تواصلوا مع فريقنا قبل زيارتكم."}</p>
+            <p>{fr ? "Chaque consultation permet d’échanger sur vos besoins et d’envisager une prise en charge adaptée à votre situation." : "تتيح لكم الاستشارة مناقشة احتياجاتكم والنظر في الرعاية المناسبة لحالتكم."}</p>
           </aside>
         </div>
       </section>

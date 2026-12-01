@@ -46,7 +46,6 @@ export default async function AdvicePage({ params }: { params: Promise<{ locale:
           <div><span className="journal-script">{fr ? "À votre rythme" : "على مهل"}</span><h2>{fr ? "Les derniers conseils" : "أحدث النصائح"}</h2></div>
           <p>{fr ? "Trois sujets pour vous accompagner et préparer vos questions." : "ثلاثة مواضيع لمرافقتكم ومساعدتكم على تحضير أسئلتكم."}</p>
         </div>
-        <p className="journal-review-note">{fr ? "Articles informatifs en attente de validation médicale. Ils ne remplacent pas une consultation." : "مقالات معلوماتية بانتظار المراجعة الطبية، ولا تغني عن الاستشارة."}</p>
         <div className="journal-grid">{adviceArticles.map((article) => <AdviceCard key={article.slug} article={article} locale={locale} />)}</div>
       </section>
 

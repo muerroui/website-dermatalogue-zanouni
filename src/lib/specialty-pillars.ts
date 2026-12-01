@@ -320,7 +320,7 @@ export const specialtyPillars: SpecialtyPillar[] = [
   },
   {
     slug: "dermatologie-esthetique-laser",
-    heroImage: "/images/accueil-dermatologie-laser-hd.webp",
+    heroImage: "/images/accueil-dermatologie-laser-net.webp",
     metaTitle: text(
       "Dermatologie esthétique et laser à Kénitra",
       "طب الجلد والعلاجات بالليزر في القنيطرة",

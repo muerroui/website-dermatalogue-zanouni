@@ -35,7 +35,7 @@ export const specialties = [
       fr: "Soins dermatologiques et traitements au laser pour les cicatrices, les rougeurs ou les troubles de la pigmentation, selon l’évaluation médicale.",
       ar: "العناية بالجلد والعلاج بالليزر لبعض الندبات والاحمرار واضطرابات التصبغ، وفق التقييم الطبي.",
     },
-    image: "/images/accueil-dermatologie-laser-hd.webp",
+    image: "/images/accueil-dermatologie-laser-net.webp",
   },
 ] satisfies Array<{
   slug: string;
