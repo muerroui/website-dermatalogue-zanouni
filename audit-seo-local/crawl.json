@@ -1,0 +1,3789 @@
+{
+  "meta": {
+    "start_url": "http://localhost:3000/",
+    "canonical_host": "localhost",
+    "pages_crawled": 134,
+    "max_pages": 500,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 2,
+    "sitemap_urls_count": 0,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": false
+  },
+  "summary": {
+    "status_counts": {
+      "200": 132,
+      "307": 2
+    },
+    "duplicate_titles": [],
+    "duplicate_descriptions": [],
+    "duplicate_h1s": [],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [
+      "http://localhost:3000/ar/cabinet",
+      "http://localhost:3000/ar/conseils",
+      "http://localhost:3000/ar/conseils/acne-et-soins-de-la-peau",
+      "http://localhost:3000/ar/conseils/cheveux-et-cuir-chevelu",
+      "http://localhost:3000/ar/conseils/taches-et-pigmentation",
+      "http://localhost:3000/ar/contact",
+      "http://localhost:3000/ar/specialites",
+      "http://localhost:3000/cabinet",
+      "http://localhost:3000/conseils",
+      "http://localhost:3000/conseils/cheveux-et-cuir-chevelu",
+      "http://localhost:3000/contact",
+      "http://localhost:3000/specialites"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [],
+    "orphan_urls": [],
+    "orphans_verified": false,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "http://localhost:3000/",
+        "inlinks": 66
+      },
+      {
+        "url": "http://localhost:3000/ar",
+        "inlinks": 66
+      },
+      {
+        "url": "http://localhost:3000/ar/cabinet",
+        "inlinks": 66
+      },
+      {
+        "url": "http://localhost:3000/ar/conseils",
+        "inlinks": 66
+      },
+      {
+        "url": "http://localhost:3000/ar/contact",
+        "inlinks": 66
+      },
+      {
+        "url": "http://localhost:3000/ar/rendez-vous",
+        "inlinks": 66
+      },
+      {
+        "url": "http://localhost:3000/ar/specialites",
+        "inlinks": 66
+      },
+      {
+        "url": "http://localhost:3000/cabinet",
+        "inlinks": 66
+      },
+      {
+        "url": "http://localhost:3000/conseils",
+        "inlinks": 66
+      },
+      {
+        "url": "http://localhost:3000/contact",
+        "inlinks": 66
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "http://localhost:3000/ar/specialites/dermatologie-chirurgicale/reparation-lobe-oreille",
+        "inlinks": 2
+      },
+      {
+        "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/botox-muscle-masseter",
+        "inlinks": 2
+      },
+      {
+        "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/detatouage-laser",
+        "inlinks": 2
+      },
+      {
+        "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/epilation-laser",
+        "inlinks": 2
+      },
+      {
+        "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/phototherapie-led",
+        "inlinks": 2
+      },
+      {
+        "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/traitement-capillaire-prp",
+        "inlinks": 2
+      },
+      {
+        "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/analyse-suivi-peau-imagerie",
+        "inlinks": 2
+      },
+      {
+        "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/cicatrices-cheloides",
+        "inlinks": 2
+      },
+      {
+        "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/dermatite-seborrheique",
+        "inlinks": 2
+      },
+      {
+        "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/gale",
+        "inlinks": 2
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "http://localhost:3000/",
+      "final_url": "http://localhost:3000/",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": "Dermatologue \u00e0 K\u00e9nitra | Centre de Dermatologie Dr Zanouni",
+      "title_len": 58,
+      "meta_description": "Dermatologie m\u00e9dicale, chirurgicale et esth\u00e9tique \u00e0 K\u00e9nitra. D\u00e9couvrez le cabinet du Dr Zanouni et contactez-nous pour un rendez-vous.",
+      "desc_len": 134,
+      "h1": [
+        "Centre de Dermatologie Laser & Esth\u00e9tique"
+      ],
+      "h1_count": 1,
+      "word_count": 453,
+      "canonical": "https://dermazanouni.ma",
+      "inlinks": 66,
+      "outlinks": 12,
+      "images_total": 20,
+      "images_missing_alt": 20,
+      "schema_types": [
+        "MedicalClinic"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar",
+      "final_url": "http://localhost:3000/ar",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "\u0637\u0628\u064a\u0628 \u062c\u0644\u062f\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | Centre de Dermatologie Dr Zanouni",
+      "title_len": 58,
+      "meta_description": "\u0637\u0628 \u0627\u0644\u062c\u0644\u062f \u0627\u0644\u0637\u0628\u064a \u0648\u0627\u0644\u062c\u0631\u0627\u062d\u064a \u0648\u0627\u0644\u062a\u062c\u0645\u064a\u0644\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629. \u062a\u0639\u0631\u0651\u0641\u0648\u0627 \u0639\u0644\u0649 \u0639\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0648\u062a\u0648\u0627\u0635\u0644\u0648\u0627 \u0645\u0639\u0646\u0627 \u0644\u0637\u0644\u0628 \u0645\u0648\u0639\u062f.",
+      "desc_len": 105,
+      "h1": [
+        "\u0645\u0631\u0643\u0632 \u0637\u0628 \u0627\u0644\u062c\u0644\u062f \u0648\u0627\u0644\u0644\u064a\u0632\u0631 \u0648\u0627\u0644\u062a\u062c\u0645\u064a\u0644"
+      ],
+      "h1_count": 1,
+      "word_count": 347,
+      "canonical": "https://dermazanouni.ma/ar",
+      "inlinks": 66,
+      "outlinks": 12,
+      "images_total": 20,
+      "images_missing_alt": 20,
+      "schema_types": [
+        "MedicalClinic"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/cabinet",
+      "final_url": "http://localhost:3000/ar/cabinet",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0639\u064a\u0627\u062f\u0629 | Centre de Dermatologie Dr Zanouni",
+      "title_len": 43,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0644\u0644\u0623\u0645\u0631\u0627\u0636 \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 60,
+      "h1": [
+        "\u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0644\u0644\u0623\u0645\u0631\u0627\u0636 \u0627\u0644\u062c\u0644\u062f\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 119,
+      "canonical": "https://dermazanouni.ma/ar/cabinet",
+      "inlinks": 66,
+      "outlinks": 6,
+      "images_total": 6,
+      "images_missing_alt": 2,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/conseils",
+      "final_url": "http://localhost:3000/ar/conseils",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u0646\u0635\u0627\u0626\u062d \u062c\u0644\u062f\u064a\u0629 | Centre de Dermatologie Dr Zanouni",
+      "title_len": 47,
+      "meta_description": "\u0627\u0643\u062a\u0634\u0641\u0648\u0627 \u0645\u0642\u0627\u0644\u0627\u062a\u0646\u0627 \u0639\u0646 \u0627\u0644\u0628\u0634\u0631\u0629 \u0648\u0627\u0644\u0634\u0639\u0631 \u0648\u0627\u0644\u062a\u0635\u0628\u063a\u0627\u062a.",
+      "desc_len": 44,
+      "h1": [
+        "\u0628\u0634\u0631\u062a\u0643\u0645 \u062a\u0633\u062a\u062d\u0642 \u0643\u0644 \u0627\u0644\u0627\u0647\u062a\u0645\u0627\u0645."
+      ],
+      "h1_count": 1,
+      "word_count": 102,
+      "canonical": "https://dermazanouni.ma/ar/conseils",
+      "inlinks": 66,
+      "outlinks": 9,
+      "images_total": 6,
+      "images_missing_alt": 3,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/conseils/acne-et-soins-de-la-peau",
+      "final_url": "http://localhost:3000/ar/conseils/acne-et-soins-de-la-peau",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u062d\u0628 \u0627\u0644\u0634\u0628\u0627\u0628 \u0648\u0627\u0644\u0639\u0646\u0627\u064a\u0629 \u0628\u0627\u0644\u0628\u0634\u0631\u0629 | Centre de Dermatologie Dr Zanouni",
+      "title_len": 62,
+      "meta_description": "\u0641\u0647\u0645 \u0627\u0644\u0628\u0634\u0631\u0629 \u0648\u0627\u0639\u062a\u0645\u0627\u062f \u0639\u0627\u062f\u0627\u062a \u0644\u0637\u064a\u0641\u0629 \u0644\u0644\u0639\u0646\u0627\u064a\u0629 \u0627\u0644\u064a\u0648\u0645\u064a\u0629.",
+      "desc_len": 47,
+      "h1": [
+        "\u062d\u0628 \u0627\u0644\u0634\u0628\u0627\u0628 \u0648\u0627\u0644\u0639\u0646\u0627\u064a\u0629 \u0628\u0627\u0644\u0628\u0634\u0631\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 230,
+      "canonical": "https://dermazanouni.ma/ar/conseils/acne-et-soins-de-la-peau",
+      "inlinks": 5,
+      "outlinks": 9,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/conseils/cheveux-et-cuir-chevelu",
+      "final_url": "http://localhost:3000/ar/conseils/cheveux-et-cuir-chevelu",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0634\u0639\u0631 \u0648\u0641\u0631\u0648\u0629 \u0627\u0644\u0631\u0623\u0633 | Centre de Dermatologie Dr Zanouni",
+      "title_len": 53,
+      "meta_description": "\u0639\u0627\u062f\u0627\u062a \u0645\u0641\u064a\u062f\u0629 \u0644\u0644\u0639\u0646\u0627\u064a\u0629 \u0628\u0627\u0644\u0634\u0639\u0631 \u0648\u0641\u0631\u0648\u0629 \u0627\u0644\u0631\u0623\u0633.",
+      "desc_len": 39,
+      "h1": [
+        "\u0627\u0644\u0634\u0639\u0631 \u0648\u0641\u0631\u0648\u0629 \u0627\u0644\u0631\u0623\u0633"
+      ],
+      "h1_count": 1,
+      "word_count": 204,
+      "canonical": "https://dermazanouni.ma/ar/conseils/cheveux-et-cuir-chevelu",
+      "inlinks": 5,
+      "outlinks": 9,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/conseils/taches-et-pigmentation",
+      "final_url": "http://localhost:3000/ar/conseils/taches-et-pigmentation",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0628\u0642\u0639 \u0648\u0627\u0644\u062a\u0635\u0628\u063a\u0627\u062a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 51,
+      "meta_description": "\u0641\u0647\u0645 \u0627\u0644\u0628\u0642\u0639 \u0648\u0623\u0647\u0645\u064a\u0629 \u0627\u0644\u062d\u0645\u0627\u064a\u0629 \u0645\u0646 \u0627\u0644\u0634\u0645\u0633.",
+      "desc_len": 34,
+      "h1": [
+        "\u0627\u0644\u0628\u0642\u0639 \u0648\u0627\u0644\u062a\u0635\u0628\u063a\u0627\u062a"
+      ],
+      "h1_count": 1,
+      "word_count": 210,
+      "canonical": "https://dermazanouni.ma/ar/conseils/taches-et-pigmentation",
+      "inlinks": 5,
+      "outlinks": 9,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/contact",
+      "final_url": "http://localhost:3000/ar/contact",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u0627\u062a\u0635\u0644 \u0628\u0646\u0627 | Centre de Dermatologie Dr Zanouni",
+      "title_len": 44,
+      "meta_description": "\u0627\u0644\u0647\u0627\u062a\u0641 \u0648\u0648\u0627\u062a\u0633\u0627\u0628 \u0648\u0627\u0644\u0639\u0646\u0648\u0627\u0646 \u0648\u0637\u0631\u0642 \u0627\u0644\u0648\u0635\u0648\u0644 \u0625\u0644\u0649 \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 73,
+      "h1": [
+        "\u062a\u0648\u0627\u0635\u0644\u0648\u0627 \u0645\u0639 \u0627\u0644\u0639\u064a\u0627\u062f\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 116,
+      "canonical": "https://dermazanouni.ma/ar/contact",
+      "inlinks": 66,
+      "outlinks": 6,
+      "images_total": 2,
+      "images_missing_alt": 2,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/rendez-vous",
+      "final_url": "http://localhost:3000/ar/rendez-vous",
+      "status": 307,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": null,
+      "title_len": 0,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [],
+      "h1_count": 0,
+      "word_count": 0,
+      "canonical": null,
+      "inlinks": 66,
+      "outlinks": 0,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0,
+      "error": "cross-origin or scheme/port redirect refused: wa.me"
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites",
+      "final_url": "http://localhost:3000/ar/specialites",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u062a\u062e\u0635\u0635\u0627\u062a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 44,
+      "meta_description": "\u0645\u062c\u0627\u0644\u0627\u062a \u0637\u0628 \u0627\u0644\u062c\u0644\u062f \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 50,
+      "h1": [
+        "\u062a\u062e\u0635\u0635\u0627\u062a\u0646\u0627 \u0641\u064a \u0637\u0628 \u0627\u0644\u062c\u0644\u062f"
+      ],
+      "h1_count": 1,
+      "word_count": 148,
+      "canonical": "https://dermazanouni.ma/ar/specialites",
+      "inlinks": 66,
+      "outlinks": 9,
+      "images_total": 5,
+      "images_missing_alt": 5,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-chirurgicale",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-chirurgicale",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u062c\u0631\u0627\u062d\u0629 \u0627\u0644\u062c\u0644\u062f \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | Centre de Dermatologie Dr Zanouni",
+      "title_len": 59,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0639\u0627\u0645\u0629 \u062d\u0648\u0644 \u0627\u0644\u0622\u0641\u0627\u062a \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0648\u062c\u0631\u0627\u062d\u0629 \u0627\u0644\u062c\u0644\u062f. \u064a\u0631\u062c\u0649 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0625\u062c\u0631\u0627\u0621\u0627\u062a \u0648\u0645\u062f\u0649 \u062a\u0648\u0641\u0631\u0647\u0627 \u0644\u062f\u0649 \u0627\u0644\u0639\u064a\u0627\u062f\u0629 \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 101,
+      "h1": [
+        "\u062c\u0631\u0627\u062d\u0629 \u0627\u0644\u062c\u0644\u062f"
+      ],
+      "h1_count": 1,
+      "word_count": 517,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-chirurgicale",
+      "inlinks": 9,
+      "outlinks": 13,
+      "images_total": 5,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-chirurgicale/chirurgie-mohs",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-chirurgicale/chirurgie-mohs",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062c\u0631\u0627\u062d\u0629 \u0645\u0648\u0633 \u0627\u0644\u0645\u062c\u0647\u0631\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 79,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0637\u0628\u064a\u0629 \u062d\u0648\u0644 \u0627\u0644\u062c\u0631\u0627\u062d\u0629 \u0627\u0644\u0645\u062c\u0647\u0631\u064a\u0629 \u0644\u0645\u0648\u0633 \u0644\u0628\u0639\u0636 \u0633\u0631\u0637\u0627\u0646\u0627\u062a \u0627\u0644\u062c\u0644\u062f \u0641\u064a \u0627\u0644\u0648\u062c\u0647. \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0645\u0644\u0627\u0621\u0645\u0629 \u0648\u0627\u0644\u062a\u0648\u0641\u0631 \u0644\u062f\u0649 \u0639\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 127,
+      "h1": [
+        "\u062c\u0631\u0627\u062d\u0629 \u0645\u0648\u0633 \u0627\u0644\u0645\u062c\u0647\u0631\u064a\u0629 (Mohs)"
+      ],
+      "h1_count": 1,
+      "word_count": 673,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-chirurgicale/chirurgie-mohs",
+      "inlinks": 3,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-chirurgicale/prise-en-charge-lesions-bosses",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-chirurgicale/prise-en-charge-lesions-bosses",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0633\u062a\u0626\u0635\u0627\u0644 \u0627\u0644\u0623\u0643\u064a\u0627\u0633 \u0648\u0627\u0644\u0643\u062a\u0644 \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 91,
+      "meta_description": "\u0625\u0632\u0627\u0644\u0629 \u0627\u0644\u0623\u0643\u064a\u0627\u0633 \u0627\u0644\u062f\u0647\u0646\u064a\u0629 \u0648\u0627\u0644\u0623\u0648\u0631\u0627\u0645 \u0627\u0644\u0634\u062d\u0645\u064a\u0629 \u0648\u0627\u0644\u0634\u0627\u0645\u0627\u062a \u0648\u0627\u0644\u0643\u062a\u0644 \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u062a\u062d\u062a \u0627\u0644\u062a\u062e\u062f\u064a\u0631 \u0627\u0644\u0645\u0648\u0636\u0639\u064a \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 117,
+      "h1": [
+        "\u0627\u0633\u062a\u0626\u0635\u0627\u0644 \u0627\u0644\u0622\u0641\u0627\u062a \u0648\u0627\u0644\u0623\u0643\u064a\u0627\u0633 \u0648\u0627\u0644\u0643\u062a\u0644 \u0627\u0644\u062c\u0644\u062f\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 729,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-chirurgicale/prise-en-charge-lesions-bosses",
+      "inlinks": 3,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-chirurgicale/reparation-lobe-oreille",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-chirurgicale/reparation-lobe-oreille",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062a\u0631\u0645\u064a\u0645 \u0634\u062d\u0645\u0629 \u0627\u0644\u0623\u0630\u0646 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 77,
+      "meta_description": "\u062c\u0631\u0627\u062d\u0629 \u062a\u0631\u0645\u064a\u0645 \u0634\u062d\u0645\u0629 \u0627\u0644\u0623\u0630\u0646 \u0627\u0644\u0645\u0646\u0634\u0642\u0629 \u0623\u0648 \u0627\u0644\u0645\u062a\u0633\u0639\u0629 \u062a\u062d\u062a \u0627\u0644\u062a\u062e\u062f\u064a\u0631 \u0627\u0644\u0645\u0648\u0636\u0639\u064a \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 96,
+      "h1": [
+        "\u062a\u0631\u0645\u064a\u0645 \u0634\u062d\u0645\u0629 \u0627\u0644\u0623\u0630\u0646"
+      ],
+      "h1_count": 1,
+      "word_count": 682,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-chirurgicale/reparation-lobe-oreille",
+      "inlinks": 2,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-chirurgicale/traitement-chirurgical-cancer-peau",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-chirurgicale/traitement-chirurgical-cancer-peau",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062c\u0631\u0627\u062d\u0629 \u0633\u0631\u0637\u0627\u0646 \u0627\u0644\u062c\u0644\u062f \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 78,
+      "meta_description": "\u0627\u0644\u0627\u0633\u062a\u0626\u0635\u0627\u0644 \u0627\u0644\u062c\u0631\u0627\u062d\u064a \u0644\u0633\u0631\u0637\u0627\u0646\u0627\u062a \u0627\u0644\u062c\u0644\u062f \u0645\u0639 \u0627\u0644\u062a\u062d\u0644\u064a\u0644 \u0627\u0644\u0646\u0633\u064a\u062c\u064a \u0648\u0627\u0644\u062a\u0631\u0645\u064a\u0645 \u0627\u0644\u062c\u0644\u062f\u064a \u0627\u0644\u0645\u0646\u0627\u0633\u0628 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 110,
+      "h1": [
+        "\u0627\u0644\u0639\u0644\u0627\u062c \u0627\u0644\u062c\u0631\u0627\u062d\u064a \u0644\u0633\u0631\u0637\u0627\u0646 \u0627\u0644\u062c\u0644\u062f"
+      ],
+      "h1_count": 1,
+      "word_count": 650,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-chirurgicale/traitement-chirurgical-cancer-peau",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u0637\u0628 \u0627\u0644\u062c\u0644\u062f \u0648\u0627\u0644\u0639\u0644\u0627\u062c\u0627\u062a \u0628\u0627\u0644\u0644\u064a\u0632\u0631 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | Centre de Dermatologie Dr Zanouni",
+      "title_len": 74,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u062d\u0648\u0644 \u0627\u0644\u0639\u0646\u0627\u064a\u0629 \u0628\u0627\u0644\u062c\u0644\u062f \u0648\u0627\u0644\u0639\u0644\u0627\u062c\u0627\u062a \u0628\u0627\u0644\u0644\u064a\u0632\u0631 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629. \u062a\u0648\u0627\u0635\u0644\u0648\u0627 \u0645\u0639 \u0639\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0644\u0645\u0639\u0631\u0641\u0629 \u0627\u0644\u062e\u062f\u0645\u0627\u062a \u0627\u0644\u0645\u062a\u0648\u0641\u0631\u0629.",
+      "desc_len": 115,
+      "h1": [
+        "\u0637\u0628 \u0627\u0644\u062c\u0644\u062f \u0648\u0627\u0644\u0639\u0644\u0627\u062c\u0627\u062a \u0628\u0627\u0644\u0644\u064a\u0632\u0631"
+      ],
+      "h1_count": 1,
+      "word_count": 918,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser",
+      "inlinks": 28,
+      "outlinks": 31,
+      "images_total": 5,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/agents-comblement-fillers",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/agents-comblement-fillers",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062d\u0642\u0646 \u0627\u0644\u0641\u064a\u0644\u0631 \u0648\u0645\u0648\u0627\u062f \u0627\u0644\u062a\u0639\u0628\u0626\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 85,
+      "meta_description": "\u062d\u0642\u0646 \u0627\u0644\u0641\u064a\u0644\u0631 \u0648\u062d\u0645\u0636 \u0627\u0644\u0647\u064a\u0627\u0644\u0648\u0631\u0648\u0646\u064a\u0643 \u0644\u062a\u0639\u0648\u064a\u0636 \u0627\u0644\u062d\u062c\u0645 \u0648\u062a\u062e\u0641\u064a\u0641 \u0627\u0644\u0637\u064a\u0627\u062a \u0627\u0644\u0639\u0645\u064a\u0642\u0629 \u062a\u062d\u062a \u0625\u0634\u0631\u0627\u0641 \u0637\u0628\u064a \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 112,
+      "h1": [
+        "\u0645\u0648\u0627\u062f \u0627\u0644\u062a\u0639\u0628\u0626\u0629 \u0627\u0644\u0637\u0628\u064a\u0629 (\u0627\u0644\u0641\u064a\u0644\u0631)"
+      ],
+      "h1_count": 1,
+      "word_count": 635,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/agents-comblement-fillers",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 6,
+      "images_missing_alt": 4,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/botox-muscle-masseter",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/botox-muscle-masseter",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0628\u0648\u062a\u0648\u0643\u0633 \u0639\u0636\u0644\u0629 \u0627\u0644\u0641\u0643 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 77,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0637\u0628\u064a\u0629 \u062d\u0648\u0644 \u062d\u0642\u0646 \u0627\u0644\u0628\u0648\u062a\u0648\u0643\u0633 \u0641\u064a \u0639\u0636\u0644\u0629 \u0627\u0644\u0645\u0636\u063a \u0644\u062a\u062e\u0641\u064a\u0641 \u0634\u062f \u0627\u0644\u0641\u0643 \u0648\u062a\u0636\u062e\u0645 \u0627\u0644\u0639\u0636\u0644\u0629 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 106,
+      "h1": [
+        "\u0627\u0644\u0628\u0648\u062a\u0648\u0643\u0633 \u0644\u0639\u0636\u0644\u0629 \u0627\u0644\u0645\u0636\u063a (\u0627\u0644\u0641\u0643)"
+      ],
+      "h1_count": 1,
+      "word_count": 638,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/botox-muscle-masseter",
+      "inlinks": 2,
+      "outlinks": 10,
+      "images_total": 6,
+      "images_missing_alt": 4,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/coolpeel",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/coolpeel",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062a\u0642\u0646\u064a\u0629 CoolPeel\u00ae \u0628\u0627\u0644\u0644\u064a\u0632\u0631 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 84,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u062d\u0648\u0644 \u062a\u0642\u0646\u064a\u0629 CoolPeel\u00ae \u0644\u062a\u062c\u062f\u064a\u062f \u0633\u0637\u062d \u0627\u0644\u0628\u0634\u0631\u0629 \u0628\u0644\u064a\u0632\u0631 CO\u2082 \u0627\u0644\u062e\u0641\u064a\u0641 \u0648\u0628\u0641\u062a\u0631\u0629 \u062a\u0639\u0627\u0641\u064d \u0642\u0635\u064a\u0631\u0629. \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 130,
+      "h1": [
+        "\u0643\u0648\u0644 \u0628\u064a\u0644 CoolPeel\u00ae (\u062a\u062c\u062f\u064a\u062f \u0627\u0644\u0628\u0634\u0631\u0629 \u0627\u0644\u0644\u0637\u064a\u0641)"
+      ],
+      "h1_count": 1,
+      "word_count": 576,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/coolpeel",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/cutera-excel-v",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/cutera-excel-v",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0644\u064a\u0632\u0631 Cutera Excel V\u00ae \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 81,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0637\u0628\u064a\u0629 \u062d\u0648\u0644 \u0644\u064a\u0632\u0631 Cutera Excel V\u00ae \u0644\u0639\u0644\u0627\u062c \u0627\u0644\u0634\u0639\u064a\u0631\u0627\u062a \u0627\u0644\u062f\u0645\u0648\u064a\u0629 \u0648\u0627\u0644\u0627\u062d\u0645\u0631\u0627\u0631 \u0648\u0627\u0644\u062a\u0635\u0628\u063a\u0627\u062a. \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0644\u062f\u0649 \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 130,
+      "h1": [
+        "\u0644\u064a\u0632\u0631 \u0643\u0648\u062a\u064a\u0631\u0627 \u0625\u0643\u0633\u0644 \u0641\u064a (Cutera Excel V\u00ae)"
+      ],
+      "h1_count": 1,
+      "word_count": 627,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/cutera-excel-v",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/dermaplaning",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/dermaplaning",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062a\u0642\u0634\u064a\u0631 \u062f\u064a\u0631\u0645\u0627\u0628\u0644\u0627\u0646\u064a\u0646\u062c \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 79,
+      "meta_description": "\u062a\u0642\u0634\u064a\u0631 \u0645\u064a\u0643\u0627\u0646\u064a\u0643\u064a \u0644\u0637\u064a\u0641 \u0644\u0644\u0628\u0634\u0631\u0629 \u0628\u062a\u0642\u0646\u064a\u0629 \u062f\u064a\u0631\u0645\u0627\u0628\u0644\u0627\u0646\u064a\u0646\u062c \u0644\u0625\u0632\u0627\u0644\u0629 \u0627\u0644\u062e\u0644\u0627\u064a\u0627 \u0627\u0644\u0645\u064a\u062a\u0629 \u0648\u0627\u0644\u0632\u063a\u0628 \u0627\u0644\u0631\u0641\u064a\u0639 \u0648\u0625\u0639\u0627\u062f\u0629 \u0627\u0644\u0646\u0636\u0627\u0631\u0629. \u0627\u0644\u0645\u0648\u0627\u0646\u0639 \u0648\u0627\u0644\u062a\u0648\u0641\u0631 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 149,
+      "h1": [
+        "\u062a\u0642\u0634\u064a\u0631 \u062f\u064a\u0631\u0645\u0627\u0628\u0644\u0627\u0646\u064a\u0646\u062c (Dermaplaning)"
+      ],
+      "h1_count": 1,
+      "word_count": 652,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/dermaplaning",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/detatouage-laser",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/detatouage-laser",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0625\u0632\u0627\u0644\u0629 \u0627\u0644\u0648\u0634\u0645 \u0628\u0627\u0644\u0644\u064a\u0632\u0631 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 80,
+      "meta_description": "\u064a\u0645\u0643\u0646 \u0645\u0646\u0627\u0642\u0634\u0629 \u0627\u0644\u0625\u0632\u0627\u0644\u0629 \u0627\u0644\u062a\u062f\u0631\u064a\u062c\u064a\u0629 \u0644\u0628\u0639\u0636 \u0623\u0646\u0648\u0627\u0639 \u0627\u0644\u0648\u0634\u0645 \u0628\u0639\u062f \u0627\u0644\u0641\u062d\u0635 \u0627\u0644\u0637\u0628\u064a. \u064a\u0631\u062c\u0649 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0648\u0627\u0644\u062c\u0647\u0627\u0632 \u0627\u0644\u0645\u0646\u0627\u0633\u0628.",
+      "desc_len": 98,
+      "h1": [
+        "\u0625\u0632\u0627\u0644\u0629 \u0627\u0644\u0648\u0634\u0645 \u0628\u0627\u0644\u0644\u064a\u0632\u0631"
+      ],
+      "h1_count": 1,
+      "word_count": 364,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/detatouage-laser",
+      "inlinks": 2,
+      "outlinks": 9,
+      "images_total": 6,
+      "images_missing_alt": 4,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/edge-one-polish",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/edge-one-polish",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062a\u0642\u0646\u064a\u0629 Edge ONE\u00ae Polish \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 83,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0637\u0628\u064a\u0629 \u062d\u0648\u0644 \u062a\u0642\u0646\u064a\u0629 Edge ONE\u00ae Polish \u0644\u062a\u062d\u0633\u064a\u0646 \u0645\u0644\u0645\u0633 \u0627\u0644\u0628\u0634\u0631\u0629 \u0628\u0627\u0644\u0644\u064a\u0632\u0631 \u0627\u0644\u062c\u0632\u0626\u064a \u0627\u0644\u0644\u0637\u064a\u0641. \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0644\u062f\u0649 \u0639\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 131,
+      "h1": [
+        "\u0625\u064a\u062f\u062c \u0648\u0627\u0646 \u0628\u0648\u0644\u064a\u0634 (Edge ONE\u00ae Polish)"
+      ],
+      "h1_count": 1,
+      "word_count": 551,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/edge-one-polish",
+      "inlinks": 3,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/epilation-laser",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/epilation-laser",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0625\u0632\u0627\u0644\u0629 \u0627\u0644\u0634\u0639\u0631 \u0628\u0627\u0644\u0644\u064a\u0632\u0631 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 86,
+      "meta_description": "\u0625\u0632\u0627\u0644\u0629 \u0627\u0644\u0634\u0639\u0631 \u0628\u0627\u0644\u0644\u064a\u0632\u0631 \u062a\u062d\u062a \u0625\u0634\u0631\u0627\u0641 \u0637\u0628\u064a\u0628 \u0627\u0644\u062c\u0644\u062f \u0644\u062c\u0645\u064a\u0639 \u0623\u0646\u0648\u0627\u0639 \u0627\u0644\u0628\u0634\u0631\u0629 (\u0627\u0644\u0641\u0627\u062a\u062d\u0629 \u0648\u0627\u0644\u0633\u0645\u0631\u0627\u0621) \u0644\u0644\u0646\u0633\u0627\u0621 \u0648\u0627\u0644\u0631\u062c\u0627\u0644 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 128,
+      "h1": [
+        "\u0625\u0632\u0627\u0644\u0629 \u0627\u0644\u0634\u0639\u0631 \u0628\u0627\u0644\u0644\u064a\u0632\u0631 \u0627\u0644\u0637\u0628\u064a"
+      ],
+      "h1_count": 1,
+      "word_count": 744,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/epilation-laser",
+      "inlinks": 2,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/hydrafacial",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/hydrafacial",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062c\u0644\u0633\u0629 \u0647\u0627\u064a\u062f\u0631\u0627\u0641\u064a\u0634\u0644 HydraFacial\u00ae \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 89,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0637\u0628\u064a\u0629 \u062d\u0648\u0644 \u062c\u0644\u0633\u0629 \u0647\u0627\u064a\u062f\u0631\u0627\u0641\u064a\u0634\u0644 HydraFacial\u00ae \u0644\u062a\u0646\u0638\u064a\u0641 \u0627\u0644\u0645\u0633\u0627\u0645 \u0648\u062a\u0631\u0637\u064a\u0628 \u0627\u0644\u0628\u0634\u0631\u0629. \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0648\u0627\u0644\u0645\u0644\u0627\u0621\u0645\u0629 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 132,
+      "h1": [
+        "\u0647\u0627\u064a\u062f\u0631\u0627\u0641\u064a\u0634\u0644 (HydraFacial\u00ae)"
+      ],
+      "h1_count": 1,
+      "word_count": 640,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/hydrafacial",
+      "inlinks": 6,
+      "outlinks": 12,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/lasemd-ultra",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/lasemd-ultra",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0644\u064a\u0632\u0631 LaserMD Ultra\u00ae \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 80,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0639\u0646 \u0644\u064a\u0632\u0631 \u0627\u0644\u062b\u0648\u0644\u064a\u0648\u0645 LaserMD Ultra\u00ae \u0644\u0628\u0639\u0636 \u0627\u0644\u062a\u0635\u0628\u063a\u0627\u062a \u0627\u0644\u0633\u0637\u062d\u064a\u0629. \u064a\u0631\u062c\u0649 \u062a\u0623\u0643\u064a\u062f \u062a\u0648\u0641\u0631\u0647 \u0641\u064a \u0627\u0644\u0639\u064a\u0627\u062f\u0629 \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 101,
+      "h1": [
+        "\u0644\u064a\u0632\u0631 \u0625\u0645 \u062f\u064a \u0623\u0644\u062a\u0631\u0627 (LaserMD Ultra\u00ae)"
+      ],
+      "h1_count": 1,
+      "word_count": 563,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/lasemd-ultra",
+      "inlinks": 3,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/laser-frax",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/laser-frax",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0644\u064a\u0632\u0631 \u0641\u0631\u0627\u0643\u0633 Frax\u00ae \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 77,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u062d\u0648\u0644 \u0644\u064a\u0632\u0631 \u0641\u0631\u0627\u0643\u0633 \u0627\u0644\u062c\u0632\u0626\u064a \u063a\u064a\u0631 \u0627\u0644\u0627\u0633\u062a\u0626\u0635\u0627\u0644\u064a \u0644\u062a\u062d\u0633\u064a\u0646 \u0645\u0644\u0645\u0633 \u0627\u0644\u0628\u0634\u0631\u0629 \u0648\u0646\u062f\u0628\u0627\u062a \u062d\u0628 \u0627\u0644\u0634\u0628\u0627\u0628 \u0648\u0639\u0644\u0627\u0645\u0627\u062a \u0627\u0644\u062a\u0645\u062f\u062f. \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 144,
+      "h1": [
+        "\u0644\u064a\u0632\u0631 \u0641\u0631\u0627\u0643\u0633 (Laser Frax\u00ae)"
+      ],
+      "h1_count": 1,
+      "word_count": 613,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/laser-frax",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/laser-genesis",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/laser-genesis",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0644\u064a\u0632\u0631 \u062c\u064a\u0646\u064a\u0633\u064a\u0633 Laser Genesis\u00ae \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 88,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0637\u0628\u064a\u0629 \u062d\u0648\u0644 \u0644\u064a\u0632\u0631 \u062c\u064a\u0646\u064a\u0633\u064a\u0633 Nd:YAG 1064 nm \u0627\u0644\u0644\u0637\u064a\u0641 \u0644\u0639\u0644\u0627\u062c \u0627\u0644\u0627\u062d\u0645\u0631\u0627\u0631 \u0627\u0644\u0645\u0646\u062a\u0634\u0631 \u0648\u0627\u0644\u0645\u0633\u0627\u0645 \u0648\u0646\u0636\u0627\u0631\u0629 \u0627\u0644\u0628\u0634\u0631\u0629. \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 145,
+      "h1": [
+        "\u0644\u064a\u0632\u0631 \u062c\u064a\u0646\u064a\u0633\u064a\u0633 (Laser Genesis\u00ae)"
+      ],
+      "h1_count": 1,
+      "word_count": 599,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/laser-genesis",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/microneedling",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/microneedling",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0648\u062e\u0632 \u0628\u0627\u0644\u0625\u0628\u0631 \u0627\u0644\u062f\u0642\u064a\u0642\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 81,
+      "meta_description": "\u062c\u0644\u0633\u0627\u062a \u0627\u0644\u0648\u062e\u0632 \u0628\u0627\u0644\u0625\u0628\u0631 \u0627\u0644\u062f\u0642\u064a\u0642\u0629 \u0644\u0639\u0644\u0627\u062c \u0646\u062f\u0628\u0627\u062a \u062d\u0628 \u0627\u0644\u0634\u0628\u0627\u0628 \u0648\u0627\u0644\u0645\u0633\u0627\u0645 \u0648\u062a\u062c\u062f\u064a\u062f \u0627\u0644\u0628\u0634\u0631\u0629 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 105,
+      "h1": [
+        "\u0627\u0644\u0648\u062e\u0632 \u0628\u0627\u0644\u0625\u0628\u0631 \u0627\u0644\u062f\u0642\u064a\u0642\u0629 (Microneedling)"
+      ],
+      "h1_count": 1,
+      "word_count": 680,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/microneedling",
+      "inlinks": 8,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/microneedling-radiofrequence",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/microneedling-radiofrequence",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0648\u062e\u0632 \u0628\u0627\u0644\u062a\u0631\u062f\u062f\u0627\u062a \u0627\u0644\u0631\u0627\u062f\u064a\u0648\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 86,
+      "meta_description": "\u0627\u0644\u0648\u062e\u0632 \u0628\u0627\u0644\u0625\u0628\u0631 \u0627\u0644\u062f\u0642\u064a\u0642\u0629 \u0645\u0639 \u0627\u0644\u062a\u0631\u062f\u062f\u0627\u062a \u0627\u0644\u0631\u0627\u062f\u064a\u0648\u064a\u0629 \u0644\u0639\u0644\u0627\u062c \u0646\u062f\u0628\u0627\u062a \u062d\u0628 \u0627\u0644\u0634\u0628\u0627\u0628 \u0627\u0644\u0639\u0645\u064a\u0642\u0629 \u0648\u0634\u062f \u0627\u0644\u0628\u0634\u0631\u0629. \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 132,
+      "h1": [
+        "\u0627\u0644\u0648\u062e\u0632 \u0628\u0627\u0644\u0625\u0628\u0631 \u0627\u0644\u062f\u0642\u064a\u0642\u0629 \u0628\u0627\u0644\u062a\u0631\u062f\u062f\u0627\u062a \u0627\u0644\u0631\u0627\u062f\u064a\u0648\u064a\u0629 (RF)"
+      ],
+      "h1_count": 1,
+      "word_count": 641,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/microneedling-radiofrequence",
+      "inlinks": 6,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/peelings-chimiques",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/peelings-chimiques",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u062a\u0642\u0634\u064a\u0631 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 84,
+      "meta_description": "\u0627\u0644\u062a\u0642\u0634\u064a\u0631 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a \u0627\u0644\u0637\u0628\u064a \u0627\u0644\u0633\u0637\u062d\u064a \u0648\u0627\u0644\u0645\u062a\u0648\u0633\u0637 \u0644\u0639\u0644\u0627\u062c \u0627\u0644\u062a\u0635\u0628\u063a\u0627\u062a \u0648\u0622\u062b\u0627\u0631 \u062d\u0628 \u0627\u0644\u0634\u0628\u0627\u0628 \u0648\u0646\u0636\u0627\u0631\u0629 \u0627\u0644\u0628\u0634\u0631\u0629 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 119,
+      "h1": [
+        "\u0627\u0644\u062a\u0642\u0634\u064a\u0631 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a \u0627\u0644\u0637\u0628\u064a"
+      ],
+      "h1_count": 1,
+      "word_count": 708,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/peelings-chimiques",
+      "inlinks": 10,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/photofacial-ipl",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/photofacial-ipl",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u062a\u062c\u062f\u064a\u062f \u0627\u0644\u0636\u0648\u0626\u064a IPL \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 79,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0637\u0628\u064a\u0629 \u062d\u0648\u0644 \u062c\u0644\u0633\u0627\u062a \u0627\u0644\u062a\u062c\u062f\u064a\u062f \u0627\u0644\u0636\u0648\u0626\u064a IPL \u0644\u0639\u0644\u0627\u062c \u0627\u0644\u0628\u0642\u0639 \u0627\u0644\u0634\u0645\u0633\u064a\u0629 \u0648\u0627\u0644\u0627\u062d\u0645\u0631\u0627\u0631. \u0627\u0644\u0627\u062d\u062a\u064a\u0627\u0637\u0627\u062a \u0648\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 132,
+      "h1": [
+        "\u0627\u0644\u062a\u062c\u062f\u064a\u062f \u0627\u0644\u0636\u0648\u0626\u064a \u0628\u0627\u0644\u0636\u0648\u0621 \u0627\u0644\u0646\u0628\u0636\u064a \u0627\u0644\u0645\u0643\u062b\u0641 (IPL)"
+      ],
+      "h1_count": 1,
+      "word_count": 668,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/photofacial-ipl",
+      "inlinks": 3,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/phototherapie-led",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/phototherapie-led",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0639\u0644\u0627\u062c \u0627\u0644\u0636\u0648\u0626\u064a \u0628\u062a\u0642\u0646\u064a\u0629 LED \u0644\u0644\u0623\u0645\u0631\u0627\u0636 \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 101,
+      "meta_description": "\u064a\u0645\u0643\u0646 \u0645\u0646\u0627\u0642\u0634\u0629 \u0636\u0648\u0621 LED \u0639\u0644\u0627\u062c\u0627\u064b \u0645\u0643\u0645\u0644\u0627\u064b \u0641\u064a \u0628\u0639\u0636 \u0627\u0644\u062d\u0627\u0644\u0627\u062a. \u064a\u0631\u062c\u0649 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0644\u062f\u0649 \u0627\u0644\u0639\u064a\u0627\u062f\u0629.",
+      "desc_len": 80,
+      "h1": [
+        "\u0627\u0644\u0639\u0644\u0627\u062c \u0627\u0644\u0636\u0648\u0626\u064a \u0628\u062a\u0642\u0646\u064a\u0629 LED \u0644\u0644\u0623\u0645\u0631\u0627\u0636 \u0627\u0644\u062c\u0644\u062f\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 365,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/phototherapie-led",
+      "inlinks": 2,
+      "outlinks": 9,
+      "images_total": 6,
+      "images_missing_alt": 4,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/radiesse",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/radiesse",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062d\u0642\u0646 \u0631\u0627\u062f\u064a\u0633 Radiesse\u00ae \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 80,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0637\u0628\u064a\u0629 \u062d\u0648\u0644 \u062d\u0642\u0646 \u0631\u0627\u062f\u064a\u0633 (\u0647\u064a\u062f\u0631\u0648\u0643\u0633\u064a \u0623\u0628\u0627\u062a\u064a\u062a \u0627\u0644\u0643\u0627\u0644\u0633\u064a\u0648\u0645) \u0644\u0644\u062f\u0639\u0645 \u0627\u0644\u0628\u0646\u064a\u0648\u064a \u0648\u062a\u062d\u0641\u064a\u0632 \u0627\u0644\u0643\u0648\u0644\u0627\u062c\u064a\u0646. \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 134,
+      "h1": [
+        "\u0631\u0627\u062f\u064a\u0633 Radiesse\u00ae (\u0647\u064a\u062f\u0631\u0648\u0643\u0633\u064a \u0623\u0628\u0627\u062a\u064a\u062a \u0627\u0644\u0643\u0627\u0644\u0633\u064a\u0648\u0645)"
+      ],
+      "h1_count": 1,
+      "word_count": 628,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/radiesse",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/resurfacage-laser-co2",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/resurfacage-laser-co2",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062a\u0642\u0634\u064a\u0631 \u0627\u0644\u0628\u0634\u0631\u0629 \u0628\u0644\u064a\u0632\u0631 CO\u2082 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 83,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0639\u0646 \u0644\u064a\u0632\u0631 CO\u2082 \u0627\u0644\u062c\u0632\u0626\u064a \u0644\u0628\u0639\u0636 \u0627\u0644\u0646\u062f\u0628\u0627\u062a \u0648\u0627\u062d\u062a\u064a\u0627\u0637\u0627\u062a\u0647 \u0648\u0645\u062f\u0649 \u062a\u0648\u0641\u0631\u0647 \u0641\u064a \u0627\u0644\u0639\u064a\u0627\u062f\u0629 \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 83,
+      "h1": [
+        "\u062a\u062c\u062f\u064a\u062f \u0627\u0644\u0628\u0634\u0631\u0629 \u0628\u0644\u064a\u0632\u0631 \u062b\u0627\u0646\u064a \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0643\u0631\u0628\u0648\u0646 (CO\u2082)"
+      ],
+      "h1_count": 1,
+      "word_count": 688,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/resurfacage-laser-co2",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/sculptra",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/sculptra",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062d\u0642\u0646 \u0633\u0643\u0648\u0644\u0628\u062a\u0631\u0627 Sculptra\u00ae \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 83,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0637\u0628\u064a\u0629 \u062d\u0648\u0644 \u062d\u0642\u0646 \u0633\u0643\u0648\u0644\u0628\u062a\u0631\u0627 (\u062d\u0645\u0636 \u0628\u0648\u0644\u064a-\u0625\u0644-\u0644\u0627\u0643\u062a\u064a\u0643) \u0644\u062a\u062d\u0641\u064a\u0632 \u0627\u0644\u0643\u0648\u0644\u0627\u062c\u064a\u0646 \u0627\u0644\u0637\u0628\u064a\u0639\u064a \u062a\u062f\u0631\u064a\u062c\u064a\u0627\u064b. \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 133,
+      "h1": [
+        "\u0633\u0643\u0648\u0644\u0628\u062a\u0631\u0627 Sculptra\u00ae (\u0645\u062d\u0641\u0632 \u0627\u0644\u0643\u0648\u0644\u0627\u062c\u064a\u0646)"
+      ],
+      "h1_count": 1,
+      "word_count": 643,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/sculptra",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/soins-visage",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/soins-visage",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0639\u0646\u0627\u064a\u0629 \u0627\u0644\u0637\u0628\u064a\u0629 \u0628\u0627\u0644\u0648\u062c\u0647 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 82,
+      "meta_description": "\u062c\u0644\u0633\u0627\u062a \u0627\u0644\u0639\u0646\u0627\u064a\u0629 \u0627\u0644\u0637\u0628\u064a\u0629 \u0628\u0627\u0644\u0648\u062c\u0647 (\u0627\u0644\u062a\u0646\u0638\u064a\u0641 \u0627\u0644\u0639\u0645\u064a\u0642\u060c \u0627\u0644\u062a\u0631\u0637\u064a\u0628\u060c \u0627\u0644\u062a\u0647\u062f\u0626\u0629) \u0627\u0644\u0645\u062e\u0635\u0635\u0629 \u0644\u0643\u0644 \u0646\u0648\u0639 \u0628\u0634\u0631\u0629 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 118,
+      "h1": [
+        "\u0627\u0644\u0639\u0646\u0627\u064a\u0629 \u0627\u0644\u0637\u0628\u064a\u0629 \u0628\u0627\u0644\u0648\u062c\u0647"
+      ],
+      "h1_count": 1,
+      "word_count": 625,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/soins-visage",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/traitement-capillaire-prp",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-esthetique-laser/traitement-capillaire-prp",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0639\u0644\u0627\u062c \u0627\u0644\u0634\u0639\u0631 \u0628\u0627\u0644\u0628\u0644\u0627\u0632\u0645\u0627 PRP \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 85,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0637\u0628\u064a\u0629 \u062d\u0648\u0644 \u062d\u0642\u0646 \u0627\u0644\u0628\u0644\u0627\u0632\u0645\u0627 \u0644\u0644\u0634\u0639\u0631 PRP \u0643\u0639\u0644\u0627\u062c \u0645\u0633\u0627\u0639\u062f \u0641\u064a \u062d\u0627\u0644\u0627\u062a \u0627\u0644\u062a\u0633\u0627\u0642\u0637 \u0627\u0644\u0645\u0628\u0643\u0631 \u0648\u0627\u0644\u0645\u062a\u0648\u0633\u0637. \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0648\u0627\u0644\u0645\u0644\u0627\u0621\u0645\u0629 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 143,
+      "h1": [
+        "\u0639\u0644\u0627\u062c \u0627\u0644\u0634\u0639\u0631 \u0628\u0627\u0644\u0628\u0644\u0627\u0632\u0645\u0627 \u0627\u0644\u063a\u0646\u064a\u0629 \u0628\u0627\u0644\u0635\u0641\u0627\u0626\u062d (PRP)"
+      ],
+      "h1_count": 1,
+      "word_count": 735,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-esthetique-laser/traitement-capillaire-prp",
+      "inlinks": 2,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0623\u0645\u0631\u0627\u0636 \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | Centre de Dermatologie Dr Zanouni",
+      "title_len": 63,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u062d\u0648\u0644 \u0623\u0645\u0631\u0627\u0636 \u0627\u0644\u062c\u0644\u062f \u0648\u0627\u0644\u0634\u0639\u0631 \u0648\u0627\u0644\u0623\u0638\u0627\u0641\u0631. \u064a\u0631\u062c\u0649 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0641\u062d\u0648\u0635\u0627\u062a \u0648\u0627\u0644\u0639\u0644\u0627\u062c\u0627\u062a \u0627\u0644\u0645\u0645\u0643\u0646\u0629 \u0644\u062f\u0649 \u0627\u0644\u0639\u064a\u0627\u062f\u0629 \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 101,
+      "h1": [
+        "\u0627\u0644\u0623\u0645\u0631\u0627\u0636 \u0627\u0644\u062c\u0644\u062f\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 989,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale",
+      "inlinks": 36,
+      "outlinks": 38,
+      "images_total": 5,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/acne",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/acne",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0639\u0644\u0627\u062c \u062d\u0628 \u0627\u0644\u0634\u0628\u0627\u0628 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u2014 \u0637\u0628\u064a\u0628 \u0627\u0644\u062c\u0644\u062f | Centre de Dermatologie Dr Zanouni",
+      "title_len": 88,
+      "meta_description": "\u062a\u0634\u062e\u064a\u0635 \u0648\u0639\u0644\u0627\u062c \u062d\u0628 \u0627\u0644\u0634\u0628\u0627\u0628 \u0644\u062f\u0649 \u0627\u0644\u0645\u0631\u0627\u0647\u0642\u064a\u0646 \u0648\u0627\u0644\u0628\u0627\u0644\u063a\u064a\u0646 \u0648\u0622\u062b\u0627\u0631 \u0627\u0644\u0646\u062f\u0628\u0627\u062a \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0644\u0644\u0623\u0645\u0631\u0627\u0636 \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629. \u0627\u062d\u062c\u0632\u0648\u0627 \u0645\u0648\u0639\u062f\u0643\u0645 \u0627\u0644\u0622\u0646.",
+      "desc_len": 130,
+      "h1": [
+        "\u062a\u0634\u062e\u064a\u0635 \u0648\u0639\u0644\u0627\u062c \u062d\u0628 \u0627\u0644\u0634\u0628\u0627\u0628"
+      ],
+      "h1_count": 1,
+      "word_count": 761,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/acne",
+      "inlinks": 10,
+      "outlinks": 12,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/analyse-suivi-peau-imagerie",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/analyse-suivi-peau-imagerie",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u062a\u062d\u0644\u064a\u0644 \u0627\u0644\u0628\u0634\u0631\u0629 \u0648\u0645\u062a\u0627\u0628\u0639\u062a\u0647\u0627 \u0628\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 92,
+      "meta_description": "\u0642\u062f \u064a\u0633\u0627\u0639\u062f \u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0627\u0644\u062c\u0644\u062f\u064a \u0639\u0644\u0649 \u062a\u0648\u062b\u064a\u0642 \u062d\u0627\u0644\u0629 \u0627\u0644\u0628\u0634\u0631\u0629 \u0648\u0645\u062a\u0627\u0628\u0639\u0629 \u062a\u0637\u0648\u0631\u0647\u0627. \u064a\u0631\u062c\u0649 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0648\u0641\u0631 \u0644\u062f\u0649 \u0627\u0644\u0639\u064a\u0627\u062f\u0629.",
+      "desc_len": 92,
+      "h1": [
+        "\u062a\u062d\u0644\u064a\u0644 \u0627\u0644\u0628\u0634\u0631\u0629 \u0648\u0645\u062a\u0627\u0628\u0639\u062a\u0647\u0627 \u0628\u0627\u0644\u062a\u0635\u0648\u064a\u0631"
+      ],
+      "h1_count": 1,
+      "word_count": 353,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/analyse-suivi-peau-imagerie",
+      "inlinks": 2,
+      "outlinks": 9,
+      "images_total": 6,
+      "images_missing_alt": 4,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/carcinome-basocellulaire",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/carcinome-basocellulaire",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0633\u0631\u0637\u0627\u0646 \u0627\u0644\u062e\u0644\u0627\u064a\u0627 \u0627\u0644\u0642\u0627\u0639\u062f\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 83,
+      "meta_description": "\u0627\u0644\u0643\u0634\u0641 \u0639\u0646 \u0633\u0631\u0637\u0627\u0646 \u0627\u0644\u062e\u0644\u0627\u064a\u0627 \u0627\u0644\u0642\u0627\u0639\u062f\u064a\u0629 \u0648\u062a\u0634\u062e\u064a\u0635\u0647 \u0628\u0645\u0646\u0638\u0627\u0631 \u0627\u0644\u062c\u0644\u062f \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629. \u0645\u0631\u0627\u062c\u0639\u0629 \u0637\u0628\u064a\u0629 \u0645\u062a\u062e\u0635\u0635\u0629.",
+      "desc_len": 107,
+      "h1": [
+        "\u0633\u0631\u0637\u0627\u0646 \u0627\u0644\u062e\u0644\u0627\u064a\u0627 \u0627\u0644\u0642\u0627\u0639\u062f\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 668,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/carcinome-basocellulaire",
+      "inlinks": 8,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/carcinome-epidermoide",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/carcinome-epidermoide",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0633\u0631\u0637\u0627\u0646 \u0627\u0644\u062e\u0644\u0627\u064a\u0627 \u0627\u0644\u062d\u0631\u0634\u0641\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 83,
+      "meta_description": "\u0627\u0644\u0643\u0634\u0641 \u0639\u0646 \u0633\u0631\u0637\u0627\u0646 \u0627\u0644\u062e\u0644\u0627\u064a\u0627 \u0627\u0644\u062d\u0631\u0634\u0641\u064a\u0629 \u0648\u0627\u0644\u062a\u0642\u0631\u0646\u0627\u062a \u0627\u0644\u0634\u0645\u0633\u064a\u0629 \u0648\u062a\u0634\u062e\u064a\u0635\u0647\u0627 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 93,
+      "h1": [
+        "\u0633\u0631\u0637\u0627\u0646 \u0627\u0644\u062e\u0644\u0627\u064a\u0627 \u0627\u0644\u062d\u0631\u0634\u0641\u064a\u0629 \u0627\u0644\u062c\u0644\u062f\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 683,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/carcinome-epidermoide",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/chute-cheveux-alopecie",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/chute-cheveux-alopecie",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0639\u0644\u0627\u062c \u062a\u0633\u0627\u0642\u0637 \u0627\u0644\u0634\u0639\u0631 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 77,
+      "meta_description": "\u062a\u0634\u062e\u064a\u0635 \u062a\u0633\u0627\u0642\u0637 \u0627\u0644\u0634\u0639\u0631 \u0648\u0627\u0644\u062b\u0639\u0644\u0628\u0629 \u0644\u062f\u0649 \u0627\u0644\u0631\u062c\u0627\u0644 \u0648\u0627\u0644\u0646\u0633\u0627\u0621 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629. \u0641\u062d\u0635 \u0641\u0631\u0648\u0629 \u0627\u0644\u0631\u0623\u0633 \u0648\u062e\u0637\u0629 \u0639\u0644\u0627\u062c\u064a\u0629 \u0645\u0646\u0627\u0633\u0628\u0629.",
+      "desc_len": 115,
+      "h1": [
+        "\u062a\u0634\u062e\u064a\u0635 \u0648\u0639\u0644\u0627\u062c \u062a\u0633\u0627\u0642\u0637 \u0627\u0644\u0634\u0639\u0631"
+      ],
+      "h1_count": 1,
+      "word_count": 691,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/chute-cheveux-alopecie",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/cicatrices-cheloides",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/cicatrices-cheloides",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0646\u062f\u0628\u0627\u062a \u0627\u0644\u062c\u062f\u0631\u064a\u0651\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 77,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u0646\u062f\u0628\u0627\u062a \u0627\u0644\u062c\u062f\u0631\u064a\u0651\u0629 \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 82,
+      "h1": [
+        "\u0627\u0644\u0646\u062f\u0628\u0627\u062a \u0627\u0644\u062c\u062f\u0631\u064a\u0651\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 338,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/cicatrices-cheloides",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/depistage-cancer-peau",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/depistage-cancer-peau",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0641\u062d\u0635 \u0627\u0644\u0643\u0634\u0641 \u0639\u0646 \u0633\u0631\u0637\u0627\u0646 \u0627\u0644\u062c\u0644\u062f \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 85,
+      "meta_description": "\u0641\u062d\u0635 \u0634\u0627\u0645\u0644 \u0644\u0644\u0634\u0627\u0645\u0627\u062a \u0648\u0627\u0644\u0643\u0634\u0641 \u0627\u0644\u0645\u0628\u0643\u0631 \u0639\u0646 \u0633\u0631\u0637\u0627\u0646\u0627\u062a \u0627\u0644\u062c\u0644\u062f \u0628\u0645\u0646\u0638\u0627\u0631 \u0627\u0644\u062c\u0644\u062f \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 95,
+      "h1": [
+        "\u0627\u0644\u0643\u0634\u0641 \u0627\u0644\u0645\u0628\u0643\u0631 \u0639\u0646 \u0633\u0631\u0637\u0627\u0646 \u0627\u0644\u062c\u0644\u062f"
+      ],
+      "h1_count": 1,
+      "word_count": 677,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/depistage-cancer-peau",
+      "inlinks": 9,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/dermatite-seborrheique",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/dermatite-seborrheique",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u062a\u0647\u0627\u0628 \u0627\u0644\u062c\u0644\u062f \u0627\u0644\u062f\u0647\u0646\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 80,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u062a\u0647\u0627\u0628 \u0627\u0644\u062c\u0644\u062f \u0627\u0644\u062f\u0647\u0646\u064a \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 85,
+      "h1": [
+        "\u0627\u0644\u062a\u0647\u0627\u0628 \u0627\u0644\u062c\u0644\u062f \u0627\u0644\u062f\u0647\u0646\u064a"
+      ],
+      "h1_count": 1,
+      "word_count": 351,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/dermatite-seborrheique",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/eczema-dermatite-atopique",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/eczema-dermatite-atopique",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0639\u0644\u0627\u062c \u0627\u0644\u0625\u0643\u0632\u064a\u0645\u0627 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 74,
+      "meta_description": "\u062a\u0634\u062e\u064a\u0635 \u0648\u0639\u0644\u0627\u062c \u0627\u0644\u0625\u0643\u0632\u064a\u0645\u0627 \u0648\u0627\u0644\u062a\u0647\u0627\u0628 \u0627\u0644\u062c\u0644\u062f \u0627\u0644\u062a\u0623\u062a\u0628\u064a \u0644\u062f\u0649 \u0627\u0644\u0623\u0637\u0641\u0627\u0644 \u0648\u0627\u0644\u0628\u0627\u0644\u063a\u064a\u0646 \u0641\u064a \u0639\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629. \u0627\u062d\u062c\u0632\u0648\u0627 \u0645\u0648\u0639\u062f\u0643\u0645.",
+      "desc_len": 115,
+      "h1": [
+        "\u0627\u0644\u0625\u0643\u0632\u064a\u0645\u0627 \u0648\u0627\u0644\u062a\u0647\u0627\u0628 \u0627\u0644\u062c\u0644\u062f \u0627\u0644\u062a\u0623\u062a\u0628\u064a"
+      ],
+      "h1_count": 1,
+      "word_count": 722,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/eczema-dermatite-atopique",
+      "inlinks": 8,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/gale",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/gale",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u062c\u0631\u0628 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 66,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u062c\u0631\u0628 \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 71,
+      "h1": [
+        "\u0627\u0644\u062c\u0631\u0628"
+      ],
+      "h1_count": 1,
+      "word_count": 346,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/gale",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/herpes",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/herpes",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0647\u0631\u0628\u0633 \u0627\u0644\u062c\u0644\u062f\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 74,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u0647\u0631\u0628\u0633 \u0627\u0644\u062c\u0644\u062f\u064a \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 79,
+      "h1": [
+        "\u0627\u0644\u0647\u0631\u0628\u0633 \u0627\u0644\u062c\u0644\u062f\u064a"
+      ],
+      "h1_count": 1,
+      "word_count": 380,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/herpes",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/impetigo",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/impetigo",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0642\u0648\u0628\u0627\u0621 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 68,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u0642\u0648\u0628\u0627\u0621 \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 73,
+      "h1": [
+        "\u0627\u0644\u0642\u0648\u0628\u0627\u0621"
+      ],
+      "h1_count": 1,
+      "word_count": 318,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/impetigo",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/lesions-bosses-cutanees",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/lesions-bosses-cutanees",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0641\u062d\u0635 \u0627\u0644\u0622\u0641\u0627\u062a \u0648\u0627\u0644\u0643\u062a\u0644 \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 86,
+      "meta_description": "\u0641\u062d\u0635 \u0627\u0644\u0643\u062a\u0644 \u0648\u0627\u0644\u0623\u0643\u064a\u0627\u0633 \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0648\u0627\u0644\u0634\u0627\u0645\u0627\u062a \u0648\u0627\u0644\u0646\u062a\u0648\u0621\u0627\u062a \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0644\u0644\u0623\u0645\u0631\u0627\u0636 \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629. \u062a\u0634\u062e\u064a\u0635 \u0633\u0631\u064a\u0631\u064a \u0648\u062a\u0648\u062c\u064a\u0647 \u0637\u0628\u064a.",
+      "desc_len": 120,
+      "h1": [
+        "\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0622\u0641\u0627\u062a \u0648\u0627\u0644\u0646\u062a\u0648\u0621\u0627\u062a \u0627\u0644\u062c\u0644\u062f\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 683,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/lesions-bosses-cutanees",
+      "inlinks": 6,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/lichen-plan",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/lichen-plan",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u062d\u0632\u0627\u0632 \u0627\u0644\u0645\u0633\u0637\u062d \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 74,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u062d\u0632\u0627\u0632 \u0627\u0644\u0645\u0633\u0637\u062d \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 79,
+      "h1": [
+        "\u0627\u0644\u062d\u0632\u0627\u0632 \u0627\u0644\u0645\u0633\u0637\u062d"
+      ],
+      "h1_count": 1,
+      "word_count": 324,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/lichen-plan",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/maladie-verneuil",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/maladie-verneuil",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u062a\u0647\u0627\u0628 \u0627\u0644\u063a\u062f\u062f \u0627\u0644\u0639\u0631\u0642\u064a\u0629 \u0627\u0644\u0642\u064a\u062d\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 88,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u062a\u0647\u0627\u0628 \u0627\u0644\u063a\u062f\u062f \u0627\u0644\u0639\u0631\u0642\u064a\u0629 \u0627\u0644\u0642\u064a\u062d\u064a \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 93,
+      "h1": [
+        "\u0627\u0644\u062a\u0647\u0627\u0628 \u0627\u0644\u063a\u062f\u062f \u0627\u0644\u0639\u0631\u0642\u064a\u0629 \u0627\u0644\u0642\u064a\u062d\u064a"
+      ],
+      "h1_count": 1,
+      "word_count": 333,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/maladie-verneuil",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/melanome",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/melanome",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0643\u0634\u0641 \u0639\u0646 \u0627\u0644\u0645\u064a\u0644\u0627\u0646\u0648\u0645\u0627 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 80,
+      "meta_description": "\u0641\u062d\u0635 \u0627\u0644\u0634\u0627\u0645\u0627\u062a \u0648\u0627\u0644\u0643\u0634\u0641 \u0627\u0644\u0645\u0628\u0643\u0631 \u0639\u0646 \u0627\u0644\u0645\u064a\u0644\u0627\u0646\u0648\u0645\u0627 \u0628\u0645\u0646\u0638\u0627\u0631 \u0627\u0644\u062c\u0644\u062f \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629. \u0642\u0627\u0639\u062f\u0629 ABCDE \u0648\u0627\u0633\u062a\u0634\u0627\u0631\u0629 \u0645\u062a\u062e\u0635\u0635\u0629.",
+      "desc_len": 116,
+      "h1": [
+        "\u0627\u0644\u0645\u064a\u0644\u0627\u0646\u0648\u0645\u0627 \u0648\u0645\u0631\u0627\u0642\u0628\u0629 \u0627\u0644\u0634\u0627\u0645\u0627\u062a"
+      ],
+      "h1_count": 1,
+      "word_count": 705,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/melanome",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/melasma",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/melasma",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0643\u0644\u0641 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 66,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u0643\u0644\u0641 \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 71,
+      "h1": [
+        "\u0627\u0644\u0643\u0644\u0641"
+      ],
+      "h1_count": 1,
+      "word_count": 351,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/melasma",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/mycose-ongles",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/mycose-ongles",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0641\u0637\u0631\u064a\u0627\u062a \u0627\u0644\u0623\u0638\u0627\u0641\u0631 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 75,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0641\u0637\u0631\u064a\u0627\u062a \u0627\u0644\u0623\u0638\u0627\u0641\u0631 \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 80,
+      "h1": [
+        "\u0641\u0637\u0631\u064a\u0627\u062a \u0627\u0644\u0623\u0638\u0627\u0641\u0631"
+      ],
+      "h1_count": 1,
+      "word_count": 349,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/mycose-ongles",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/mycoses-cutanees",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/mycoses-cutanees",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0641\u0637\u0631\u064a\u0627\u062a \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 77,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u0641\u0637\u0631\u064a\u0627\u062a \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 82,
+      "h1": [
+        "\u0627\u0644\u0641\u0637\u0631\u064a\u0627\u062a \u0627\u0644\u062c\u0644\u062f\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 358,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/mycoses-cutanees",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/pelade",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/pelade",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u062b\u0639\u0644\u0628\u0629 \u0627\u0644\u0628\u0642\u0639\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 76,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u062b\u0639\u0644\u0628\u0629 \u0627\u0644\u0628\u0642\u0639\u064a\u0629 \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 81,
+      "h1": [
+        "\u0627\u0644\u062b\u0639\u0644\u0628\u0629 \u0627\u0644\u0628\u0642\u0639\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 345,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/pelade",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/pityriasis-versicolor",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/pityriasis-versicolor",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0646\u062e\u0627\u0644\u064a\u0629 \u0627\u0644\u0645\u0628\u0631\u0642\u0634\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 78,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u0646\u062e\u0627\u0644\u064a\u0629 \u0627\u0644\u0645\u0628\u0631\u0642\u0634\u0629 \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 83,
+      "h1": [
+        "\u0627\u0644\u0646\u062e\u0627\u0644\u064a\u0629 \u0627\u0644\u0645\u0628\u0631\u0642\u0634\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 333,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/pityriasis-versicolor",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/psoriasis",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/psoriasis",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0639\u0644\u0627\u062c \u0627\u0644\u0635\u062f\u0641\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 73,
+      "meta_description": "\u062a\u0634\u062e\u064a\u0635 \u0648\u0639\u0644\u0627\u062c \u0627\u0644\u0635\u062f\u0641\u064a\u0629 \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0648\u0635\u062f\u0641\u064a\u0629 \u0641\u0631\u0648\u0629 \u0627\u0644\u0631\u0623\u0633 \u0648\u0627\u0644\u0623\u0638\u0627\u0641\u0631 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629. \u0627\u0633\u062a\u0634\u0627\u0631\u0629 \u0645\u062a\u062e\u0635\u0635\u0629.",
+      "desc_len": 105,
+      "h1": [
+        "\u062a\u0634\u062e\u064a\u0635 \u0648\u0639\u0644\u0627\u062c \u0627\u0644\u0635\u062f\u0641\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 664,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/psoriasis",
+      "inlinks": 7,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/rosacee",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/rosacee",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0639\u0644\u0627\u062c \u0627\u0644\u0648\u0631\u062f\u064a\u0629 \u0648\u0627\u062d\u0645\u0631\u0627\u0631 \u0627\u0644\u0648\u062c\u0647 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 87,
+      "meta_description": "\u062a\u0634\u062e\u064a\u0635 \u0648\u0639\u0644\u0627\u062c \u0627\u0644\u0648\u0631\u062f\u064a\u0629 \u0648\u0627\u062d\u0645\u0631\u0627\u0631 \u0627\u0644\u0648\u062c\u0647 \u0648\u062a\u0648\u0633\u0639 \u0627\u0644\u0634\u0639\u064a\u0631\u0627\u062a \u0627\u0644\u062f\u0645\u0648\u064a\u0629 \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629. \u0627\u062d\u062c\u0632\u0648\u0627 \u0645\u0648\u0639\u062f\u0643\u0645.",
+      "desc_len": 106,
+      "h1": [
+        "\u0627\u0644\u0648\u0631\u062f\u064a\u0629 \u0648\u0627\u062d\u0645\u0631\u0627\u0631 \u0627\u0644\u0648\u062c\u0647"
+      ],
+      "h1_count": 1,
+      "word_count": 671,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/rosacee",
+      "inlinks": 7,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/teigne",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/teigne",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0633\u0639\u0641\u0629 \u0641\u0631\u0648\u0629 \u0627\u0644\u0631\u0623\u0633 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 76,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0633\u0639\u0641\u0629 \u0641\u0631\u0648\u0629 \u0627\u0644\u0631\u0623\u0633 \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 81,
+      "h1": [
+        "\u0633\u0639\u0641\u0629 \u0641\u0631\u0648\u0629 \u0627\u0644\u0631\u0623\u0633"
+      ],
+      "h1_count": 1,
+      "word_count": 347,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/teigne",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/therapie-laser-xtrac",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/therapie-laser-xtrac",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0639\u0644\u0627\u062c \u0628\u0627\u0644\u0644\u064a\u0632\u0631 XTRAC\u00ae \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 82,
+      "meta_description": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0637\u0628\u064a\u0629 \u062d\u0648\u0644 \u0627\u0644\u0639\u0644\u0627\u062c \u0628\u0627\u0644\u0644\u064a\u0632\u0631 \u0627\u0644\u0645\u0648\u062c\u0647 XTRAC\u00ae \u0644\u0644\u0635\u062f\u0641\u064a\u0629 \u0648\u0627\u0644\u0628\u0647\u0627\u0642 \u0627\u0644\u0645\u0648\u0636\u0639\u064a. \u064a\u064f\u0631\u062c\u0649 \u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0645\u0644\u0627\u0621\u0645\u0629 \u0648\u0627\u0644\u062a\u0648\u0641\u0631 \u0644\u062f\u0649 \u0639\u064a\u0627\u062f\u0629 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 136,
+      "h1": [
+        "\u0627\u0644\u0639\u0644\u0627\u062c \u0628\u0627\u0644\u0644\u064a\u0632\u0631 \u0627\u0644\u0637\u0628\u064a XTRAC\u00ae"
+      ],
+      "h1_count": 1,
+      "word_count": 631,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/therapie-laser-xtrac",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/urticaire",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/urticaire",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u0634\u0631\u0649 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 66,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u0634\u0631\u0649 \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 71,
+      "h1": [
+        "\u0627\u0644\u0634\u0631\u0649"
+      ],
+      "h1_count": 1,
+      "word_count": 342,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/urticaire",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/verrues",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/verrues",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u062b\u0622\u0644\u064a\u0644 \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 76,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u062b\u0622\u0644\u064a\u0644 \u0627\u0644\u062c\u0644\u062f\u064a\u0629 \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 81,
+      "h1": [
+        "\u0627\u0644\u062b\u0622\u0644\u064a\u0644 \u0627\u0644\u062c\u0644\u062f\u064a\u0629"
+      ],
+      "h1_count": 1,
+      "word_count": 345,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/verrues",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/vitiligo",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/vitiligo",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0639\u0644\u0627\u062c \u0627\u0644\u0628\u0647\u0627\u0642 \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 72,
+      "meta_description": "\u062a\u0634\u062e\u064a\u0635 \u0627\u0644\u0628\u0647\u0627\u0642 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u062a\u0639\u0627\u0645\u0644 \u0627\u0644\u0637\u0628\u064a \u0645\u0639\u0647 (\u0627\u0644\u0639\u0644\u0627\u062c\u0627\u062a \u0627\u0644\u0645\u0648\u0636\u0639\u064a\u0629 \u0648\u0627\u0644\u0639\u0644\u0627\u062c \u0627\u0644\u0636\u0648\u0626\u064a) \u0641\u064a \u0645\u0631\u0643\u0632 \u0627\u0644\u062f\u0643\u062a\u0648\u0631 \u0627\u0644\u0632\u0646\u0648\u0646\u064a \u0628\u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 108,
+      "h1": [
+        "\u062a\u0634\u062e\u064a\u0635 \u0648\u0639\u0644\u0627\u062c \u0627\u0644\u0628\u0647\u0627\u0642"
+      ],
+      "h1_count": 1,
+      "word_count": 656,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/vitiligo",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/ar/specialites/dermatologie-medicale/zona",
+      "final_url": "http://localhost:3000/ar/specialites/dermatologie-medicale/zona",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "\u0627\u0644\u062d\u0632\u0627\u0645 \u0627\u0644\u0646\u0627\u0631\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629 | \u062f. \u0627\u0644\u0632\u0646\u0648\u0646\u064a | Centre de Dermatologie Dr Zanouni",
+      "title_len": 74,
+      "meta_description": "\u062a\u0639\u0631\u0641\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u062d\u0632\u0627\u0645 \u0627\u0644\u0646\u0627\u0631\u064a \u0648\u0623\u0639\u0631\u0627\u0636\u0647 \u0648\u062e\u064a\u0627\u0631\u0627\u062a \u0627\u0644\u0631\u0639\u0627\u064a\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0637\u0628\u064a \u0641\u064a \u0627\u0644\u0642\u0646\u064a\u0637\u0631\u0629.",
+      "desc_len": 79,
+      "h1": [
+        "\u0627\u0644\u062d\u0632\u0627\u0645 \u0627\u0644\u0646\u0627\u0631\u064a"
+      ],
+      "h1_count": 1,
+      "word_count": 361,
+      "canonical": "https://dermazanouni.ma/ar/specialites/dermatologie-medicale/zona",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/cabinet",
+      "final_url": "http://localhost:3000/cabinet",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Le cabinet | Centre de Dermatologie Dr Zanouni",
+      "title_len": 46,
+      "meta_description": "D\u00e9couvrir le Centre de dermatologie Dr Zanouni et pr\u00e9parer votre venue \u00e0 K\u00e9nitra.",
+      "desc_len": 81,
+      "h1": [
+        "Le Centre de dermatologie Dr Zanouni"
+      ],
+      "h1_count": 1,
+      "word_count": 156,
+      "canonical": "https://dermazanouni.ma/cabinet",
+      "inlinks": 66,
+      "outlinks": 6,
+      "images_total": 6,
+      "images_missing_alt": 2,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/conseils",
+      "final_url": "http://localhost:3000/conseils",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Conseils dermatologiques | Centre de Dermatologie Dr Zanouni",
+      "title_len": 60,
+      "meta_description": "Explorez nos articles sur la peau, les cheveux et la pigmentation.",
+      "desc_len": 66,
+      "h1": [
+        "Votre peau m\u00e9rite toute votre attention."
+      ],
+      "h1_count": 1,
+      "word_count": 149,
+      "canonical": "https://dermazanouni.ma/conseils",
+      "inlinks": 66,
+      "outlinks": 9,
+      "images_total": 6,
+      "images_missing_alt": 3,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/conseils/acne-et-soins-de-la-peau",
+      "final_url": "http://localhost:3000/conseils/acne-et-soins-de-la-peau",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Acn\u00e9 et soins de la peau | Centre de Dermatologie Dr Zanouni",
+      "title_len": 60,
+      "meta_description": "Comprendre sa peau et adopter des gestes doux au quotidien.",
+      "desc_len": 59,
+      "h1": [
+        "Acn\u00e9 et soins de la peau"
+      ],
+      "h1_count": 1,
+      "word_count": 308,
+      "canonical": "https://dermazanouni.ma/conseils/acne-et-soins-de-la-peau",
+      "inlinks": 5,
+      "outlinks": 9,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/conseils/cheveux-et-cuir-chevelu",
+      "final_url": "http://localhost:3000/conseils/cheveux-et-cuir-chevelu",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Cheveux et cuir chevelu | Centre de Dermatologie Dr Zanouni",
+      "title_len": 59,
+      "meta_description": "Les bons r\u00e9flexes pour prendre soin de ses cheveux et de son cuir chevelu.",
+      "desc_len": 74,
+      "h1": [
+        "Cheveux et cuir chevelu"
+      ],
+      "h1_count": 1,
+      "word_count": 287,
+      "canonical": "https://dermazanouni.ma/conseils/cheveux-et-cuir-chevelu",
+      "inlinks": 5,
+      "outlinks": 9,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/conseils/taches-et-pigmentation",
+      "final_url": "http://localhost:3000/conseils/taches-et-pigmentation",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Taches et pigmentation | Centre de Dermatologie Dr Zanouni",
+      "title_len": 58,
+      "meta_description": "Mieux comprendre les taches et l\u2019importance de la protection solaire.",
+      "desc_len": 69,
+      "h1": [
+        "Taches et pigmentation"
+      ],
+      "h1_count": 1,
+      "word_count": 306,
+      "canonical": "https://dermazanouni.ma/conseils/taches-et-pigmentation",
+      "inlinks": 5,
+      "outlinks": 9,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/contact",
+      "final_url": "http://localhost:3000/contact",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Contact | Centre de Dermatologie Dr Zanouni",
+      "title_len": 43,
+      "meta_description": "T\u00e9l\u00e9phone, WhatsApp, adresse et acc\u00e8s au Centre de dermatologie Dr Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 85,
+      "h1": [
+        "Contactez le cabinet"
+      ],
+      "h1_count": 1,
+      "word_count": 120,
+      "canonical": "https://dermazanouni.ma/contact",
+      "inlinks": 66,
+      "outlinks": 6,
+      "images_total": 2,
+      "images_missing_alt": 2,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/rendez-vous",
+      "final_url": "http://localhost:3000/rendez-vous",
+      "status": 307,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": null,
+      "title_len": 0,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [],
+      "h1_count": 0,
+      "word_count": 0,
+      "canonical": null,
+      "inlinks": 66,
+      "outlinks": 0,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0,
+      "error": "cross-origin or scheme/port redirect refused: wa.me"
+    },
+    {
+      "url": "http://localhost:3000/specialites",
+      "final_url": "http://localhost:3000/specialites",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Sp\u00e9cialit\u00e9s | Centre de Dermatologie Dr Zanouni",
+      "title_len": 47,
+      "meta_description": "Les domaines de la dermatologie pr\u00e9sent\u00e9s par le Centre Dr Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 77,
+      "h1": [
+        "Nos sp\u00e9cialit\u00e9s dermatologiques"
+      ],
+      "h1_count": 1,
+      "word_count": 209,
+      "canonical": "https://dermazanouni.ma/specialites",
+      "inlinks": 66,
+      "outlinks": 9,
+      "images_total": 5,
+      "images_missing_alt": 5,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-chirurgicale",
+      "final_url": "http://localhost:3000/specialites/dermatologie-chirurgicale",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Dermatologie chirurgicale \u00e0 K\u00e9nitra | Centre de Dermatologie Dr Zanouni",
+      "title_len": 71,
+      "meta_description": "Informations g\u00e9n\u00e9rales sur les l\u00e9sions cutan\u00e9es et la dermatologie chirurgicale. Les actes et leur disponibilit\u00e9 sont \u00e0 confirmer aupr\u00e8s du cabinet \u00e0 K\u00e9nitra.",
+      "desc_len": 158,
+      "h1": [
+        "Dermatologie chirurgicale"
+      ],
+      "h1_count": 1,
+      "word_count": 708,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-chirurgicale",
+      "inlinks": 9,
+      "outlinks": 13,
+      "images_total": 5,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-chirurgicale/chirurgie-mohs",
+      "final_url": "http://localhost:3000/specialites/dermatologie-chirurgicale/chirurgie-mohs",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Chirurgie de Mohs \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 77,
+      "meta_description": "Informations m\u00e9dicales sur la chirurgie micrographique de Mohs pour certains cancers cutan\u00e9s du visage. Indications \u00e0 confirmer au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 160,
+      "h1": [
+        "Chirurgie micrographique de Mohs"
+      ],
+      "h1_count": 1,
+      "word_count": 903,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-chirurgicale/chirurgie-mohs",
+      "inlinks": 3,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-chirurgicale/prise-en-charge-lesions-bosses",
+      "final_url": "http://localhost:3000/specialites/dermatologie-chirurgicale/prise-en-charge-lesions-bosses",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Ex\u00e9r\u00e8se kystes & l\u00e9sions \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 84,
+      "meta_description": "Ablation chirurgicale des kystes, lipomes, grains de beaut\u00e9 atypiques et l\u00e9sions cutan\u00e9es sous anesth\u00e9sie locale au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 145,
+      "h1": [
+        "Chirurgie des l\u00e9sions et bosses cutan\u00e9es"
+      ],
+      "h1_count": 1,
+      "word_count": 933,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-chirurgicale/prise-en-charge-lesions-bosses",
+      "inlinks": 3,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-chirurgicale/reparation-lobe-oreille",
+      "final_url": "http://localhost:3000/specialites/dermatologie-chirurgicale/reparation-lobe-oreille",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "R\u00e9paration du lobe d\u2019oreille \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 88,
+      "meta_description": "Chirurgie r\u00e9paratrice du lobe d\u2019oreille fendu, d\u00e9chir\u00e9 ou \u00e9largi sous anesth\u00e9sie locale au Centre Dr. Zanouni \u00e0 K\u00e9nitra. Informations et soins.",
+      "desc_len": 143,
+      "h1": [
+        "R\u00e9paration du lobe de l\u2019oreille"
+      ],
+      "h1_count": 1,
+      "word_count": 932,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-chirurgicale/reparation-lobe-oreille",
+      "inlinks": 2,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-chirurgicale/traitement-chirurgical-cancer-peau",
+      "final_url": "http://localhost:3000/specialites/dermatologie-chirurgicale/traitement-chirurgical-cancer-peau",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Chirurgie du cancer de la peau \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 90,
+      "meta_description": "Ex\u00e9r\u00e8se chirurgicale des cancers cutan\u00e9s avec contr\u00f4le anatomopathologique et reconstruction adapt\u00e9e au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 133,
+      "h1": [
+        "Traitement chirurgical du cancer de la peau"
+      ],
+      "h1_count": 1,
+      "word_count": 867,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-chirurgicale/traitement-chirurgical-cancer-peau",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Dermatologie esth\u00e9tique et laser \u00e0 K\u00e9nitra | Centre de Dermatologie Dr Zanouni",
+      "title_len": 78,
+      "meta_description": "Informations g\u00e9n\u00e9rales sur les soins esth\u00e9tiques et le laser. Les indications, appareils et prestations disponibles sont \u00e0 confirmer aupr\u00e8s du cabinet \u00e0 K\u00e9nitra.",
+      "desc_len": 161,
+      "h1": [
+        "Dermatologie esth\u00e9tique & laser"
+      ],
+      "h1_count": 1,
+      "word_count": 1201,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser",
+      "inlinks": 28,
+      "outlinks": 31,
+      "images_total": 5,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/agents-comblement-fillers",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/agents-comblement-fillers",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Agents de comblement (Fillers) \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 90,
+      "meta_description": "Injections d\u2019acide hyaluronique et agents de comblement m\u00e9dical pour restaurer les volumes et harmoniser le visage au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 147,
+      "h1": [
+        "Agents de comblement (fillers)"
+      ],
+      "h1_count": 1,
+      "word_count": 844,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/agents-comblement-fillers",
+      "inlinks": 5,
+      "outlinks": 10,
+      "images_total": 6,
+      "images_missing_alt": 4,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/botox-muscle-masseter",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/botox-muscle-masseter",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "BOTOX\u00ae muscle mass\u00e9ter \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 82,
+      "meta_description": "Informations m\u00e9dicales sur les injections de toxine botulique dans le muscle mass\u00e9ter (serrement de m\u00e2choire, hypertrophie) au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 156,
+      "h1": [
+        "BOTOX\u00ae pour le muscle mass\u00e9ter"
+      ],
+      "h1_count": 1,
+      "word_count": 808,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/botox-muscle-masseter",
+      "inlinks": 2,
+      "outlinks": 10,
+      "images_total": 6,
+      "images_missing_alt": 4,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/coolpeel",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/coolpeel",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "CoolPeel\u00ae (laser CO\u2082 doux) \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 86,
+      "meta_description": "Informations sur la technique laser CO\u2082 CoolPeel\u00ae, son \u00e9valuation m\u00e9dicale et sa disponibilit\u00e9 au cabinet \u00e0 K\u00e9nitra.",
+      "desc_len": 116,
+      "h1": [
+        "CoolPeel\u00ae (resurfa\u00e7age CO\u2082 superficiel)"
+      ],
+      "h1_count": 1,
+      "word_count": 708,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/coolpeel",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/cutera-excel-v",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/cutera-excel-v",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Laser Cutera Excel V\u00ae \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 81,
+      "meta_description": "Informations sur le laser vasculaire et pigmentaire Cutera Excel V\u00ae (rougeurs, couperose, taches). Disponibilit\u00e9 \u00e0 confirmer au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 157,
+      "h1": [
+        "Laser Cutera Excel V\u00ae (vasculaire & pigmentaire)"
+      ],
+      "h1_count": 1,
+      "word_count": 838,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/cutera-excel-v",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/dermaplaning",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/dermaplaning",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Dermaplaning m\u00e9dical \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 80,
+      "meta_description": "Exfoliation m\u00e9canique douce par dermaplaning (cellules mortes, duvet fin, \u00e9clat du teint). Contre-indications et disponibilit\u00e9 au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 159,
+      "h1": [
+        "Dermaplaning (exfoliation m\u00e9canique douce)"
+      ],
+      "h1_count": 1,
+      "word_count": 870,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/dermaplaning",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/detatouage-laser",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/detatouage-laser",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "D\u00e9tatouage au laser \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 79,
+      "meta_description": "Le retrait progressif de certains tatouages peut \u00eatre discut\u00e9 apr\u00e8s examen m\u00e9dical. Disponibilit\u00e9 et \u00e9quipement adapt\u00e9 \u00e0 confirmer.",
+      "desc_len": 131,
+      "h1": [
+        "D\u00e9tatouage au laser"
+      ],
+      "h1_count": 1,
+      "word_count": 463,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/detatouage-laser",
+      "inlinks": 2,
+      "outlinks": 9,
+      "images_total": 6,
+      "images_missing_alt": 4,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/edge-one-polish",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/edge-one-polish",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Edge ONE\u00ae Polish \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 76,
+      "meta_description": "Informations sur Edge ONE\u00ae Polish : lissage doux de la texture cutan\u00e9e par laser CO\u2082 fractionn\u00e9. Disponibilit\u00e9 \u00e0 confirmer au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 155,
+      "h1": [
+        "Edge ONE\u00ae Polish (lissage laser doux)"
+      ],
+      "h1_count": 1,
+      "word_count": 679,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/edge-one-polish",
+      "inlinks": 3,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/epilation-laser",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/epilation-laser",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "\u00c9pilation laser m\u00e9dicale \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 84,
+      "meta_description": "\u00c9pilation laser encadr\u00e9e par dermatologue (femme et homme, peaux claires \u00e0 mates) au Centre Dr. Zanouni \u00e0 K\u00e9nitra. S\u00e9curit\u00e9 et protocole adapt\u00e9.",
+      "desc_len": 144,
+      "h1": [
+        "\u00c9pilation laser m\u00e9dicale"
+      ],
+      "h1_count": 1,
+      "word_count": 965,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/epilation-laser",
+      "inlinks": 2,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/hydrafacial",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/hydrafacial",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "HydraFacial\u00ae \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 72,
+      "meta_description": "Informations sur le soin HydraFacial\u00ae (hydro-dermabrasion douce, extraction et hydratation). Soin d\u2019entretien et disponibilit\u00e9 \u00e0 confirmer \u00e0 K\u00e9nitra.",
+      "desc_len": 149,
+      "h1": [
+        "HydraFacial\u00ae (hydro-dermabrasion douce)"
+      ],
+      "h1_count": 1,
+      "word_count": 850,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/hydrafacial",
+      "inlinks": 6,
+      "outlinks": 12,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/lasemd-ultra",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/lasemd-ultra",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "LaserMD Ultra\u00ae \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 74,
+      "meta_description": "Informations sur le laser thulium 1927 nm LaserMD Ultra\u00ae et certaines taches superficielles. Disponibilit\u00e9 \u00e0 confirmer au cabinet \u00e0 K\u00e9nitra.",
+      "desc_len": 140,
+      "h1": [
+        "LaserMD Ultra\u00ae (laser thulium 1927 nm)"
+      ],
+      "h1_count": 1,
+      "word_count": 748,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/lasemd-ultra",
+      "inlinks": 3,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/laser-frax",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/laser-frax",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Laser Frax\u00ae non ablatif \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 83,
+      "meta_description": "Informations m\u00e9dicales sur le laser fractionn\u00e9 non ablatif Frax\u00ae (texture, cicatrices d\u2019acn\u00e9, vergetures). Disponibilit\u00e9 \u00e0 confirmer au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 165,
+      "h1": [
+        "Laser Frax\u00ae (fractionn\u00e9 non ablatif)"
+      ],
+      "h1_count": 1,
+      "word_count": 778,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/laser-frax",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/laser-genesis",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/laser-genesis",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Laser Genesis\u00ae \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 74,
+      "meta_description": "Informations sur Laser Genesis\u00ae (Nd:YAG 1064 nm non ablatif) pour rougeurs diffuses, pores et grain de peau. Disponibilit\u00e9 \u00e0 confirmer \u00e0 K\u00e9nitra.",
+      "desc_len": 145,
+      "h1": [
+        "Laser Genesis\u00ae (Nd:YAG 1064 nm doux)"
+      ],
+      "h1_count": 1,
+      "word_count": 776,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/laser-genesis",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/microneedling",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/microneedling",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Microneedling m\u00e9dical \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 81,
+      "meta_description": "Microneedling m\u00e9dical pour cicatrices d\u2019acn\u00e9, pores et qualit\u00e9 de peau au Centre Dr. Zanouni \u00e0 K\u00e9nitra. Acte encadr\u00e9 et adapt\u00e9 aux peaux mates.",
+      "desc_len": 143,
+      "h1": [
+        "Microneedling m\u00e9dical"
+      ],
+      "h1_count": 1,
+      "word_count": 870,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/microneedling",
+      "inlinks": 8,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/microneedling-radiofrequence",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/microneedling-radiofrequence",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Microneedling RF \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 76,
+      "meta_description": "Microneedling par radiofr\u00e9quence (RF) pour cicatrices d\u2019acn\u00e9 profondes et rel\u00e2chement cutan\u00e9. Indications et disponibilit\u00e9 au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 155,
+      "h1": [
+        "Microneedling par radiofr\u00e9quence (RF)"
+      ],
+      "h1_count": 1,
+      "word_count": 835,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/microneedling-radiofrequence",
+      "inlinks": 6,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/peelings-chimiques",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/peelings-chimiques",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Peelings chimiques m\u00e9dicaux \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 87,
+      "meta_description": "Peelings dermatologiques superficiels et moyens (taches brunes, acn\u00e9, \u00e9clat du teint) encadr\u00e9s pour peaux mates au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 144,
+      "h1": [
+        "Peelings chimiques m\u00e9dicaux"
+      ],
+      "h1_count": 1,
+      "word_count": 913,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/peelings-chimiques",
+      "inlinks": 10,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/photofacial-ipl",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/photofacial-ipl",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Photofacial IPL \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 75,
+      "meta_description": "Informations m\u00e9dicales sur le photofacial par lumi\u00e8re intense puls\u00e9e (IPL) : taches solaires, rougeurs diffuses. Pr\u00e9cautions et disponibilit\u00e9 \u00e0 K\u00e9nitra.",
+      "desc_len": 152,
+      "h1": [
+        "Photofacial IPL (lumi\u00e8re intense puls\u00e9e)"
+      ],
+      "h1_count": 1,
+      "word_count": 845,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/photofacial-ipl",
+      "inlinks": 3,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/phototherapie-led",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/phototherapie-led",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Phototh\u00e9rapie LED dermatologique \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 92,
+      "meta_description": "La lumi\u00e8re LED peut \u00eatre discut\u00e9e comme soin compl\u00e9mentaire dans certaines situations. Disponibilit\u00e9 \u00e0 confirmer aupr\u00e8s du cabinet.",
+      "desc_len": 131,
+      "h1": [
+        "Phototh\u00e9rapie LED dermatologique"
+      ],
+      "h1_count": 1,
+      "word_count": 456,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/phototherapie-led",
+      "inlinks": 2,
+      "outlinks": 9,
+      "images_total": 6,
+      "images_missing_alt": 4,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/radiesse",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/radiesse",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Radiesse\u00ae \u00e0 K\u00e9nitra | Dr. Zanouni \u2014 Dermatologue | Centre de Dermatologie Dr Zanouni",
+      "title_len": 84,
+      "meta_description": "Informations m\u00e9dicales sur Radiesse\u00ae (hydroxyapatite de calcium) : soutien structurel et stimulation du collag\u00e8ne. Disponibilit\u00e9 \u00e0 confirmer \u00e0 K\u00e9nitra.",
+      "desc_len": 151,
+      "h1": [
+        "Radiesse\u00ae (hydroxyapatite de calcium)"
+      ],
+      "h1_count": 1,
+      "word_count": 840,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/radiesse",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/resurfacage-laser-co2",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/resurfacage-laser-co2",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Resurfa\u00e7age laser CO\u2082 \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 81,
+      "meta_description": "Informations sur le laser CO\u2082 fractionn\u00e9 pour certaines cicatrices, ses pr\u00e9cautions et sa disponibilit\u00e9 au cabinet \u00e0 K\u00e9nitra.",
+      "desc_len": 125,
+      "h1": [
+        "Resurfa\u00e7age au laser CO\u2082"
+      ],
+      "h1_count": 1,
+      "word_count": 880,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/resurfacage-laser-co2",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/sculptra",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/sculptra",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Sculptra\u00ae \u00e0 K\u00e9nitra | Dr. Zanouni \u2014 Dermatologue | Centre de Dermatologie Dr Zanouni",
+      "title_len": 84,
+      "meta_description": "Informations m\u00e9dicales sur Sculptra\u00ae (acide poly-L-lactique) pour stimuler progressivement le collag\u00e8ne. Disponibilit\u00e9 \u00e0 confirmer au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 163,
+      "h1": [
+        "Sculptra\u00ae (acide poly-L-lactique)"
+      ],
+      "h1_count": 1,
+      "word_count": 839,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/sculptra",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/soins-visage",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/soins-visage",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Soins du visage m\u00e9dicaux \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 84,
+      "meta_description": "Soins du visage encadr\u00e9s en dermatologie (nettoyage de peau, hydratation, apaisement) adapt\u00e9s \u00e0 chaque type de peau au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 148,
+      "h1": [
+        "Soins du visage m\u00e9dicaux"
+      ],
+      "h1_count": 1,
+      "word_count": 819,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/soins-visage",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/traitement-capillaire-prp",
+      "final_url": "http://localhost:3000/specialites/dermatologie-esthetique-laser/traitement-capillaire-prp",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Traitement capillaire PRP \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 85,
+      "meta_description": "Informations m\u00e9dicales sur le PRP capillaire (plasma riche en plaquettes autologue) en adjuvant de l\u2019alop\u00e9cie d\u00e9butante \u00e0 mod\u00e9r\u00e9e au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 162,
+      "h1": [
+        "Traitement capillaire par PRP"
+      ],
+      "h1_count": 1,
+      "word_count": 898,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-esthetique-laser/traitement-capillaire-prp",
+      "inlinks": 2,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Dermatologie m\u00e9dicale \u00e0 K\u00e9nitra | Centre de Dermatologie Dr Zanouni",
+      "title_len": 67,
+      "meta_description": "Informations sur les affections de la peau, des cheveux et des ongles. Les examens et traitements \u00e9ventuels sont \u00e0 confirmer aupr\u00e8s du cabinet \u00e0 K\u00e9nitra.",
+      "desc_len": 153,
+      "h1": [
+        "Dermatologie m\u00e9dicale"
+      ],
+      "h1_count": 1,
+      "word_count": 1297,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale",
+      "inlinks": 36,
+      "outlinks": 38,
+      "images_total": 5,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/acne",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/acne",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Traitement de l\u2019acn\u00e9 \u00e0 K\u00e9nitra | Dr. Zanouni \u2014 Dermatologue | Centre de Dermatologie Dr Zanouni",
+      "title_len": 95,
+      "meta_description": "Diagnostic et prise en charge de l\u2019acn\u00e9 (adolescent, adulte, hormonale) et des cicatrices d\u2019acn\u00e9 au Centre de Dermatologie Dr. Zanouni \u00e0 K\u00e9nitra. Prenez rendez-vous.",
+      "desc_len": 165,
+      "h1": [
+        "Traitement de l\u2019acn\u00e9"
+      ],
+      "h1_count": 1,
+      "word_count": 957,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/acne",
+      "inlinks": 10,
+      "outlinks": 12,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/analyse-suivi-peau-imagerie",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/analyse-suivi-peau-imagerie",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Analyse et suivi de la peau par imagerie \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 100,
+      "meta_description": "L\u2019imagerie cutan\u00e9e peut aider \u00e0 documenter l\u2019\u00e9tat de la peau et son \u00e9volution. Disponibilit\u00e9 \u00e0 confirmer aupr\u00e8s du cabinet.",
+      "desc_len": 123,
+      "h1": [
+        "Analyse et suivi de la peau par imagerie"
+      ],
+      "h1_count": 1,
+      "word_count": 466,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/analyse-suivi-peau-imagerie",
+      "inlinks": 2,
+      "outlinks": 9,
+      "images_total": 6,
+      "images_missing_alt": 4,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/carcinome-basocellulaire",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/carcinome-basocellulaire",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Carcinome basocellulaire \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 84,
+      "meta_description": "D\u00e9pistage et prise en charge dermatologique du carcinome basocellulaire au Centre Dr. Zanouni \u00e0 K\u00e9nitra. Examen au dermatoscope et orientation m\u00e9dicale.",
+      "desc_len": 152,
+      "h1": [
+        "Carcinome basocellulaire"
+      ],
+      "h1_count": 1,
+      "word_count": 873,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/carcinome-basocellulaire",
+      "inlinks": 8,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/carcinome-epidermoide",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/carcinome-epidermoide",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Carcinome \u00e9pidermo\u00efde \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 81,
+      "meta_description": "D\u00e9pistage du carcinome \u00e9pidermo\u00efde (spinocellulaire) et des k\u00e9ratoses actiniques au Centre Dr. Zanouni \u00e0 K\u00e9nitra. Examen dermatologique sp\u00e9cialis\u00e9.",
+      "desc_len": 147,
+      "h1": [
+        "Carcinome \u00e9pidermo\u00efde (spinocellulaire)"
+      ],
+      "h1_count": 1,
+      "word_count": 834,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/carcinome-epidermoide",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/chute-cheveux-alopecie",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/chute-cheveux-alopecie",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Chute de cheveux \u00e0 K\u00e9nitra | Dr. Zanouni \u2014 Dermatologue | Centre de Dermatologie Dr Zanouni",
+      "title_len": 91,
+      "meta_description": "Diagnostic dermatologique de la chute de cheveux et de l\u2019alop\u00e9cie (homme et femme) au Centre Dr. Zanouni \u00e0 K\u00e9nitra. Bilan du cuir chevelu et traitement.",
+      "desc_len": 152,
+      "h1": [
+        "Chute de cheveux et alop\u00e9cie"
+      ],
+      "h1_count": 1,
+      "word_count": 891,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/chute-cheveux-alopecie",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/cicatrices-cheloides",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/cicatrices-cheloides",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Cicatrices ch\u00e9lo\u00efdes \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 93,
+      "meta_description": "Cicatrices ch\u00e9lo\u00efdes : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 96,
+      "h1": [
+        "Cicatrices ch\u00e9lo\u00efdes"
+      ],
+      "h1_count": 1,
+      "word_count": 423,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/cicatrices-cheloides",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/depistage-cancer-peau",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/depistage-cancer-peau",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "D\u00e9pistage cancer de la peau \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 87,
+      "meta_description": "Examen complet des grains de beaut\u00e9 et d\u00e9pistage des cancers cutan\u00e9s par dermatoscopie au Centre Dr. Zanouni \u00e0 K\u00e9nitra. Consultation pr\u00e9ventive.",
+      "desc_len": 144,
+      "h1": [
+        "D\u00e9pistage du cancer de la peau"
+      ],
+      "h1_count": 1,
+      "word_count": 898,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/depistage-cancer-peau",
+      "inlinks": 9,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/dermatite-seborrheique",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/dermatite-seborrheique",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Dermatite s\u00e9borrh\u00e9ique \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 95,
+      "meta_description": "Dermatite s\u00e9borrh\u00e9ique : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 98,
+      "h1": [
+        "Dermatite s\u00e9borrh\u00e9ique"
+      ],
+      "h1_count": 1,
+      "word_count": 414,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/dermatite-seborrheique",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/eczema-dermatite-atopique",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/eczema-dermatite-atopique",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Traitement de l\u2019ecz\u00e9ma \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 82,
+      "meta_description": "Diagnostic et prise en charge de l\u2019ecz\u00e9ma et de la dermatite atopique (enfant et adulte) au cabinet Dr. Zanouni \u00e0 K\u00e9nitra. Prenez rendez-vous.",
+      "desc_len": 142,
+      "h1": [
+        "Ecz\u00e9ma et dermatite atopique"
+      ],
+      "h1_count": 1,
+      "word_count": 935,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/eczema-dermatite-atopique",
+      "inlinks": 8,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/gale",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/gale",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Gale \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 77,
+      "meta_description": "Gale : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 80,
+      "h1": [
+        "Gale"
+      ],
+      "h1_count": 1,
+      "word_count": 430,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/gale",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/herpes",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/herpes",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Herp\u00e8s cutan\u00e9 \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 86,
+      "meta_description": "Herp\u00e8s cutan\u00e9 : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 89,
+      "h1": [
+        "Herp\u00e8s cutan\u00e9"
+      ],
+      "h1_count": 1,
+      "word_count": 486,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/herpes",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/impetigo",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/impetigo",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Imp\u00e9tigo \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 81,
+      "meta_description": "Imp\u00e9tigo : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 84,
+      "h1": [
+        "Imp\u00e9tigo"
+      ],
+      "h1_count": 1,
+      "word_count": 426,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/impetigo",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/lesions-bosses-cutanees",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/lesions-bosses-cutanees",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "L\u00e9sions et bosses cutan\u00e9es \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 86,
+      "meta_description": "Examen dermatologique des kystes, lipomes, grains de beaut\u00e9 et bosses sous-cutan\u00e9es au Centre Dr. Zanouni \u00e0 K\u00e9nitra. Diagnostic pr\u00e9cis et orientation.",
+      "desc_len": 150,
+      "h1": [
+        "L\u00e9sions et bosses cutan\u00e9es"
+      ],
+      "h1_count": 1,
+      "word_count": 869,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/lesions-bosses-cutanees",
+      "inlinks": 6,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/lichen-plan",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/lichen-plan",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Lichen plan \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 84,
+      "meta_description": "Lichen plan : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 87,
+      "h1": [
+        "Lichen plan"
+      ],
+      "h1_count": 1,
+      "word_count": 425,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/lichen-plan",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/maladie-verneuil",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/maladie-verneuil",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Maladie de Verneuil \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 92,
+      "meta_description": "Maladie de Verneuil : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 95,
+      "h1": [
+        "Maladie de Verneuil"
+      ],
+      "h1_count": 1,
+      "word_count": 440,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/maladie-verneuil",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/melanome",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/melanome",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "D\u00e9pistage du m\u00e9lanome \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 81,
+      "meta_description": "Surveillance des grains de beaut\u00e9, r\u00e8gle ABCDE et d\u00e9pistage du m\u00e9lanome au Centre Dr. Zanouni \u00e0 K\u00e9nitra. Examen dermatoscopique rigoureux.",
+      "desc_len": 138,
+      "h1": [
+        "M\u00e9lanome et surveillance des grains de beaut\u00e9"
+      ],
+      "h1_count": 1,
+      "word_count": 965,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/melanome",
+      "inlinks": 5,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/melasma",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/melasma",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "M\u00e9lasma \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 80,
+      "meta_description": "M\u00e9lasma : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 83,
+      "h1": [
+        "M\u00e9lasma"
+      ],
+      "h1_count": 1,
+      "word_count": 449,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/melasma",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/mycose-ongles",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/mycose-ongles",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Mycose des ongles \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 90,
+      "meta_description": "Mycose des ongles : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 93,
+      "h1": [
+        "Mycose des ongles"
+      ],
+      "h1_count": 1,
+      "word_count": 439,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/mycose-ongles",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/mycoses-cutanees",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/mycoses-cutanees",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Mycoses cutan\u00e9es \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 89,
+      "meta_description": "Mycoses cutan\u00e9es : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 92,
+      "h1": [
+        "Mycoses cutan\u00e9es"
+      ],
+      "h1_count": 1,
+      "word_count": 442,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/mycoses-cutanees",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/pelade",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/pelade",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Pelade \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 79,
+      "meta_description": "Pelade : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 82,
+      "h1": [
+        "Pelade"
+      ],
+      "h1_count": 1,
+      "word_count": 441,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/pelade",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/pityriasis-versicolor",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/pityriasis-versicolor",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Pityriasis versicolor \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 94,
+      "meta_description": "Pityriasis versicolor : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 97,
+      "h1": [
+        "Pityriasis versicolor"
+      ],
+      "h1_count": 1,
+      "word_count": 411,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/pityriasis-versicolor",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/psoriasis",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/psoriasis",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Traitement du psoriasis \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 83,
+      "meta_description": "Prise en charge m\u00e9dicale du psoriasis en plaques, du cuir chevelu ou des ongles au Centre Dr. Zanouni \u00e0 K\u00e9nitra. Suivi dermatologique personnalis\u00e9.",
+      "desc_len": 147,
+      "h1": [
+        "Prise en charge du psoriasis"
+      ],
+      "h1_count": 1,
+      "word_count": 864,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/psoriasis",
+      "inlinks": 7,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/rosacee",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/rosacee",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Traitement de la rosac\u00e9e \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 84,
+      "meta_description": "Prise en charge m\u00e9dicale des rougeurs du visage, couperose et rosac\u00e9e au Centre Dr. Zanouni \u00e0 K\u00e9nitra. \u00c9valuation clinique et conseils adapt\u00e9s.",
+      "desc_len": 143,
+      "h1": [
+        "Rosac\u00e9e et rougeurs du visage"
+      ],
+      "h1_count": 1,
+      "word_count": 874,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/rosacee",
+      "inlinks": 7,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/teigne",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/teigne",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Teigne du cuir chevelu \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 95,
+      "meta_description": "Teigne du cuir chevelu : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 98,
+      "h1": [
+        "Teigne du cuir chevelu"
+      ],
+      "h1_count": 1,
+      "word_count": 440,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/teigne",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/therapie-laser-xtrac",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/therapie-laser-xtrac",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Th\u00e9rapie laser XTRAC\u00ae \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 81,
+      "meta_description": "Informations m\u00e9dicales sur le laser excim\u00e8re XTRAC\u00ae (psoriasis, vitiligo localis\u00e9). Indications et disponibilit\u00e9 \u00e0 confirmer au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 157,
+      "h1": [
+        "Th\u00e9rapie laser XTRAC\u00ae"
+      ],
+      "h1_count": 1,
+      "word_count": 853,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/therapie-laser-xtrac",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalProcedure",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/urticaire",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/urticaire",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Urticaire \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 82,
+      "meta_description": "Urticaire : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 85,
+      "h1": [
+        "Urticaire"
+      ],
+      "h1_count": 1,
+      "word_count": 471,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/urticaire",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/verrues",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/verrues",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Verrues cutan\u00e9es \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 89,
+      "meta_description": "Verrues cutan\u00e9es : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 92,
+      "h1": [
+        "Verrues cutan\u00e9es"
+      ],
+      "h1_count": 1,
+      "word_count": 446,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/verrues",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/vitiligo",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/vitiligo",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Prise en charge du vitiligo \u00e0 K\u00e9nitra | Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 87,
+      "meta_description": "\u00c9valuation m\u00e9dicale du vitiligo et options de prise en charge (soins locaux, phototh\u00e9rapie cibl\u00e9e) au Centre Dr. Zanouni \u00e0 K\u00e9nitra.",
+      "desc_len": 131,
+      "h1": [
+        "Prise en charge du vitiligo"
+      ],
+      "h1_count": 1,
+      "word_count": 862,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/vitiligo",
+      "inlinks": 4,
+      "outlinks": 11,
+      "images_total": 7,
+      "images_missing_alt": 5,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "http://localhost:3000/specialites/dermatologie-medicale/zona",
+      "final_url": "http://localhost:3000/specialites/dermatologie-medicale/zona",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Zona \u00e0 K\u00e9nitra | Dermatologie Dr. Zanouni | Centre de Dermatologie Dr Zanouni",
+      "title_len": 77,
+      "meta_description": "Zona : signes et options de prise en charge apr\u00e8s \u00e9valuation m\u00e9dicale \u00e0 K\u00e9nitra.",
+      "desc_len": 80,
+      "h1": [
+        "Zona"
+      ],
+      "h1_count": 1,
+      "word_count": 469,
+      "canonical": "https://dermazanouni.ma/specialites/dermatologie-medicale/zona",
+      "inlinks": 2,
+      "outlinks": 8,
+      "images_total": 5,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "MedicalCondition",
+        "MedicalWebPage"
+      ],
+      "ai_directives_count": 0
+    }
+  ]
+}
