@@ -81,7 +81,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
               <Link className="footer-home-link" href={localizedPath(locale)}>{french ? "Accueil" : "الرئيسية"}</Link>
               {navigation[locale].slice(1).map((item) => (
                 <Link
-                  className={item.href === "traitements" || item.href === "cabinet" ? "footer-extra-link" : item.href === "conseils" ? "footer-advice-link" : undefined}
+                  className={item.href === "cabinet" ? "footer-extra-link" : item.href === "conseils" ? "footer-advice-link" : undefined}
                   key={item.href}
                   href={localizedPath(locale, item.href)}
                 >
